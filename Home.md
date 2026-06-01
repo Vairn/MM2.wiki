@@ -1,27 +1,159 @@
-# Might & Magic II — Reverse Engineering
+<div align="center">
 
-![spellbook](images/book-f00.png)
+<img src="images/book-f00.png" width="112" alt="Spellbook icon (book.32 frame 0)"/>
 
-Amiga **Might and Magic II** reverse-engineering notes: data formats, 68k runtime,
-combat, events, graphics codecs, and the MM2ED editor.
+# Might & Magic II
 
-## Quick start
+**Amiga reverse-engineering wiki**
 
-| Topic | Page |
-|-------|------|
-| Project overview | [Overview](Overview) |
-| `.dat` format inventory | [dat Files and Formats](dat-Files-and-Formats) |
-| Monster abilities | [monsters.dat Format](monsters-dat-Format) |
-| Combat engine | [Combat System](Combat-System) |
-| Sprite gallery | [Gallery](Gallery) |
-| RE tooling | [RE Tools](RE-Tools) |
-| Data editor | [MM2ED Editor](MM2ED-Editor) |
+<sub>Data formats · 68k runtime · combat · events · graphics · MM2ED</sub>
 
-## Endianness
+<br/>
 
-MM2 `.dat` multibyte fields are **little-endian on disk**. The 68000 runtime may
-byte-swap after load — trace ASM before assuming otherwise.
+[![GitHub](https://img.shields.io/badge/repo-Vairn%2FMM2-120303?style=for-the-badge&logo=github)](https://github.com/Vairn/MM2)
+[![Map Walker](https://img.shields.io/badge/map_walker-GitHub_Pages-731a1a?style=for-the-badge&logo=googlemaps)](https://Vairn.github.io/MM2/maze-walker/)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Overview](https://img.shields.io/badge/Overview-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Overview) [![Data Formats](https://img.shields.io/badge/Data_Formats-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/dat-Files-and-Formats) [![Gallery](https://img.shields.io/badge/Gallery-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Gallery) [![MM2ED](https://img.shields.io/badge/MM2ED-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/MM2ED-Editor)
+
+</div>
+
+<br/>
+
+<table align="center"><tr>
+<td align="center" width="33%" valign="top"><a href="Monster-Sprites"><img src="images/gallery/monsters/01.gif" width="160" alt="Creepy Crawler"/></a><br/><sub><a href="Monster-Sprites">Creepy Crawler</a></sub></td>
+<td align="center" width="33%" valign="top"><a href="Map-Cartography"><img src="images/gallery/maps/overview-towns.png" width="160" alt="Town auto-maps"/></a><br/><sub><a href="Map-Cartography">Town auto-maps</a></sub></td>
+</tr></table>
 
 ---
-*Wiki synced from [Vairn/MM2](https://github.com/Vairn/MM2). Regenerate with*
-*`python wiki/scripts/export-github-wiki.py`.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="left">📦 Data formats</h3>
+
+<p>ASM-confirmed <code>.dat</code> layouts with round-trip Python &amp; C codecs.</p>
+
+<ul>
+<li><a href="https://github.com/Vairn/MM2/wiki/items-dat-Format">items.dat</a> — 256 items, class masks, use spells</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/monsters-dat-Format">monsters.dat</a> — abilities, attacks, sprites</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/map-dat-Format">map.dat</a> — 60 screens × 512 bytes</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/event-dat-Format">event.dat</a> — 71 locations, script VM</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/roster-dat-Format">roster.dat</a> · <a href="https://github.com/Vairn/MM2/wiki/Spells-and-Item-Use">spells</a> · <a href="https://github.com/Vairn/MM2/wiki/attrib-dat-Format">attrib.dat</a></li>
+</ul>
+
+<p><b><a href="https://github.com/Vairn/MM2/wiki/dat-Files-and-Formats">→ Format inventory</a></b></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="left">⚔️ Game systems</h3>
+
+<p>68000 traces for combat, world simulation, and scripts.</p>
+
+<ul>
+<li><a href="https://github.com/Vairn/MM2/wiki/Combat-System">Combat engine</a> — round loop, AI, rewards</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">Event opcodes</a> — <code>0x00…0x32</code> reference</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Main-Loop-and-Map">Main loop &amp; map</a> · <a href="https://github.com/Vairn/MM2/wiki/Copy-Protection">copy protection</a></li>
+</ul>
+
+<p><b><a href="https://github.com/Vairn/MM2/wiki/Full-Analysis">→ Full analysis</a></b></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="left">🐉 Sprite gallery</h3>
+
+<p>Decoded <code>.32</code> tilesets and <code>.anm</code> combat animations from original assets.</p>
+
+<ul>
+<li><a href="https://github.com/Vairn/MM2/wiki/Monster-Sprites">Monster .anm</a> — GIF + contact sheets</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/World-Sprites">World sprites</a> · <a href="https://github.com/Vairn/MM2/wiki/Tilesets">tilesets</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Monsters">Monsters catalog</a> · <a href="https://github.com/Vairn/MM2/wiki/Items-Catalog">items catalog</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Map-Cartography">Auto-map cartography</a> · <a href="https://github.com/Vairn/MM2/wiki/3D-View-Graphics">3D views</a></li>
+</ul>
+
+<p><b><a href="https://github.com/Vairn/MM2/wiki/Gallery">→ Gallery home</a></b></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="left">🛠️ Tools &amp; code</h3>
+
+<p>Decoders, disassembly helpers, and the ImGui data editor.</p>
+
+<ul>
+<li><a href="https://github.com/Vairn/MM2/wiki/RE-Tools">RE Tools</a> — Python disassemblers &amp; codecs</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/MM2ED-Editor">MM2ED</a> — edit every major <code>.dat</code> file</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/C-Decomp-Scaffold">C lift scaffold</a> — typed structs &amp; loaders</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Map-Walker">Map walker ↗</a> — interactive HTML5 on <a href="https://Vairn.github.io/MM2/maze-walker/">GitHub Pages</a></li>
+</ul>
+
+<p><b><a href="https://github.com/Vairn/MM2/wiki/Open-Questions">→ Open questions</a></b></p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<h2>By the numbers</h2>
+
+<table>
+<tr>
+<td align="center" width="20%"><h1>256</h1><sub>items</sub></td>
+<td align="center" width="20%"><h1>256</h1><sub>monsters</sub></td>
+<td align="center" width="20%"><h1>96</h1><sub>spells</sub></td>
+<td align="center" width="20%"><h1>60</h1><sub>map screens</sub></td>
+<td align="center" width="20%"><h1>71</h1><sub>event locations</sub></td>
+</tr>
+</table>
+
+</div>
+
+---
+
+> [!TIP]
+> **New here?** Read [Overview](Overview), then the [format inventory](dat-Files-and-Formats).
+> Editing data files? Jump to [MM2ED Editor](MM2ED-Editor).
+> Tracing combat or scripts? [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes).
+
+> [!IMPORTANT]
+> **Endianness** — MM2 `.dat` multibyte fields are **little-endian on disk**
+> (matching our codecs and Blitz3D editors). The 68000 runtime may byte-swap
+> after load — trace ASM before assuming otherwise.
+
+<details>
+<summary><b>📑 All quick links</b></summary>
+
+| If you want to… | Start here |
+|:---|:---|
+| Understand the project | [Overview](Overview) → [dat Files and Formats](dat-Files-and-Formats) |
+| Edit `.dat` files | [MM2ED Editor](MM2ED-Editor) + sidebar *Data formats* |
+| Trace combat or scripts | [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes) |
+| Browse decoded art | [Gallery](Gallery) |
+| See what's still unknown | [Open Questions](Open-Questions) |
+| Boot &amp; memory map | [Startup and Init](Startup-and-Init) · [Runtime Memory Map](Runtime-Memory-Map) |
+| RE tooling | [RE Tools](RE-Tools) |
+
+</details>
+
+---
+
+<div align="center">
+
+<sub>Synced from <a href="https://github.com/Vairn/MM2">Vairn/MM2</a> ·
+<code>python wiki/scripts/export-github-wiki.py</code></sub>
+
+</div>
