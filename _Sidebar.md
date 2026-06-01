@@ -37,6 +37,7 @@
 ### Gallery
 - [Gallery home](Gallery)
 - [Monster sprites](Monster-Sprites)
+- [World sprites](World-Sprites)
 - [Monsters](Monsters)
 - [Items catalog](Items-Catalog)
 - [Tilesets](Tilesets)

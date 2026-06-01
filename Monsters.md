@@ -269,7 +269,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#0 Creepy Crawler</strong> — `01.anm` · sprays poison</summary>
 
-![Creepy Crawler](images/gallery/monsters/01.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Creepy Crawler](images/gallery/monsters/01.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -289,7 +289,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#1 Giant Beetle</strong> — `02.anm` · sprays poison</summary>
 
-![Giant Beetle](images/gallery/monsters/02.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Giant Beetle](images/gallery/monsters/02.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -309,7 +309,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#2 Sewer Rat</strong> — `04.anm` · sprays poison</summary>
 
-![Sewer Rat](images/gallery/monsters/04.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sewer Rat](images/gallery/monsters/04.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -329,7 +329,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#3 Kobold</strong> — `05.anm` · sprays poison</summary>
 
-![Kobold](images/gallery/monsters/05.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Kobold](images/gallery/monsters/05.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -349,7 +349,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#4 Old Miser</strong> — `07.anm` · casts a curse</summary>
 
-![Old Miser](images/gallery/monsters/07.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Old Miser](images/gallery/monsters/07.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -369,7 +369,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#5 Goblin</strong> — `08.anm` · sprays poison</summary>
 
-![Goblin](images/gallery/monsters/08.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Goblin](images/gallery/monsters/08.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -389,7 +389,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#6 Cripple</strong> — `12.anm` · sprays poison</summary>
 
-![Cripple](images/gallery/monsters/12.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cripple](images/gallery/monsters/12.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -409,7 +409,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#7 Hungry Plant</strong> — `27.anm` · sprays poison</summary>
 
-![Hungry Plant](images/gallery/monsters/27.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Hungry Plant](images/gallery/monsters/27.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -429,7 +429,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#8 Merchant</strong> — `34.anm` · sprays poison</summary>
 
-![Merchant](images/gallery/monsters/34.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Merchant](images/gallery/monsters/34.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -449,7 +449,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#9 Mugger</strong> — `39.anm` · sprays poison</summary>
 
-![Mugger](images/gallery/monsters/39.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mugger](images/gallery/monsters/39.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -469,7 +469,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#10 Skeleton</strong> — `45.anm` · sprays poison</summary>
 
-![Skeleton](images/gallery/monsters/45.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Skeleton](images/gallery/monsters/45.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -489,7 +489,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#11 Flesh Eater</strong> — `53.anm` · sprays poison</summary>
 
-![Flesh Eater](images/gallery/monsters/53.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Flesh Eater](images/gallery/monsters/53.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -509,7 +509,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#12 Poltergeist</strong> — `51.anm` · sprays poison</summary>
 
-![Poltergeist](images/gallery/monsters/51.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Poltergeist](images/gallery/monsters/51.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -529,7 +529,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#13 Fool</strong> — `60.anm` · sleep</summary>
 
-![Fool](images/gallery/monsters/60.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Fool](images/gallery/monsters/60.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -549,7 +549,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#14 Witch's Cat</strong> — `19.anm` · sprays poison</summary>
 
-![Witch's Cat](images/gallery/monsters/19.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Witch's Cat](images/gallery/monsters/19.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -569,7 +569,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#15 Mini Rex</strong> — `26.anm` · sprays poison</summary>
 
-![Mini Rex](images/gallery/monsters/26.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mini Rex](images/gallery/monsters/26.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -589,7 +589,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#16 Greedy Snitch</strong> — `08.anm` · sprays poison</summary>
 
-![Greedy Snitch](images/gallery/monsters/08.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Greedy Snitch](images/gallery/monsters/08.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -609,7 +609,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#17 Orc</strong> — `11.anm` · sprays poison</summary>
 
-![Orc](images/gallery/monsters/11.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Orc](images/gallery/monsters/11.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -629,7 +629,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#18 Beggar</strong> — `12.anm` · sprays poison</summary>
 
-![Beggar](images/gallery/monsters/12.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Beggar](images/gallery/monsters/12.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -649,7 +649,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#19 Sludge Beast</strong> — `14.anm` · sprays acid</summary>
 
-![Sludge Beast](images/gallery/monsters/14.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sludge Beast](images/gallery/monsters/14.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -669,7 +669,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#20 Blood Sucker</strong> — `16.anm` · sprays poison</summary>
 
-![Blood Sucker](images/gallery/monsters/16.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Blood Sucker](images/gallery/monsters/16.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -689,7 +689,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#21 Venomous Snake</strong> — `20.anm` · sprays poison</summary>
 
-![Venomous Snake](images/gallery/monsters/20.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Venomous Snake](images/gallery/monsters/20.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -709,7 +709,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#22 Screaming Pods</strong> — `27.anm` · sprays poison</summary>
 
-![Screaming Pods](images/gallery/monsters/27.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Screaming Pods](images/gallery/monsters/27.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -729,7 +729,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#23 Man-at-arms</strong> — `29.anm` · sprays poison</summary>
 
-![Man-at-arms](images/gallery/monsters/29.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Man-at-arms](images/gallery/monsters/29.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -749,7 +749,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#24 Conjurer</strong> — `36.anm` · energy blast</summary>
 
-![Conjurer](images/gallery/monsters/36.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Conjurer](images/gallery/monsters/36.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -769,7 +769,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#25 Neophyte Thief</strong> — `38.anm` · sprays poison</summary>
 
-![Neophyte Thief](images/gallery/monsters/38.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Neophyte Thief](images/gallery/monsters/38.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -789,7 +789,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#26 Zombie</strong> — `47.anm` · sprays poison</summary>
 
-![Zombie](images/gallery/monsters/47.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Zombie](images/gallery/monsters/47.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -809,7 +809,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#27 Brain Eater</strong> — `54.anm` · sleep</summary>
 
-![Brain Eater](images/gallery/monsters/54.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Brain Eater](images/gallery/monsters/54.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -829,7 +829,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#28 Inept Wizard</strong> — `37.anm` · lightning bolts</summary>
 
-![Inept Wizard](images/gallery/monsters/37.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Inept Wizard](images/gallery/monsters/37.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -849,7 +849,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#29 Phantasm</strong> — `10.anm` · sprays poison</summary>
 
-![Phantasm](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Phantasm](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -869,7 +869,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#30 Sprite</strong> — `57.anm` · casts a curse</summary>
 
-![Sprite](images/gallery/monsters/57.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sprite](images/gallery/monsters/57.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -889,7 +889,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#31 Thug Trainee</strong> — `39.anm` · sprays poison</summary>
 
-![Thug Trainee](images/gallery/monsters/39.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Thug Trainee](images/gallery/monsters/39.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -909,7 +909,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#32 Hypnobeetle</strong> — `02.anm` · sleep</summary>
 
-![Hypnobeetle](images/gallery/monsters/02.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Hypnobeetle](images/gallery/monsters/02.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -929,7 +929,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#33 Rabid Rodent</strong> — `04.anm` · sprays poison</summary>
 
-![Rabid Rodent](images/gallery/monsters/04.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Rabid Rodent](images/gallery/monsters/04.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -949,7 +949,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#34 Gnome Elder</strong> — `07.anm` · pain</summary>
 
-![Gnome Elder](images/gallery/monsters/07.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gnome Elder](images/gallery/monsters/07.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -969,7 +969,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#35 Winged Steed</strong> — `21.anm` · breathes fire</summary>
 
-![Winged Steed](images/gallery/monsters/21.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Winged Steed](images/gallery/monsters/21.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -989,7 +989,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#36 Giant Lizard</strong> — `26.anm` · sprays poison</summary>
 
-![Giant Lizard](images/gallery/monsters/26.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Giant Lizard](images/gallery/monsters/26.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1009,7 +1009,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#37 Foot Soldier</strong> — `29.anm` · sprays poison</summary>
 
-![Foot Soldier](images/gallery/monsters/29.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Foot Soldier](images/gallery/monsters/29.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1029,7 +1029,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#38 Ranger</strong> — `32.anm` · sprays poison</summary>
 
-![Ranger](images/gallery/monsters/32.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ranger](images/gallery/monsters/32.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1049,7 +1049,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#39 Soldier</strong> — `33.anm` · sprays poison</summary>
 
-![Soldier](images/gallery/monsters/33.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Soldier](images/gallery/monsters/33.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1069,7 +1069,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#40 Friar</strong> — `34.anm` · energy blast</summary>
 
-![Friar](images/gallery/monsters/34.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Friar](images/gallery/monsters/34.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1089,7 +1089,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#41 Burglar</strong> — `38.anm` · sprays poison</summary>
 
-![Burglar](images/gallery/monsters/38.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Burglar](images/gallery/monsters/38.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1109,7 +1109,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#42 Killer Cadaver</strong> — `50.anm` · explodes</summary>
 
-![Killer Cadaver](images/gallery/monsters/50.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Killer Cadaver](images/gallery/monsters/50.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1129,7 +1129,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#43 Ghoul</strong> — `53.anm` · sprays poison</summary>
 
-![Ghoul](images/gallery/monsters/53.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ghoul](images/gallery/monsters/53.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1149,7 +1149,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#44 Juggler</strong> — `60.anm` · juggles party</summary>
 
-![Juggler](images/gallery/monsters/60.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Juggler](images/gallery/monsters/60.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1169,7 +1169,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#45 Carnage Spirit</strong> — `52.anm` · sprays poison</summary>
 
-![Carnage Spirit](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Carnage Spirit](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1189,7 +1189,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#46 Kobold Captain</strong> — `05.anm` · sprays poison</summary>
 
-![Kobold Captain](images/gallery/monsters/05.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Kobold Captain](images/gallery/monsters/05.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1209,7 +1209,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#47 Brainless One</strong> — `48.anm` · sprays poison</summary>
 
-![Brainless One](images/gallery/monsters/48.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Brainless One](images/gallery/monsters/48.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1229,7 +1229,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#48 Arachnoid</strong> — `01.anm` · sprays poison</summary>
 
-![Arachnoid](images/gallery/monsters/01.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Arachnoid](images/gallery/monsters/01.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1249,7 +1249,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#49 Insect Plague</strong> — `03.anm` · swarms</summary>
 
-![Insect Plague](images/gallery/monsters/03.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Insect Plague](images/gallery/monsters/03.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1269,7 +1269,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#50 Crazed Dwarf</strong> — `06.anm` · frenzies</summary>
 
-![Crazed Dwarf](images/gallery/monsters/06.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Crazed Dwarf](images/gallery/monsters/06.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1289,7 +1289,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#51 Hermit</strong> — `07.anm` · sprays poison</summary>
 
-![Hermit](images/gallery/monsters/07.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Hermit](images/gallery/monsters/07.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1309,7 +1309,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#52 Mutant Swine</strong> — `11.anm` · sprays poison</summary>
 
-![Mutant Swine](images/gallery/monsters/11.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mutant Swine](images/gallery/monsters/11.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1329,7 +1329,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#53 Swamp Dog</strong> — `18.anm` · sprays poison</summary>
 
-![Swamp Dog](images/gallery/monsters/18.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Swamp Dog](images/gallery/monsters/18.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1349,7 +1349,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#54 Deadly Rattler</strong> — `20.anm` · sprays poison</summary>
 
-![Deadly Rattler](images/gallery/monsters/20.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Deadly Rattler](images/gallery/monsters/20.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1369,7 +1369,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#55 Woodsman</strong> — `32.anm` · sprays poison</summary>
 
-![Woodsman](images/gallery/monsters/32.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Woodsman](images/gallery/monsters/32.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1389,7 +1389,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#56 Ninja</strong> — `40.anm` · sprays poison</summary>
 
-![Ninja](images/gallery/monsters/40.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ninja](images/gallery/monsters/40.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1409,7 +1409,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#57 Squire</strong> — `44.anm` · sprays poison</summary>
 
-![Squire](images/gallery/monsters/44.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Squire](images/gallery/monsters/44.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1429,7 +1429,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#58 Dancing Bones</strong> — `45.anm` · sprays poison</summary>
 
-![Dancing Bones](images/gallery/monsters/45.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dancing Bones](images/gallery/monsters/45.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1449,7 +1449,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#59 Dancing Dead</strong> — `49.anm` · sprays poison</summary>
 
-![Dancing Dead](images/gallery/monsters/49.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dancing Dead](images/gallery/monsters/49.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1469,7 +1469,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#60 Cursed Corpse</strong> — `50.anm` · sprays poison</summary>
 
-![Cursed Corpse](images/gallery/monsters/50.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cursed Corpse](images/gallery/monsters/50.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1489,7 +1489,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#61 Nasty Witch</strong> — `58.anm` · pain</summary>
 
-![Nasty Witch](images/gallery/monsters/58.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Nasty Witch](images/gallery/monsters/58.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1509,7 +1509,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#62 Super Sprite</strong> — `57.anm` · casts a curse</summary>
 
-![Super Sprite](images/gallery/monsters/57.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Super Sprite](images/gallery/monsters/57.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1529,7 +1529,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#63 Cat Corpse</strong> — `19.anm` · sprays poison</summary>
 
-![Cat Corpse](images/gallery/monsters/19.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cat Corpse](images/gallery/monsters/19.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1549,7 +1549,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#64 Giant Scorpion</strong> — `02.anm` · sprays poison</summary>
 
-![Giant Scorpion](images/gallery/monsters/02.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Giant Scorpion](images/gallery/monsters/02.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1569,7 +1569,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#65 Killer Bees</strong> — `03.anm` · swarms</summary>
 
-![Killer Bees](images/gallery/monsters/03.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Killer Bees](images/gallery/monsters/03.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1589,7 +1589,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#66 Minor Demon</strong> — `09.anm` · energy blast</summary>
 
-![Minor Demon](images/gallery/monsters/09.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Minor Demon](images/gallery/monsters/09.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1609,7 +1609,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#67 Hunchback</strong> — `12.anm` · sprays poison</summary>
 
-![Hunchback](images/gallery/monsters/12.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Hunchback](images/gallery/monsters/12.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1629,7 +1629,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#68 Giant Ogre</strong> — `15.anm` · sprays poison</summary>
 
-![Giant Ogre](images/gallery/monsters/15.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Giant Ogre](images/gallery/monsters/15.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1649,7 +1649,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#69 Werebat</strong> — `16.anm` · sprays poison</summary>
 
-![Werebat](images/gallery/monsters/16.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Werebat](images/gallery/monsters/16.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1669,7 +1669,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#70 Wind Mare</strong> — `21.anm` · sprays poison</summary>
 
-![Wind Mare](images/gallery/monsters/21.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Wind Mare](images/gallery/monsters/21.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1689,7 +1689,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#71 Werebull</strong> — `22.anm` · sprays poison</summary>
 
-![Werebull](images/gallery/monsters/22.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Werebull](images/gallery/monsters/22.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1709,7 +1709,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#72 Snapping Spore</strong> — `27.anm` · explodes</summary>
 
-![Snapping Spore](images/gallery/monsters/27.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Snapping Spore](images/gallery/monsters/27.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1729,7 +1729,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#73 Cavalier</strong> — `31.anm` · sprays poison</summary>
 
-![Cavalier](images/gallery/monsters/31.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cavalier](images/gallery/monsters/31.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1749,7 +1749,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#74 Druid</strong> — `36.anm` · silence</summary>
 
-![Druid](images/gallery/monsters/36.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Druid](images/gallery/monsters/36.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1769,7 +1769,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#75 Crazed Native</strong> — `42.anm` · frenzies</summary>
 
-![Crazed Native](images/gallery/monsters/42.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Crazed Native](images/gallery/monsters/42.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1789,7 +1789,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#76 Coffin Creep</strong> — `49.anm` · drains magic</summary>
 
-![Coffin Creep](images/gallery/monsters/49.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Coffin Creep](images/gallery/monsters/49.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1809,7 +1809,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#77 Gargoyle</strong> — `53.anm` · sprays poison</summary>
 
-![Gargoyle](images/gallery/monsters/53.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gargoyle](images/gallery/monsters/53.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1829,7 +1829,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#78 Vampiric Rat</strong> — `04.anm` · sprays poison</summary>
 
-![Vampiric Rat](images/gallery/monsters/04.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Vampiric Rat](images/gallery/monsters/04.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1849,7 +1849,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#79 Cursed Slayer</strong> — `22.anm` · sprays poison</summary>
 
-![Cursed Slayer](images/gallery/monsters/22.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cursed Slayer](images/gallery/monsters/22.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1869,7 +1869,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#80 Viking</strong> — `06.anm` · sprays poison</summary>
 
-![Viking](images/gallery/monsters/06.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Viking](images/gallery/monsters/06.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1889,7 +1889,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#81 Gnome</strong> — `07.anm` · sprays poison</summary>
 
-![Gnome](images/gallery/monsters/07.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gnome](images/gallery/monsters/07.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1909,7 +1909,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#82 Minor Devil</strong> — `10.anm` · fireballs</summary>
 
-![Minor Devil](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Minor Devil](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1929,7 +1929,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#83 Warrior Boar</strong> — `11.anm` · sprays poison</summary>
 
-![Warrior Boar](images/gallery/monsters/11.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Warrior Boar](images/gallery/monsters/11.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1949,7 +1949,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#84 Cockatrice</strong> — `17.anm` · sprays poison</summary>
 
-![Cockatrice](images/gallery/monsters/17.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cockatrice](images/gallery/monsters/17.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1969,7 +1969,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#85 Killer Canine</strong> — `18.anm` · sprays poison</summary>
 
-![Killer Canine](images/gallery/monsters/18.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Killer Canine](images/gallery/monsters/18.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -1989,7 +1989,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#86 Killer Cobra</strong> — `20.anm` · sprays poison</summary>
 
-![Killer Cobra](images/gallery/monsters/20.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Killer Cobra](images/gallery/monsters/20.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2009,7 +2009,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#87 Champion</strong> — `28.anm` · sprays poison</summary>
 
-![Champion](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Champion](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2029,7 +2029,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#88 Gate Keeper</strong> — `29.anm` · sprays poison</summary>
 
-![Gate Keeper](images/gallery/monsters/29.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gate Keeper](images/gallery/monsters/29.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2049,7 +2049,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#89 Shaman</strong> — `34.anm` · paralyze</summary>
 
-![Shaman](images/gallery/monsters/34.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Shaman](images/gallery/monsters/34.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2069,7 +2069,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#90 Illusionist</strong> — `37.anm` · drains spell level</summary>
 
-![Illusionist](images/gallery/monsters/37.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Illusionist](images/gallery/monsters/37.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2089,7 +2089,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#91 Mounted Patrol</strong> — `44.anm` · sprays poison</summary>
 
-![Mounted Patrol](images/gallery/monsters/44.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mounted Patrol](images/gallery/monsters/44.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2109,7 +2109,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#92 Night Stalker</strong> — `46.anm` · sprays poison</summary>
 
-![Night Stalker](images/gallery/monsters/46.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Night Stalker](images/gallery/monsters/46.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2129,7 +2129,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#93 Wraith</strong> — `51.anm` · sprays poison</summary>
 
-![Wraith](images/gallery/monsters/51.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Wraith](images/gallery/monsters/51.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2149,7 +2149,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#94 Mad Peasant</strong> — `12.anm` · frenzies</summary>
 
-![Mad Peasant](images/gallery/monsters/12.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mad Peasant](images/gallery/monsters/12.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2169,7 +2169,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#95 Canine Creep</strong> — `05.anm` · sprays poison</summary>
 
-![Canine Creep](images/gallery/monsters/05.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Canine Creep](images/gallery/monsters/05.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2189,7 +2189,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#96 Dinobug</strong> — `02.anm` · sprays poison</summary>
 
-![Dinobug](images/gallery/monsters/02.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dinobug](images/gallery/monsters/02.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2209,7 +2209,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#97 Swarming Wasps</strong> — `03.anm` · swarms</summary>
 
-![Swarming Wasps](images/gallery/monsters/03.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Swarming Wasps](images/gallery/monsters/03.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2229,7 +2229,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#98 Leprechaun</strong> — `08.anm` · vaporizes valuables</summary>
 
-![Leprechaun](images/gallery/monsters/08.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Leprechaun](images/gallery/monsters/08.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2249,7 +2249,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#99 Flaming Fear</strong> — `09.anm` · breathes fire</summary>
 
-![Flaming Fear](images/gallery/monsters/09.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Flaming Fear](images/gallery/monsters/09.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2269,7 +2269,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#100 Leper</strong> — `12.anm` · sprays poison</summary>
 
-![Leper](images/gallery/monsters/12.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Leper](images/gallery/monsters/12.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2289,7 +2289,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#101 Troll</strong> — `13.anm` · sprays poison</summary>
 
-![Troll](images/gallery/monsters/13.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Troll](images/gallery/monsters/13.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2309,7 +2309,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#102 Acidic Blob</strong> — `14.anm` · sprays acid</summary>
 
-![Acidic Blob](images/gallery/monsters/14.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Acidic Blob](images/gallery/monsters/14.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2329,7 +2329,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#103 Werewolf</strong> — `18.anm` · sprays poison</summary>
 
-![Werewolf](images/gallery/monsters/18.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Werewolf](images/gallery/monsters/18.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2349,7 +2349,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#104 Pyro Hydra</strong> — `25.anm` · breathes fire</summary>
 
-![Pyro Hydra](images/gallery/monsters/25.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Pyro Hydra](images/gallery/monsters/25.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2369,7 +2369,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#105 Castle Guard</strong> — `33.anm` · sprays poison</summary>
 
-![Castle Guard](images/gallery/monsters/33.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Castle Guard](images/gallery/monsters/33.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2389,7 +2389,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#106 Thief</strong> — `39.anm` · sprays poison</summary>
 
-![Thief](images/gallery/monsters/39.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Thief](images/gallery/monsters/39.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2409,7 +2409,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#107 Warrior Maiden</strong> — `42.anm` · sprays poison</summary>
 
-![Warrior Maiden](images/gallery/monsters/42.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Warrior Maiden](images/gallery/monsters/42.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2429,7 +2429,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#108 Swamp Thing</strong> — `50.anm` · sprays poison</summary>
 
-![Swamp Thing](images/gallery/monsters/50.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Swamp Thing](images/gallery/monsters/50.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2449,7 +2449,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#109 Iron Wizard</strong> — `59.anm` · fireballs</summary>
 
-![Iron Wizard](images/gallery/monsters/59.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Iron Wizard](images/gallery/monsters/59.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2469,7 +2469,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#110 Mutant</strong> — `47.anm` · energy blast</summary>
 
-![Mutant](images/gallery/monsters/47.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mutant](images/gallery/monsters/47.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2489,7 +2489,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#111 Strangler</strong> — `48.anm` · paralyze</summary>
 
-![Strangler](images/gallery/monsters/48.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Strangler](images/gallery/monsters/48.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2509,7 +2509,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#112 Dwarven Knight</strong> — `06.anm` · sprays poison</summary>
 
-![Dwarven Knight](images/gallery/monsters/06.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dwarven Knight](images/gallery/monsters/06.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2529,7 +2529,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#113 Horned Fiend</strong> — `10.anm` · gazes</summary>
 
-![Horned Fiend](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Horned Fiend](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2549,7 +2549,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#114 Swamp Beast</strong> — `13.anm` · sprays acid</summary>
 
-![Swamp Beast](images/gallery/monsters/13.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Swamp Beast](images/gallery/monsters/13.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2569,7 +2569,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#115 Hill Giant</strong> — `15.anm` · sprays poison</summary>
 
-![Hill Giant](images/gallery/monsters/15.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Hill Giant](images/gallery/monsters/15.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2589,7 +2589,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#116 Wyvern</strong> — `23.anm` · sprays poison</summary>
 
-![Wyvern](images/gallery/monsters/23.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Wyvern](images/gallery/monsters/23.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2609,7 +2609,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#117 Earth Wyrm</strong> — `24.anm` · breathes fire</summary>
 
-![Earth Wyrm](images/gallery/monsters/24.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Earth Wyrm](images/gallery/monsters/24.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2629,7 +2629,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#118 White Knight</strong> — `31.anm` · sprays poison</summary>
 
-![White Knight](images/gallery/monsters/31.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![White Knight](images/gallery/monsters/31.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2649,7 +2649,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#119 Necromancer</strong> — `36.anm` · fingers of death</summary>
 
-![Necromancer](images/gallery/monsters/36.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Necromancer](images/gallery/monsters/36.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2669,7 +2669,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#120 Mountain Man</strong> — `43.anm` · sprays poison</summary>
 
-![Mountain Man](images/gallery/monsters/43.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mountain Man](images/gallery/monsters/43.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2689,7 +2689,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#121 Gravewalker</strong> — `50.anm` · sprays poison</summary>
 
-![Gravewalker](images/gallery/monsters/50.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gravewalker](images/gallery/monsters/50.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2709,7 +2709,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#122 Phantom</strong> — `51.anm` · drains magic</summary>
 
-![Phantom](images/gallery/monsters/51.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Phantom](images/gallery/monsters/51.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2729,7 +2729,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#123 Lost Soul</strong> — `52.anm` · drains spell level</summary>
 
-![Lost Soul](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Lost Soul](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2749,7 +2749,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#124 Slasher</strong> — `53.anm` · sprays poison</summary>
 
-![Slasher](images/gallery/monsters/53.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Slasher](images/gallery/monsters/53.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2769,7 +2769,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#125 Guardian</strong> — `54.anm` · breathes gas</summary>
 
-![Guardian](images/gallery/monsters/54.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Guardian](images/gallery/monsters/54.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2789,7 +2789,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#126 Seductress</strong> — `58.anm` · paralyze</summary>
 
-![Seductress](images/gallery/monsters/58.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Seductress](images/gallery/monsters/58.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2809,7 +2809,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#127 Pixie</strong> — `57.anm` · casts a curse</summary>
 
-![Pixie](images/gallery/monsters/57.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Pixie](images/gallery/monsters/57.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2829,7 +2829,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#128 Lightning Bugs</strong> — `03.anm` · breathes lightning</summary>
 
-![Lightning Bugs](images/gallery/monsters/03.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Lightning Bugs](images/gallery/monsters/03.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2849,7 +2849,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#129 Trickster</strong> — `08.anm` · sprays poison</summary>
 
-![Trickster](images/gallery/monsters/08.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Trickster](images/gallery/monsters/08.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2869,7 +2869,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#130 Griffin</strong> — `17.anm` · sprays poison</summary>
 
-![Griffin](images/gallery/monsters/17.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Griffin](images/gallery/monsters/17.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2889,7 +2889,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#131 Pegasus</strong> — `21.anm` · sprays poison</summary>
 
-![Pegasus](images/gallery/monsters/21.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Pegasus](images/gallery/monsters/21.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2909,7 +2909,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#132 Gorgon</strong> — `22.anm` · gazes</summary>
 
-![Gorgon](images/gallery/monsters/22.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gorgon](images/gallery/monsters/22.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2929,7 +2929,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#133 Cloud Dragon</strong> — `23.anm` · breathes cold</summary>
 
-![Cloud Dragon](images/gallery/monsters/23.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cloud Dragon](images/gallery/monsters/23.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2949,7 +2949,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#134 Troubadour</strong> — `28.anm` · sprays poison</summary>
 
-![Troubadour](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Troubadour](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2969,7 +2969,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#135 Paladin</strong> — `30.anm` · sprays poison</summary>
 
-![Paladin](images/gallery/monsters/30.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Paladin](images/gallery/monsters/30.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -2989,7 +2989,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#136 Elf Warrior</strong> — `32.anm` · sprays poison</summary>
 
-![Elf Warrior](images/gallery/monsters/32.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Elf Warrior](images/gallery/monsters/32.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3009,7 +3009,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#137 Priest</strong> — `34.anm` · paralyze</summary>
 
-![Priest](images/gallery/monsters/34.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Priest](images/gallery/monsters/34.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3029,7 +3029,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#138 Assassin</strong> — `40.anm` · sprays poison</summary>
 
-![Assassin](images/gallery/monsters/40.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Assassin](images/gallery/monsters/40.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3049,7 +3049,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#139 Amazon</strong> — `42.anm` · sprays poison</summary>
 
-![Amazon](images/gallery/monsters/42.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Amazon](images/gallery/monsters/42.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3069,7 +3069,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#140 Grim Reaper</strong> — `46.anm` · fingers of death</summary>
 
-![Grim Reaper](images/gallery/monsters/46.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Grim Reaper](images/gallery/monsters/46.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3089,7 +3089,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#141 Mummy</strong> — `49.anm` · sprays poison</summary>
 
-![Mummy](images/gallery/monsters/49.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mummy](images/gallery/monsters/49.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3109,7 +3109,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#142 Bonehead</strong> — `45.anm` · explodes</summary>
 
-![Bonehead](images/gallery/monsters/45.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Bonehead](images/gallery/monsters/45.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3129,7 +3129,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#143 Melting Man</strong> — `47.anm` · sprays poison</summary>
 
-![Melting Man](images/gallery/monsters/47.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Melting Man](images/gallery/monsters/47.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3149,7 +3149,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#144 Demon Soldier</strong> — `05.anm` · sprays poison</summary>
 
-![Demon Soldier](images/gallery/monsters/05.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Demon Soldier](images/gallery/monsters/05.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3169,7 +3169,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#145 Fire Devil</strong> — `09.anm` · fireballs</summary>
 
-![Fire Devil](images/gallery/monsters/09.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Fire Devil](images/gallery/monsters/09.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3189,7 +3189,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#146 Apparition</strong> — `10.anm` · sprays poison</summary>
 
-![Apparition](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Apparition](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3209,7 +3209,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#147 Vampire</strong> — `16.anm` · lightning bolts</summary>
 
-![Vampire](images/gallery/monsters/16.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Vampire](images/gallery/monsters/16.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3229,7 +3229,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#148 Frost Dragon</strong> — `23.anm` · breathes cold</summary>
 
-![Frost Dragon](images/gallery/monsters/23.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Frost Dragon](images/gallery/monsters/23.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3249,7 +3249,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#149 Dinosaur</strong> — `26.anm` · sprays poison</summary>
 
-![Dinosaur](images/gallery/monsters/26.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dinosaur](images/gallery/monsters/26.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3269,7 +3269,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#150 Avenger</strong> — `31.anm` · sprays poison</summary>
 
-![Avenger](images/gallery/monsters/31.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Avenger](images/gallery/monsters/31.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3289,7 +3289,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#151 Court Bowman</strong> — `33.anm` · sprays poison</summary>
 
-![Court Bowman](images/gallery/monsters/33.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Court Bowman](images/gallery/monsters/33.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3309,7 +3309,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#152 Holy Man</strong> — `35.anm` · invokes power</summary>
 
-![Holy Man](images/gallery/monsters/35.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Holy Man](images/gallery/monsters/35.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3329,7 +3329,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#153 Court Mage</strong> — `37.anm` · super shock</summary>
 
-![Court Mage](images/gallery/monsters/37.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Court Mage](images/gallery/monsters/37.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3349,7 +3349,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#154 Warlock</strong> — `37.anm` · disintegrate</summary>
 
-![Warlock](images/gallery/monsters/37.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Warlock](images/gallery/monsters/37.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3369,7 +3369,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#155 Barbarian</strong> — `42.anm` · sprays poison</summary>
 
-![Barbarian](images/gallery/monsters/42.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Barbarian](images/gallery/monsters/42.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3389,7 +3389,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#156 Royal Horseman</strong> — `44.anm` · sprays poison</summary>
 
-![Royal Horseman](images/gallery/monsters/44.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Royal Horseman](images/gallery/monsters/44.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3409,7 +3409,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#157 Court Jester</strong> — `60.anm` · juggles party</summary>
 
-![Court Jester](images/gallery/monsters/60.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Court Jester](images/gallery/monsters/60.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3429,7 +3429,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#158 Fire Faery</strong> — `57.anm` · breathes fire</summary>
 
-![Fire Faery](images/gallery/monsters/57.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Fire Faery](images/gallery/monsters/57.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3449,7 +3449,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#159 Thug Leader</strong> — `39.anm` · sprays poison</summary>
 
-![Thug Leader](images/gallery/monsters/39.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Thug Leader](images/gallery/monsters/39.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3469,7 +3469,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#160 Dino Spider</strong> — `01.anm` · sprays poison</summary>
 
-![Dino Spider](images/gallery/monsters/01.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dino Spider](images/gallery/monsters/01.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3489,7 +3489,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#161 Plant Golem</strong> — `13.anm` · sprays poison</summary>
 
-![Plant Golem](images/gallery/monsters/13.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Plant Golem](images/gallery/monsters/13.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3509,7 +3509,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#162 Stone Golem</strong> — `15.anm` · sprays poison</summary>
 
-![Stone Golem](images/gallery/monsters/15.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Stone Golem](images/gallery/monsters/15.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3529,7 +3529,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#163 War Eagle</strong> — `17.anm` · sprays poison</summary>
 
-![War Eagle](images/gallery/monsters/17.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![War Eagle](images/gallery/monsters/17.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3549,7 +3549,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#164 Guardian Hound</strong> — `18.anm` · breathes acid</summary>
 
-![Guardian Hound](images/gallery/monsters/18.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Guardian Hound](images/gallery/monsters/18.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3569,7 +3569,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#165 Minotaur</strong> — `22.anm` · fireballs</summary>
 
-![Minotaur](images/gallery/monsters/22.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Minotaur](images/gallery/monsters/22.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3589,7 +3589,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#166 Fire Dragon</strong> — `24.anm` · breathes fire</summary>
 
-![Fire Dragon](images/gallery/monsters/24.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Fire Dragon](images/gallery/monsters/24.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3609,7 +3609,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#167 Shadow Rogue</strong> — `38.anm` · sprays poison</summary>
 
-![Shadow Rogue](images/gallery/monsters/38.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Shadow Rogue](images/gallery/monsters/38.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3629,7 +3629,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#168 Crusader</strong> — `30.anm` · sprays poison</summary>
 
-![Crusader](images/gallery/monsters/30.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Crusader](images/gallery/monsters/30.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3649,7 +3649,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#169 Chancellor</strong> — `35.anm` · super shock</summary>
 
-![Chancellor](images/gallery/monsters/35.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Chancellor](images/gallery/monsters/35.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3669,7 +3669,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#170 Ghost</strong> — `51.anm` · sprays poison</summary>
 
-![Ghost](images/gallery/monsters/51.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ghost](images/gallery/monsters/51.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3689,7 +3689,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#171 Dead Head</strong> — `54.anm` · sprays poison</summary>
 
-![Dead Head](images/gallery/monsters/54.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dead Head](images/gallery/monsters/54.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3709,7 +3709,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#172 Enchantress</strong> — `58.anm` · dancing sword</summary>
 
-![Enchantress](images/gallery/monsters/58.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Enchantress](images/gallery/monsters/58.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3729,7 +3729,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#173 Warbot</strong> — `59.anm` · disintegrate</summary>
 
-![Warbot](images/gallery/monsters/59.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Warbot](images/gallery/monsters/59.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3749,7 +3749,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#174 Stalker</strong> — `19.anm` · sprays poison</summary>
 
-![Stalker](images/gallery/monsters/19.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Stalker](images/gallery/monsters/19.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3769,7 +3769,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#175 Hatchet Man</strong> — `43.anm` · sprays poison</summary>
 
-![Hatchet Man](images/gallery/monsters/43.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Hatchet Man](images/gallery/monsters/43.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3789,7 +3789,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#176 Dwarven Elder</strong> — `06.anm` · sprays poison</summary>
 
-![Dwarven Elder](images/gallery/monsters/06.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dwarven Elder](images/gallery/monsters/06.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3809,7 +3809,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#177 Ooze Warrior</strong> — `14.anm` · sprays acid</summary>
 
-![Ooze Warrior](images/gallery/monsters/14.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ooze Warrior](images/gallery/monsters/14.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3829,7 +3829,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#178 Roc</strong> — `17.anm` · sprays poison</summary>
 
-![Roc](images/gallery/monsters/17.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Roc](images/gallery/monsters/17.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3849,7 +3849,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#179 Dagger Jaw</strong> — `20.anm` · sprays poison</summary>
 
-![Dagger Jaw](images/gallery/monsters/20.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dagger Jaw](images/gallery/monsters/20.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3869,7 +3869,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#180 Armored Dragon</strong> — `23.anm` · breathes gas</summary>
 
-![Armored Dragon](images/gallery/monsters/23.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Armored Dragon](images/gallery/monsters/23.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3889,7 +3889,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#181 Tyrannosaurus</strong> — `26.anm` · sprays poison</summary>
 
-![Tyrannosaurus](images/gallery/monsters/26.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Tyrannosaurus](images/gallery/monsters/26.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3909,7 +3909,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#182 Valiant Knight</strong> — `28.anm` · sprays poison</summary>
 
-![Valiant Knight](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Valiant Knight](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3929,7 +3929,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#183 Endless Knight</strong> — `29.anm` · sprays poison</summary>
 
-![Endless Knight](images/gallery/monsters/29.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Endless Knight](images/gallery/monsters/29.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3949,7 +3949,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#184 Archer</strong> — `33.anm` · lightning bolts</summary>
 
-![Archer](images/gallery/monsters/33.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Archer](images/gallery/monsters/33.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3969,7 +3969,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#185 Wizard</strong> — `37.anm` · incinerate</summary>
 
-![Wizard](images/gallery/monsters/37.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Wizard](images/gallery/monsters/37.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -3989,7 +3989,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#186 Crypt Fiend</strong> — `49.anm` · fingers of death</summary>
 
-![Crypt Fiend](images/gallery/monsters/49.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Crypt Fiend](images/gallery/monsters/49.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4009,7 +4009,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#187 Phase Spirit</strong> — `52.anm` · drains magic</summary>
 
-![Phase Spirit](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Phase Spirit](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4029,7 +4029,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#188 Sorceress</strong> — `58.anm` · incinerate</summary>
 
-![Sorceress](images/gallery/monsters/58.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sorceress](images/gallery/monsters/58.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4049,7 +4049,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#189 Mystic Clown</strong> — `60.anm` · juggles party</summary>
 
-![Mystic Clown](images/gallery/monsters/60.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mystic Clown](images/gallery/monsters/60.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4069,7 +4069,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#190 Spido Bug</strong> — `01.anm` · sprays poison</summary>
 
-![Spido Bug](images/gallery/monsters/01.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Spido Bug](images/gallery/monsters/01.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4089,7 +4089,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#191 Living Dead</strong> — `47.anm` · fingers of death</summary>
 
-![Living Dead](images/gallery/monsters/47.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Living Dead](images/gallery/monsters/47.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4109,7 +4109,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#192 Devil's Mouse</strong> — `04.anm` · sprays poison</summary>
 
-![Devil's Mouse](images/gallery/monsters/04.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Devil's Mouse](images/gallery/monsters/04.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4129,7 +4129,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#193 Fire Elemental</strong> — `09.anm` · breathes fire</summary>
 
-![Fire Elemental](images/gallery/monsters/09.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Fire Elemental](images/gallery/monsters/09.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4149,7 +4149,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#194 Air Elemental</strong> — `52.anm` · breathes cold</summary>
 
-![Air Elemental](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Air Elemental](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4169,7 +4169,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#195 Mist Rider</strong> — `21.anm` · breathes cold</summary>
 
-![Mist Rider](images/gallery/monsters/21.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mist Rider](images/gallery/monsters/21.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4189,7 +4189,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#196 Magic Serpent</strong> — `24.anm` · breathes gas</summary>
 
-![Magic Serpent](images/gallery/monsters/24.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Magic Serpent](images/gallery/monsters/24.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4209,7 +4209,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#197 Cron Man Trap</strong> — `27.anm` · explodes</summary>
 
-![Cron Man Trap](images/gallery/monsters/27.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cron Man Trap](images/gallery/monsters/27.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4229,7 +4229,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#198 Dark Knight</strong> — `28.anm` · sprays poison</summary>
 
-![Dark Knight](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dark Knight](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4249,7 +4249,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#199 Sorcerer</strong> — `36.anm` · inferno</summary>
 
-![Sorcerer](images/gallery/monsters/36.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sorcerer](images/gallery/monsters/36.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4269,7 +4269,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#200 Kensai</strong> — `40.anm` · sprays poison</summary>
 
-![Kensai](images/gallery/monsters/40.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Kensai](images/gallery/monsters/40.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4289,7 +4289,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#201 Jouster</strong> — `44.anm` · sprays poison</summary>
 
-![Jouster](images/gallery/monsters/44.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Jouster](images/gallery/monsters/44.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4309,7 +4309,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#202 Devil's Envoy</strong> — `46.anm` · fireballs</summary>
 
-![Devil's Envoy](images/gallery/monsters/46.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Devil's Envoy](images/gallery/monsters/46.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4329,7 +4329,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#203 Ethereal Being</strong> — `52.anm` · sprays poison</summary>
 
-![Ethereal Being](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ethereal Being](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4349,7 +4349,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#204 Death's Agent</strong> — `54.anm` · lightning bolts</summary>
 
-![Death's Agent](images/gallery/monsters/54.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Death's Agent](images/gallery/monsters/54.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4369,7 +4369,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#205 Alien Probe</strong> — `59.anm` · incinerate</summary>
 
-![Alien Probe](images/gallery/monsters/59.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Alien Probe](images/gallery/monsters/59.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4389,7 +4389,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#206 Element Hydra</strong> — `25.anm` · breathes energy</summary>
 
-![Element Hydra](images/gallery/monsters/25.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Element Hydra](images/gallery/monsters/25.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4409,7 +4409,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#207 Monster Masher</strong> — `48.anm` · disintegrate</summary>
 
-![Monster Masher](images/gallery/monsters/48.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Monster Masher](images/gallery/monsters/48.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4429,7 +4429,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#208 Devil King</strong> — `10.anm` · implosion</summary>
 
-![Devil King](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Devil King](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4449,7 +4449,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#209 Titan</strong> — `15.anm` · dancing sword</summary>
 
-![Titan](images/gallery/monsters/15.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Titan](images/gallery/monsters/15.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4469,7 +4469,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#210 Ancient Dragon</strong> — `24.anm` · breathes energy</summary>
 
-![Ancient Dragon](images/gallery/monsters/24.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Ancient Dragon](images/gallery/monsters/24.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4489,7 +4489,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#211 Reptoid</strong> — `26.anm` · sprays poison</summary>
 
-![Reptoid](images/gallery/monsters/26.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Reptoid](images/gallery/monsters/26.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4509,7 +4509,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#212 Cuisinart</strong> — `28.anm` · frenzies</summary>
 
-![Cuisinart](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cuisinart](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4529,7 +4529,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#213 Holy Warrior</strong> — `30.anm` · sprays poison</summary>
 
-![Holy Warrior](images/gallery/monsters/30.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Holy Warrior](images/gallery/monsters/30.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4549,7 +4549,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#214 Elven Archer</strong> — `32.anm` · sprays poison</summary>
 
-![Elven Archer](images/gallery/monsters/32.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Elven Archer](images/gallery/monsters/32.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4569,7 +4569,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#215 High Priest</strong> — `35.anm` · invokes power</summary>
 
-![High Priest](images/gallery/monsters/35.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![High Priest](images/gallery/monsters/35.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4589,7 +4589,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#216 Master Robber</strong> — `38.anm` · vaporizes valuables</summary>
 
-![Master Robber](images/gallery/monsters/38.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Master Robber](images/gallery/monsters/38.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4609,7 +4609,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#217 Master Ninja</strong> — `40.anm` · sprays poison</summary>
 
-![Master Ninja](images/gallery/monsters/40.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Master Ninja](images/gallery/monsters/40.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4629,7 +4629,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#218 Lich Lord</strong> — `46.anm` · implosion</summary>
 
-![Lich Lord](images/gallery/monsters/46.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Lich Lord](images/gallery/monsters/46.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4649,7 +4649,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#219 Time Lord</strong> — `52.anm` · invokes power</summary>
 
-![Time Lord](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Time Lord](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4669,7 +4669,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#220 Orc God</strong> — `11.anm` · sprays poison</summary>
 
-![Orc God](images/gallery/monsters/11.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Orc God](images/gallery/monsters/11.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4689,7 +4689,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#221 Death in a Box</strong> — `59.anm` · disintegrate</summary>
 
-![Death in a Box](images/gallery/monsters/59.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Death in a Box](images/gallery/monsters/59.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4709,7 +4709,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#222 Mega Troll</strong> — `13.anm` · sprays poison</summary>
 
-![Mega Troll](images/gallery/monsters/13.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mega Troll](images/gallery/monsters/13.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4729,7 +4729,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#223 Cat from Hell</strong> — `19.anm` · invokes power</summary>
 
-![Cat from Hell](images/gallery/monsters/19.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cat from Hell](images/gallery/monsters/19.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4749,7 +4749,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#224 Earth Elementl</strong> — `54.anm` · breathes acid</summary>
 
-![Earth Elementl](images/gallery/monsters/54.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Earth Elementl](images/gallery/monsters/54.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4769,7 +4769,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#225 Water Elementl</strong> — `14.anm` · breathes cold</summary>
 
-![Water Elementl](images/gallery/monsters/14.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Water Elementl](images/gallery/monsters/14.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4789,7 +4789,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#226 Gnasher</strong> — `55.anm` · sprays poison</summary>
 
-![Gnasher](images/gallery/monsters/55.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gnasher](images/gallery/monsters/55.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4809,7 +4809,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#227 Chomper</strong> — `55.anm` · frenzies</summary>
 
-![Chomper](images/gallery/monsters/55.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Chomper](images/gallery/monsters/55.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4829,7 +4829,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#228 Mutant Fish</strong> — `55.anm` · sprays poison</summary>
 
-![Mutant Fish](images/gallery/monsters/55.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mutant Fish](images/gallery/monsters/55.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4849,7 +4849,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#229 Sea Monster</strong> — `55.anm` · gazes</summary>
 
-![Sea Monster](images/gallery/monsters/55.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sea Monster](images/gallery/monsters/55.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4869,7 +4869,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#230 Aquasaurus</strong> — `55.anm` · sprays poison</summary>
 
-![Aquasaurus](images/gallery/monsters/55.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Aquasaurus](images/gallery/monsters/55.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4889,7 +4889,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#231 Cosmic Sludge</strong> — `14.anm` · sprays poison</summary>
 
-![Cosmic Sludge](images/gallery/monsters/14.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Cosmic Sludge](images/gallery/monsters/14.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4909,7 +4909,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#232 Sarakin</strong> — `51.anm` · gazes</summary>
 
-![Sarakin](images/gallery/monsters/51.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sarakin](images/gallery/monsters/51.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4929,7 +4929,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#233 The Long One</strong> — `24.anm` · invokes power</summary>
 
-![The Long One](images/gallery/monsters/24.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![The Long One](images/gallery/monsters/24.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4949,7 +4949,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#234 Spaz Twit</strong> — `28.anm` · disintegrate</summary>
 
-![Spaz Twit](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Spaz Twit](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4969,7 +4969,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#235 The Snowbeast</strong> — `53.anm` · sprays poison</summary>
 
-![The Snowbeast](images/gallery/monsters/53.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![The Snowbeast](images/gallery/monsters/53.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -4989,7 +4989,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#236 Bozorc the Orc</strong> — `11.anm` · sprays poison</summary>
 
-![Bozorc the Orc](images/gallery/monsters/11.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Bozorc the Orc](images/gallery/monsters/11.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5009,7 +5009,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#237 Brutal Bruno</strong> — `43.anm` · sprays poison</summary>
 
-![Brutal Bruno](images/gallery/monsters/43.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Brutal Bruno](images/gallery/monsters/43.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5029,7 +5029,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#238 Death Spider</strong> — `01.anm` · sprays poison</summary>
 
-![Death Spider](images/gallery/monsters/01.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Death Spider](images/gallery/monsters/01.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5049,7 +5049,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#239 Dread Knight</strong> — `44.anm` · sprays poison</summary>
 
-![Dread Knight](images/gallery/monsters/44.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dread Knight](images/gallery/monsters/44.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5069,7 +5069,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#240 Baron Wilfrey</strong> — `31.anm` · sprays poison</summary>
 
-![Baron Wilfrey](images/gallery/monsters/31.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Baron Wilfrey](images/gallery/monsters/31.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5089,7 +5089,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#241 Mist Warrior</strong> — `28.anm` · dancing sword</summary>
 
-![Mist Warrior](images/gallery/monsters/28.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mist Warrior](images/gallery/monsters/28.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5109,7 +5109,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#242 Queen Beetle</strong> — `02.anm` · breathes gas</summary>
 
-![Queen Beetle](images/gallery/monsters/02.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Queen Beetle](images/gallery/monsters/02.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5129,7 +5129,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#243 Serpent King</strong> — `24.anm` · breathes acid</summary>
 
-![Serpent King](images/gallery/monsters/24.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Serpent King](images/gallery/monsters/24.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5149,7 +5149,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#244 Dragon Lord</strong> — `23.anm` · breathes lightning</summary>
 
-![Dragon Lord](images/gallery/monsters/23.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dragon Lord](images/gallery/monsters/23.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5169,7 +5169,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#245 Mandagual</strong> — `29.anm` · sprays poison</summary>
 
-![Mandagual](images/gallery/monsters/29.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mandagual](images/gallery/monsters/29.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5189,7 +5189,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#246 Lucky Dog</strong> — `18.anm` · juggles party</summary>
 
-![Lucky Dog](images/gallery/monsters/18.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Lucky Dog](images/gallery/monsters/18.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5209,7 +5209,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#247 The Horvath</strong> — `10.anm` · gazes</summary>
 
-![The Horvath](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![The Horvath](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5229,7 +5229,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#248 Orb Guardian</strong> — `15.anm` · sprays poison</summary>
 
-![Orb Guardian](images/gallery/monsters/15.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Orb Guardian](images/gallery/monsters/15.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5249,7 +5249,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#249 Dawn</strong> — `58.anm` · breathes gas</summary>
 
-![Dawn](images/gallery/monsters/58.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Dawn](images/gallery/monsters/58.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5269,7 +5269,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#250 Mega Dragon</strong> — `26.anm` · breathes energy</summary>
 
-![Mega Dragon](images/gallery/monsters/26.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Mega Dragon](images/gallery/monsters/26.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5289,7 +5289,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#251 Shalwend</strong> — `52.anm` · invokes power</summary>
 
-![Shalwend](images/gallery/monsters/52.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Shalwend](images/gallery/monsters/52.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5309,7 +5309,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#252 Pyrannaste</strong> — `09.anm` · breathes fire</summary>
 
-![Pyrannaste](images/gallery/monsters/09.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Pyrannaste](images/gallery/monsters/09.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5329,7 +5329,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#253 Acwalandar</strong> — `14.anm` · breathes cold</summary>
 
-![Acwalandar](images/gallery/monsters/14.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Acwalandar](images/gallery/monsters/14.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5349,7 +5349,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#254 Gralkor</strong> — `54.anm` · breathes acid</summary>
 
-![Gralkor](images/gallery/monsters/54.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Gralkor](images/gallery/monsters/54.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
@@ -5369,7 +5369,7 @@ Raw HP/AC/damage fields are encoded bytes — see the format doc for decode form
 
 <details><summary><strong>#255 Sheltem</strong> — `10.anm` · sprays poison</summary>
 
-![Sheltem](images/gallery/monsters/10.gif?v=13) *(animation — [Monster-Sprites](Monster-Sprites))*
+![Sheltem](images/gallery/monsters/10.gif?v=14) *(animation — [Monster-Sprites](Monster-Sprites))*
 
 | Field | Value |
 |-------|-------|
