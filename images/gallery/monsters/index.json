@@ -1,0 +1,2004 @@
+{
+  "sprites": {
+    "01": {
+      "file": "01.anm",
+      "monsters": [
+        {
+          "index": 0,
+          "name": "Creepy Crawler",
+          "picture": 1,
+          "large": false
+        },
+        {
+          "index": 48,
+          "name": "Arachnoid",
+          "picture": 1,
+          "large": false
+        },
+        {
+          "index": 160,
+          "name": "Dino Spider",
+          "picture": 1,
+          "large": false
+        },
+        {
+          "index": 190,
+          "name": "Spido Bug",
+          "picture": 129,
+          "large": true
+        },
+        {
+          "index": 238,
+          "name": "Death Spider",
+          "picture": 129,
+          "large": true
+        }
+      ],
+      "frames": 12,
+      "thumbnail": "/gallery/monsters/01.png",
+      "sheet": "/gallery/monsters/01-sheet.png"
+    },
+    "02": {
+      "file": "02.anm",
+      "monsters": [
+        {
+          "index": 1,
+          "name": "Giant Beetle",
+          "picture": 2,
+          "large": false
+        },
+        {
+          "index": 32,
+          "name": "Hypnobeetle",
+          "picture": 2,
+          "large": false
+        },
+        {
+          "index": 64,
+          "name": "Giant Scorpion",
+          "picture": 2,
+          "large": false
+        },
+        {
+          "index": 96,
+          "name": "Dinobug",
+          "picture": 2,
+          "large": false
+        },
+        {
+          "index": 242,
+          "name": "Queen Beetle",
+          "picture": 2,
+          "large": false
+        }
+      ],
+      "frames": 12,
+      "thumbnail": "/gallery/monsters/02.png",
+      "sheet": "/gallery/monsters/02-sheet.png"
+    },
+    "03": {
+      "file": "03.anm",
+      "monsters": [
+        {
+          "index": 49,
+          "name": "Insect Plague",
+          "picture": 3,
+          "large": false
+        },
+        {
+          "index": 65,
+          "name": "Killer Bees",
+          "picture": 3,
+          "large": false
+        },
+        {
+          "index": 97,
+          "name": "Swarming Wasps",
+          "picture": 3,
+          "large": false
+        },
+        {
+          "index": 128,
+          "name": "Lightning Bugs",
+          "picture": 3,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/03.png",
+      "sheet": "/gallery/monsters/03-sheet.png"
+    },
+    "04": {
+      "file": "04.anm",
+      "monsters": [
+        {
+          "index": 2,
+          "name": "Sewer Rat",
+          "picture": 4,
+          "large": false
+        },
+        {
+          "index": 33,
+          "name": "Rabid Rodent",
+          "picture": 4,
+          "large": false
+        },
+        {
+          "index": 78,
+          "name": "Vampiric Rat",
+          "picture": 4,
+          "large": false
+        },
+        {
+          "index": 192,
+          "name": "Devil's Mouse",
+          "picture": 132,
+          "large": true
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/04.png",
+      "sheet": "/gallery/monsters/04-sheet.png"
+    },
+    "05": {
+      "file": "05.anm",
+      "monsters": [
+        {
+          "index": 3,
+          "name": "Kobold",
+          "picture": 5,
+          "large": false
+        },
+        {
+          "index": 46,
+          "name": "Kobold Captain",
+          "picture": 5,
+          "large": false
+        },
+        {
+          "index": 95,
+          "name": "Canine Creep",
+          "picture": 5,
+          "large": false
+        },
+        {
+          "index": 144,
+          "name": "Demon Soldier",
+          "picture": 5,
+          "large": false
+        }
+      ],
+      "frames": 9,
+      "thumbnail": "/gallery/monsters/05.png",
+      "sheet": "/gallery/monsters/05-sheet.png"
+    },
+    "06": {
+      "file": "06.anm",
+      "monsters": [
+        {
+          "index": 50,
+          "name": "Crazed Dwarf",
+          "picture": 6,
+          "large": false
+        },
+        {
+          "index": 80,
+          "name": "Viking",
+          "picture": 6,
+          "large": false
+        },
+        {
+          "index": 112,
+          "name": "Dwarven Knight",
+          "picture": 6,
+          "large": false
+        },
+        {
+          "index": 176,
+          "name": "Dwarven Elder",
+          "picture": 6,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/06.png",
+      "sheet": "/gallery/monsters/06-sheet.png"
+    },
+    "07": {
+      "file": "07.anm",
+      "monsters": [
+        {
+          "index": 4,
+          "name": "Old Miser",
+          "picture": 7,
+          "large": false
+        },
+        {
+          "index": 34,
+          "name": "Gnome Elder",
+          "picture": 7,
+          "large": false
+        },
+        {
+          "index": 51,
+          "name": "Hermit",
+          "picture": 7,
+          "large": false
+        },
+        {
+          "index": 81,
+          "name": "Gnome",
+          "picture": 7,
+          "large": false
+        }
+      ],
+      "frames": 11,
+      "thumbnail": "/gallery/monsters/07.png",
+      "sheet": "/gallery/monsters/07-sheet.png"
+    },
+    "08": {
+      "file": "08.anm",
+      "monsters": [
+        {
+          "index": 5,
+          "name": "Goblin",
+          "picture": 8,
+          "large": false
+        },
+        {
+          "index": 16,
+          "name": "Greedy Snitch",
+          "picture": 8,
+          "large": false
+        },
+        {
+          "index": 98,
+          "name": "Leprechaun",
+          "picture": 8,
+          "large": false
+        },
+        {
+          "index": 129,
+          "name": "Trickster",
+          "picture": 8,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/08.png",
+      "sheet": "/gallery/monsters/08-sheet.png"
+    },
+    "09": {
+      "file": "09.anm",
+      "monsters": [
+        {
+          "index": 66,
+          "name": "Minor Demon",
+          "picture": 9,
+          "large": false
+        },
+        {
+          "index": 99,
+          "name": "Flaming Fear",
+          "picture": 137,
+          "large": true
+        },
+        {
+          "index": 145,
+          "name": "Fire Devil",
+          "picture": 9,
+          "large": false
+        },
+        {
+          "index": 193,
+          "name": "Fire Elemental",
+          "picture": 9,
+          "large": false
+        },
+        {
+          "index": 252,
+          "name": "Pyrannaste",
+          "picture": 9,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/09.png",
+      "sheet": "/gallery/monsters/09-sheet.png"
+    },
+    "10": {
+      "file": "10.anm",
+      "monsters": [
+        {
+          "index": 29,
+          "name": "Phantasm",
+          "picture": 10,
+          "large": false
+        },
+        {
+          "index": 82,
+          "name": "Minor Devil",
+          "picture": 10,
+          "large": false
+        },
+        {
+          "index": 113,
+          "name": "Horned Fiend",
+          "picture": 10,
+          "large": false
+        },
+        {
+          "index": 146,
+          "name": "Apparition",
+          "picture": 10,
+          "large": false
+        },
+        {
+          "index": 208,
+          "name": "Devil King",
+          "picture": 138,
+          "large": true
+        },
+        {
+          "index": 247,
+          "name": "The Horvath",
+          "picture": 10,
+          "large": false
+        },
+        {
+          "index": 255,
+          "name": "Sheltem",
+          "picture": 10,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/10.png",
+      "sheet": "/gallery/monsters/10-sheet.png"
+    },
+    "11": {
+      "file": "11.anm",
+      "monsters": [
+        {
+          "index": 17,
+          "name": "Orc",
+          "picture": 11,
+          "large": false
+        },
+        {
+          "index": 52,
+          "name": "Mutant Swine",
+          "picture": 11,
+          "large": false
+        },
+        {
+          "index": 83,
+          "name": "Warrior Boar",
+          "picture": 11,
+          "large": false
+        },
+        {
+          "index": 220,
+          "name": "Orc God",
+          "picture": 139,
+          "large": true
+        },
+        {
+          "index": 236,
+          "name": "Bozorc the Orc",
+          "picture": 11,
+          "large": false
+        }
+      ],
+      "frames": 4,
+      "thumbnail": "/gallery/monsters/11.png",
+      "sheet": "/gallery/monsters/11-sheet.png"
+    },
+    "12": {
+      "file": "12.anm",
+      "monsters": [
+        {
+          "index": 6,
+          "name": "Cripple",
+          "picture": 12,
+          "large": false
+        },
+        {
+          "index": 18,
+          "name": "Beggar",
+          "picture": 12,
+          "large": false
+        },
+        {
+          "index": 67,
+          "name": "Hunchback",
+          "picture": 12,
+          "large": false
+        },
+        {
+          "index": 94,
+          "name": "Mad Peasant",
+          "picture": 12,
+          "large": false
+        },
+        {
+          "index": 100,
+          "name": "Leper",
+          "picture": 12,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/12.png",
+      "sheet": "/gallery/monsters/12-sheet.png"
+    },
+    "13": {
+      "file": "13.anm",
+      "monsters": [
+        {
+          "index": 101,
+          "name": "Troll",
+          "picture": 141,
+          "large": true
+        },
+        {
+          "index": 114,
+          "name": "Swamp Beast",
+          "picture": 141,
+          "large": true
+        },
+        {
+          "index": 161,
+          "name": "Plant Golem",
+          "picture": 13,
+          "large": false
+        },
+        {
+          "index": 222,
+          "name": "Mega Troll",
+          "picture": 141,
+          "large": true
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/13.png",
+      "sheet": "/gallery/monsters/13-sheet.png"
+    },
+    "14": {
+      "file": "14.anm",
+      "monsters": [
+        {
+          "index": 19,
+          "name": "Sludge Beast",
+          "picture": 142,
+          "large": true
+        },
+        {
+          "index": 102,
+          "name": "Acidic Blob",
+          "picture": 142,
+          "large": true
+        },
+        {
+          "index": 177,
+          "name": "Ooze Warrior",
+          "picture": 142,
+          "large": true
+        },
+        {
+          "index": 225,
+          "name": "Water Elementl",
+          "picture": 14,
+          "large": false
+        },
+        {
+          "index": 231,
+          "name": "Cosmic Sludge",
+          "picture": 14,
+          "large": false
+        },
+        {
+          "index": 253,
+          "name": "Acwalandar",
+          "picture": 142,
+          "large": true
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/14.png",
+      "sheet": "/gallery/monsters/14-sheet.png"
+    },
+    "15": {
+      "file": "15.anm",
+      "monsters": [
+        {
+          "index": 68,
+          "name": "Giant Ogre",
+          "picture": 15,
+          "large": false
+        },
+        {
+          "index": 115,
+          "name": "Hill Giant",
+          "picture": 15,
+          "large": false
+        },
+        {
+          "index": 162,
+          "name": "Stone Golem",
+          "picture": 15,
+          "large": false
+        },
+        {
+          "index": 209,
+          "name": "Titan",
+          "picture": 143,
+          "large": true
+        },
+        {
+          "index": 248,
+          "name": "Orb Guardian",
+          "picture": 15,
+          "large": false
+        }
+      ],
+      "frames": 5,
+      "thumbnail": "/gallery/monsters/15.png",
+      "sheet": "/gallery/monsters/15-sheet.png"
+    },
+    "16": {
+      "file": "16.anm",
+      "monsters": [
+        {
+          "index": 20,
+          "name": "Blood Sucker",
+          "picture": 16,
+          "large": false
+        },
+        {
+          "index": 69,
+          "name": "Werebat",
+          "picture": 144,
+          "large": true
+        },
+        {
+          "index": 147,
+          "name": "Vampire",
+          "picture": 144,
+          "large": true
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/16.png",
+      "sheet": "/gallery/monsters/16-sheet.png"
+    },
+    "17": {
+      "file": "17.anm",
+      "monsters": [
+        {
+          "index": 84,
+          "name": "Cockatrice",
+          "picture": 17,
+          "large": false
+        },
+        {
+          "index": 130,
+          "name": "Griffin",
+          "picture": 17,
+          "large": false
+        },
+        {
+          "index": 163,
+          "name": "War Eagle",
+          "picture": 17,
+          "large": false
+        },
+        {
+          "index": 178,
+          "name": "Roc",
+          "picture": 17,
+          "large": false
+        }
+      ],
+      "frames": 4,
+      "thumbnail": "/gallery/monsters/17.png",
+      "sheet": "/gallery/monsters/17-sheet.png"
+    },
+    "18": {
+      "file": "18.anm",
+      "monsters": [
+        {
+          "index": 53,
+          "name": "Swamp Dog",
+          "picture": 18,
+          "large": false
+        },
+        {
+          "index": 85,
+          "name": "Killer Canine",
+          "picture": 18,
+          "large": false
+        },
+        {
+          "index": 103,
+          "name": "Werewolf",
+          "picture": 146,
+          "large": true
+        },
+        {
+          "index": 164,
+          "name": "Guardian Hound",
+          "picture": 18,
+          "large": false
+        },
+        {
+          "index": 246,
+          "name": "Lucky Dog",
+          "picture": 146,
+          "large": true
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/18.png",
+      "sheet": "/gallery/monsters/18-sheet.png"
+    },
+    "19": {
+      "file": "19.anm",
+      "monsters": [
+        {
+          "index": 14,
+          "name": "Witch's Cat",
+          "picture": 19,
+          "large": false
+        },
+        {
+          "index": 63,
+          "name": "Cat Corpse",
+          "picture": 19,
+          "large": false
+        },
+        {
+          "index": 174,
+          "name": "Stalker",
+          "picture": 19,
+          "large": false
+        },
+        {
+          "index": 223,
+          "name": "Cat from Hell",
+          "picture": 19,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/19.png",
+      "sheet": "/gallery/monsters/19-sheet.png"
+    },
+    "20": {
+      "file": "20.anm",
+      "monsters": [
+        {
+          "index": 21,
+          "name": "Venomous Snake",
+          "picture": 20,
+          "large": false
+        },
+        {
+          "index": 54,
+          "name": "Deadly Rattler",
+          "picture": 20,
+          "large": false
+        },
+        {
+          "index": 86,
+          "name": "Killer Cobra",
+          "picture": 20,
+          "large": false
+        },
+        {
+          "index": 179,
+          "name": "Dagger Jaw",
+          "picture": 20,
+          "large": false
+        }
+      ],
+      "frames": 11,
+      "thumbnail": "/gallery/monsters/20.png",
+      "sheet": "/gallery/monsters/20-sheet.png"
+    },
+    "21": {
+      "file": "21.anm",
+      "monsters": [
+        {
+          "index": 35,
+          "name": "Winged Steed",
+          "picture": 21,
+          "large": false
+        },
+        {
+          "index": 70,
+          "name": "Wind Mare",
+          "picture": 21,
+          "large": false
+        },
+        {
+          "index": 131,
+          "name": "Pegasus",
+          "picture": 21,
+          "large": false
+        },
+        {
+          "index": 195,
+          "name": "Mist Rider",
+          "picture": 21,
+          "large": false
+        }
+      ],
+      "frames": 4,
+      "thumbnail": "/gallery/monsters/21.png",
+      "sheet": "/gallery/monsters/21-sheet.png"
+    },
+    "22": {
+      "file": "22.anm",
+      "monsters": [
+        {
+          "index": 71,
+          "name": "Werebull",
+          "picture": 150,
+          "large": true
+        },
+        {
+          "index": 79,
+          "name": "Cursed Slayer",
+          "picture": 22,
+          "large": false
+        },
+        {
+          "index": 132,
+          "name": "Gorgon",
+          "picture": 22,
+          "large": false
+        },
+        {
+          "index": 165,
+          "name": "Minotaur",
+          "picture": 150,
+          "large": true
+        }
+      ],
+      "frames": 12,
+      "thumbnail": "/gallery/monsters/22.png",
+      "sheet": "/gallery/monsters/22-sheet.png"
+    },
+    "23": {
+      "file": "23.anm",
+      "monsters": [
+        {
+          "index": 116,
+          "name": "Wyvern",
+          "picture": 23,
+          "large": false
+        },
+        {
+          "index": 133,
+          "name": "Cloud Dragon",
+          "picture": 23,
+          "large": false
+        },
+        {
+          "index": 148,
+          "name": "Frost Dragon",
+          "picture": 23,
+          "large": false
+        },
+        {
+          "index": 180,
+          "name": "Armored Dragon",
+          "picture": 23,
+          "large": false
+        },
+        {
+          "index": 244,
+          "name": "Dragon Lord",
+          "picture": 23,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/23.png",
+      "sheet": "/gallery/monsters/23-sheet.png"
+    },
+    "24": {
+      "file": "24.anm",
+      "monsters": [
+        {
+          "index": 117,
+          "name": "Earth Wyrm",
+          "picture": 24,
+          "large": false
+        },
+        {
+          "index": 166,
+          "name": "Fire Dragon",
+          "picture": 24,
+          "large": false
+        },
+        {
+          "index": 196,
+          "name": "Magic Serpent",
+          "picture": 24,
+          "large": false
+        },
+        {
+          "index": 210,
+          "name": "Ancient Dragon",
+          "picture": 152,
+          "large": true
+        },
+        {
+          "index": 233,
+          "name": "The Long One",
+          "picture": 24,
+          "large": false
+        },
+        {
+          "index": 243,
+          "name": "Serpent King",
+          "picture": 152,
+          "large": true
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/24.png",
+      "sheet": "/gallery/monsters/24-sheet.png"
+    },
+    "25": {
+      "file": "25.anm",
+      "monsters": [
+        {
+          "index": 104,
+          "name": "Pyro Hydra",
+          "picture": 25,
+          "large": false
+        },
+        {
+          "index": 206,
+          "name": "Element Hydra",
+          "picture": 25,
+          "large": false
+        }
+      ],
+      "frames": 4,
+      "thumbnail": "/gallery/monsters/25.png",
+      "sheet": "/gallery/monsters/25-sheet.png"
+    },
+    "26": {
+      "file": "26.anm",
+      "monsters": [
+        {
+          "index": 15,
+          "name": "Mini Rex",
+          "picture": 26,
+          "large": false
+        },
+        {
+          "index": 36,
+          "name": "Giant Lizard",
+          "picture": 26,
+          "large": false
+        },
+        {
+          "index": 149,
+          "name": "Dinosaur",
+          "picture": 26,
+          "large": false
+        },
+        {
+          "index": 181,
+          "name": "Tyrannosaurus",
+          "picture": 26,
+          "large": false
+        },
+        {
+          "index": 211,
+          "name": "Reptoid",
+          "picture": 26,
+          "large": false
+        },
+        {
+          "index": 250,
+          "name": "Mega Dragon",
+          "picture": 154,
+          "large": true
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/26.png",
+      "sheet": "/gallery/monsters/26-sheet.png"
+    },
+    "27": {
+      "file": "27.anm",
+      "monsters": [
+        {
+          "index": 7,
+          "name": "Hungry Plant",
+          "picture": 155,
+          "large": true
+        },
+        {
+          "index": 22,
+          "name": "Screaming Pods",
+          "picture": 27,
+          "large": false
+        },
+        {
+          "index": 72,
+          "name": "Snapping Spore",
+          "picture": 27,
+          "large": false
+        },
+        {
+          "index": 197,
+          "name": "Cron Man Trap",
+          "picture": 27,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/27.png",
+      "sheet": "/gallery/monsters/27-sheet.png"
+    },
+    "28": {
+      "file": "28.anm",
+      "monsters": [
+        {
+          "index": 87,
+          "name": "Champion",
+          "picture": 28,
+          "large": false
+        },
+        {
+          "index": 134,
+          "name": "Troubadour",
+          "picture": 28,
+          "large": false
+        },
+        {
+          "index": 182,
+          "name": "Valiant Knight",
+          "picture": 28,
+          "large": false
+        },
+        {
+          "index": 198,
+          "name": "Dark Knight",
+          "picture": 156,
+          "large": true
+        },
+        {
+          "index": 212,
+          "name": "Cuisinart",
+          "picture": 156,
+          "large": true
+        },
+        {
+          "index": 234,
+          "name": "Spaz Twit",
+          "picture": 28,
+          "large": false
+        },
+        {
+          "index": 241,
+          "name": "Mist Warrior",
+          "picture": 28,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/28.png",
+      "sheet": "/gallery/monsters/28-sheet.png"
+    },
+    "29": {
+      "file": "29.anm",
+      "monsters": [
+        {
+          "index": 23,
+          "name": "Man-at-arms",
+          "picture": 29,
+          "large": false
+        },
+        {
+          "index": 37,
+          "name": "Foot Soldier",
+          "picture": 29,
+          "large": false
+        },
+        {
+          "index": 88,
+          "name": "Gate Keeper",
+          "picture": 157,
+          "large": true
+        },
+        {
+          "index": 183,
+          "name": "Endless Knight",
+          "picture": 29,
+          "large": false
+        },
+        {
+          "index": 245,
+          "name": "Mandagual",
+          "picture": 29,
+          "large": false
+        }
+      ],
+      "frames": 5,
+      "thumbnail": "/gallery/monsters/29.png",
+      "sheet": "/gallery/monsters/29-sheet.png"
+    },
+    "30": {
+      "file": "30.anm",
+      "monsters": [
+        {
+          "index": 135,
+          "name": "Paladin",
+          "picture": 30,
+          "large": false
+        },
+        {
+          "index": 168,
+          "name": "Crusader",
+          "picture": 30,
+          "large": false
+        },
+        {
+          "index": 213,
+          "name": "Holy Warrior",
+          "picture": 30,
+          "large": false
+        }
+      ],
+      "frames": 5,
+      "thumbnail": "/gallery/monsters/30.png",
+      "sheet": "/gallery/monsters/30-sheet.png"
+    },
+    "31": {
+      "file": "31.anm",
+      "monsters": [
+        {
+          "index": 73,
+          "name": "Cavalier",
+          "picture": 31,
+          "large": false
+        },
+        {
+          "index": 118,
+          "name": "White Knight",
+          "picture": 31,
+          "large": false
+        },
+        {
+          "index": 150,
+          "name": "Avenger",
+          "picture": 31,
+          "large": false
+        },
+        {
+          "index": 240,
+          "name": "Baron Wilfrey",
+          "picture": 31,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/31.png",
+      "sheet": "/gallery/monsters/31-sheet.png"
+    },
+    "32": {
+      "file": "32.anm",
+      "monsters": [
+        {
+          "index": 38,
+          "name": "Ranger",
+          "picture": 32,
+          "large": false
+        },
+        {
+          "index": 55,
+          "name": "Woodsman",
+          "picture": 32,
+          "large": false
+        },
+        {
+          "index": 136,
+          "name": "Elf Warrior",
+          "picture": 32,
+          "large": false
+        },
+        {
+          "index": 214,
+          "name": "Elven Archer",
+          "picture": 32,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/32.png",
+      "sheet": "/gallery/monsters/32-sheet.png"
+    },
+    "33": {
+      "file": "33.anm",
+      "monsters": [
+        {
+          "index": 39,
+          "name": "Soldier",
+          "picture": 33,
+          "large": false
+        },
+        {
+          "index": 105,
+          "name": "Castle Guard",
+          "picture": 33,
+          "large": false
+        },
+        {
+          "index": 151,
+          "name": "Court Bowman",
+          "picture": 33,
+          "large": false
+        },
+        {
+          "index": 184,
+          "name": "Archer",
+          "picture": 33,
+          "large": false
+        }
+      ],
+      "frames": 5,
+      "thumbnail": "/gallery/monsters/33.png",
+      "sheet": "/gallery/monsters/33-sheet.png"
+    },
+    "34": {
+      "file": "34.anm",
+      "monsters": [
+        {
+          "index": 8,
+          "name": "Merchant",
+          "picture": 34,
+          "large": false
+        },
+        {
+          "index": 40,
+          "name": "Friar",
+          "picture": 34,
+          "large": false
+        },
+        {
+          "index": 89,
+          "name": "Shaman",
+          "picture": 34,
+          "large": false
+        },
+        {
+          "index": 137,
+          "name": "Priest",
+          "picture": 34,
+          "large": false
+        }
+      ],
+      "frames": 5,
+      "thumbnail": "/gallery/monsters/34.png",
+      "sheet": "/gallery/monsters/34-sheet.png"
+    },
+    "35": {
+      "file": "35.anm",
+      "monsters": [
+        {
+          "index": 152,
+          "name": "Holy Man",
+          "picture": 35,
+          "large": false
+        },
+        {
+          "index": 169,
+          "name": "Chancellor",
+          "picture": 35,
+          "large": false
+        },
+        {
+          "index": 215,
+          "name": "High Priest",
+          "picture": 35,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/35.png",
+      "sheet": "/gallery/monsters/35-sheet.png"
+    },
+    "36": {
+      "file": "36.anm",
+      "monsters": [
+        {
+          "index": 24,
+          "name": "Conjurer",
+          "picture": 36,
+          "large": false
+        },
+        {
+          "index": 74,
+          "name": "Druid",
+          "picture": 36,
+          "large": false
+        },
+        {
+          "index": 119,
+          "name": "Necromancer",
+          "picture": 36,
+          "large": false
+        },
+        {
+          "index": 199,
+          "name": "Sorcerer",
+          "picture": 36,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/36.png",
+      "sheet": "/gallery/monsters/36-sheet.png"
+    },
+    "37": {
+      "file": "37.anm",
+      "monsters": [
+        {
+          "index": 28,
+          "name": "Inept Wizard",
+          "picture": 37,
+          "large": false
+        },
+        {
+          "index": 90,
+          "name": "Illusionist",
+          "picture": 37,
+          "large": false
+        },
+        {
+          "index": 153,
+          "name": "Court Mage",
+          "picture": 37,
+          "large": false
+        },
+        {
+          "index": 154,
+          "name": "Warlock",
+          "picture": 37,
+          "large": false
+        },
+        {
+          "index": 185,
+          "name": "Wizard",
+          "picture": 37,
+          "large": false
+        }
+      ],
+      "frames": 9,
+      "thumbnail": "/gallery/monsters/37.png",
+      "sheet": "/gallery/monsters/37-sheet.png"
+    },
+    "38": {
+      "file": "38.anm",
+      "monsters": [
+        {
+          "index": 25,
+          "name": "Neophyte Thief",
+          "picture": 38,
+          "large": false
+        },
+        {
+          "index": 41,
+          "name": "Burglar",
+          "picture": 38,
+          "large": false
+        },
+        {
+          "index": 167,
+          "name": "Shadow Rogue",
+          "picture": 38,
+          "large": false
+        },
+        {
+          "index": 216,
+          "name": "Master Robber",
+          "picture": 38,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/38.png",
+      "sheet": "/gallery/monsters/38-sheet.png"
+    },
+    "39": {
+      "file": "39.anm",
+      "monsters": [
+        {
+          "index": 9,
+          "name": "Mugger",
+          "picture": 39,
+          "large": false
+        },
+        {
+          "index": 31,
+          "name": "Thug Trainee",
+          "picture": 39,
+          "large": false
+        },
+        {
+          "index": 106,
+          "name": "Thief",
+          "picture": 39,
+          "large": false
+        },
+        {
+          "index": 159,
+          "name": "Thug Leader",
+          "picture": 39,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/39.png",
+      "sheet": "/gallery/monsters/39-sheet.png"
+    },
+    "40": {
+      "file": "40.anm",
+      "monsters": [
+        {
+          "index": 56,
+          "name": "Ninja",
+          "picture": 40,
+          "large": false
+        },
+        {
+          "index": 138,
+          "name": "Assassin",
+          "picture": 40,
+          "large": false
+        },
+        {
+          "index": 200,
+          "name": "Kensai",
+          "picture": 40,
+          "large": false
+        },
+        {
+          "index": 217,
+          "name": "Master Ninja",
+          "picture": 40,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/40.png",
+      "sheet": "/gallery/monsters/40-sheet.png"
+    },
+    "42": {
+      "file": "42.anm",
+      "monsters": [
+        {
+          "index": 75,
+          "name": "Crazed Native",
+          "picture": 42,
+          "large": false
+        },
+        {
+          "index": 107,
+          "name": "Warrior Maiden",
+          "picture": 42,
+          "large": false
+        },
+        {
+          "index": 139,
+          "name": "Amazon",
+          "picture": 42,
+          "large": false
+        },
+        {
+          "index": 155,
+          "name": "Barbarian",
+          "picture": 42,
+          "large": false
+        }
+      ],
+      "frames": 4,
+      "thumbnail": "/gallery/monsters/42.png",
+      "sheet": "/gallery/monsters/42-sheet.png"
+    },
+    "43": {
+      "file": "43.anm",
+      "monsters": [
+        {
+          "index": 120,
+          "name": "Mountain Man",
+          "picture": 43,
+          "large": false
+        },
+        {
+          "index": 175,
+          "name": "Hatchet Man",
+          "picture": 43,
+          "large": false
+        },
+        {
+          "index": 237,
+          "name": "Brutal Bruno",
+          "picture": 43,
+          "large": false
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/43.png",
+      "sheet": "/gallery/monsters/43-sheet.png"
+    },
+    "44": {
+      "file": "44.anm",
+      "monsters": [
+        {
+          "index": 57,
+          "name": "Squire",
+          "picture": 44,
+          "large": false
+        },
+        {
+          "index": 91,
+          "name": "Mounted Patrol",
+          "picture": 44,
+          "large": false
+        },
+        {
+          "index": 156,
+          "name": "Royal Horseman",
+          "picture": 44,
+          "large": false
+        },
+        {
+          "index": 201,
+          "name": "Jouster",
+          "picture": 44,
+          "large": false
+        },
+        {
+          "index": 239,
+          "name": "Dread Knight",
+          "picture": 44,
+          "large": false
+        }
+      ],
+      "frames": 4,
+      "thumbnail": "/gallery/monsters/44.png",
+      "sheet": "/gallery/monsters/44-sheet.png"
+    },
+    "45": {
+      "file": "45.anm",
+      "monsters": [
+        {
+          "index": 10,
+          "name": "Skeleton",
+          "picture": 45,
+          "large": false
+        },
+        {
+          "index": 58,
+          "name": "Dancing Bones",
+          "picture": 45,
+          "large": false
+        },
+        {
+          "index": 142,
+          "name": "Bonehead",
+          "picture": 173,
+          "large": true
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/45.png",
+      "sheet": "/gallery/monsters/45-sheet.png"
+    },
+    "46": {
+      "file": "46.anm",
+      "monsters": [
+        {
+          "index": 92,
+          "name": "Night Stalker",
+          "picture": 46,
+          "large": false
+        },
+        {
+          "index": 140,
+          "name": "Grim Reaper",
+          "picture": 46,
+          "large": false
+        },
+        {
+          "index": 202,
+          "name": "Devil's Envoy",
+          "picture": 174,
+          "large": true
+        },
+        {
+          "index": 218,
+          "name": "Lich Lord",
+          "picture": 174,
+          "large": true
+        }
+      ],
+      "frames": 11,
+      "thumbnail": "/gallery/monsters/46.png",
+      "sheet": "/gallery/monsters/46-sheet.png"
+    },
+    "47": {
+      "file": "47.anm",
+      "monsters": [
+        {
+          "index": 26,
+          "name": "Zombie",
+          "picture": 47,
+          "large": false
+        },
+        {
+          "index": 110,
+          "name": "Mutant",
+          "picture": 175,
+          "large": true
+        },
+        {
+          "index": 143,
+          "name": "Melting Man",
+          "picture": 47,
+          "large": false
+        },
+        {
+          "index": 191,
+          "name": "Living Dead",
+          "picture": 175,
+          "large": true
+        }
+      ],
+      "frames": 7,
+      "thumbnail": "/gallery/monsters/47.png",
+      "sheet": "/gallery/monsters/47-sheet.png"
+    },
+    "48": {
+      "file": "48.anm",
+      "monsters": [
+        {
+          "index": 47,
+          "name": "Brainless One",
+          "picture": 48,
+          "large": false
+        },
+        {
+          "index": 111,
+          "name": "Strangler",
+          "picture": 48,
+          "large": false
+        },
+        {
+          "index": 207,
+          "name": "Monster Masher",
+          "picture": 48,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/48.png",
+      "sheet": "/gallery/monsters/48-sheet.png"
+    },
+    "49": {
+      "file": "49.anm",
+      "monsters": [
+        {
+          "index": 59,
+          "name": "Dancing Dead",
+          "picture": 177,
+          "large": true
+        },
+        {
+          "index": 76,
+          "name": "Coffin Creep",
+          "picture": 49,
+          "large": false
+        },
+        {
+          "index": 141,
+          "name": "Mummy",
+          "picture": 49,
+          "large": false
+        },
+        {
+          "index": 186,
+          "name": "Crypt Fiend",
+          "picture": 49,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/49.png",
+      "sheet": "/gallery/monsters/49-sheet.png"
+    },
+    "50": {
+      "file": "50.anm",
+      "monsters": [
+        {
+          "index": 42,
+          "name": "Killer Cadaver",
+          "picture": 50,
+          "large": false
+        },
+        {
+          "index": 60,
+          "name": "Cursed Corpse",
+          "picture": 50,
+          "large": false
+        },
+        {
+          "index": 108,
+          "name": "Swamp Thing",
+          "picture": 178,
+          "large": true
+        },
+        {
+          "index": 121,
+          "name": "Gravewalker",
+          "picture": 50,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/50.png",
+      "sheet": "/gallery/monsters/50-sheet.png"
+    },
+    "51": {
+      "file": "51.anm",
+      "monsters": [
+        {
+          "index": 12,
+          "name": "Poltergeist",
+          "picture": 51,
+          "large": false
+        },
+        {
+          "index": 93,
+          "name": "Wraith",
+          "picture": 51,
+          "large": false
+        },
+        {
+          "index": 122,
+          "name": "Phantom",
+          "picture": 51,
+          "large": false
+        },
+        {
+          "index": 170,
+          "name": "Ghost",
+          "picture": 51,
+          "large": false
+        },
+        {
+          "index": 232,
+          "name": "Sarakin",
+          "picture": 51,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/51.png",
+      "sheet": "/gallery/monsters/51-sheet.png"
+    },
+    "52": {
+      "file": "52.anm",
+      "monsters": [
+        {
+          "index": 45,
+          "name": "Carnage Spirit",
+          "picture": 52,
+          "large": false
+        },
+        {
+          "index": 123,
+          "name": "Lost Soul",
+          "picture": 52,
+          "large": false
+        },
+        {
+          "index": 187,
+          "name": "Phase Spirit",
+          "picture": 52,
+          "large": false
+        },
+        {
+          "index": 194,
+          "name": "Air Elemental",
+          "picture": 52,
+          "large": false
+        },
+        {
+          "index": 203,
+          "name": "Ethereal Being",
+          "picture": 52,
+          "large": false
+        },
+        {
+          "index": 219,
+          "name": "Time Lord",
+          "picture": 180,
+          "large": true
+        },
+        {
+          "index": 251,
+          "name": "Shalwend",
+          "picture": 52,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/52.png",
+      "sheet": "/gallery/monsters/52-sheet.png"
+    },
+    "53": {
+      "file": "53.anm",
+      "monsters": [
+        {
+          "index": 11,
+          "name": "Flesh Eater",
+          "picture": 53,
+          "large": false
+        },
+        {
+          "index": 43,
+          "name": "Ghoul",
+          "picture": 181,
+          "large": true
+        },
+        {
+          "index": 77,
+          "name": "Gargoyle",
+          "picture": 53,
+          "large": false
+        },
+        {
+          "index": 124,
+          "name": "Slasher",
+          "picture": 181,
+          "large": true
+        },
+        {
+          "index": 235,
+          "name": "The Snowbeast",
+          "picture": 181,
+          "large": true
+        }
+      ],
+      "frames": 12,
+      "thumbnail": "/gallery/monsters/53.png",
+      "sheet": "/gallery/monsters/53-sheet.png"
+    },
+    "54": {
+      "file": "54.anm",
+      "monsters": [
+        {
+          "index": 27,
+          "name": "Brain Eater",
+          "picture": 54,
+          "large": false
+        },
+        {
+          "index": 125,
+          "name": "Guardian",
+          "picture": 54,
+          "large": false
+        },
+        {
+          "index": 171,
+          "name": "Dead Head",
+          "picture": 54,
+          "large": false
+        },
+        {
+          "index": 204,
+          "name": "Death's Agent",
+          "picture": 182,
+          "large": true
+        },
+        {
+          "index": 224,
+          "name": "Earth Elementl",
+          "picture": 54,
+          "large": false
+        },
+        {
+          "index": 254,
+          "name": "Gralkor",
+          "picture": 54,
+          "large": false
+        }
+      ],
+      "frames": 8,
+      "thumbnail": "/gallery/monsters/54.png",
+      "sheet": "/gallery/monsters/54-sheet.png"
+    },
+    "55": {
+      "file": "55.anm",
+      "monsters": [
+        {
+          "index": 226,
+          "name": "Gnasher",
+          "picture": 55,
+          "large": false
+        },
+        {
+          "index": 227,
+          "name": "Chomper",
+          "picture": 55,
+          "large": false
+        },
+        {
+          "index": 228,
+          "name": "Mutant Fish",
+          "picture": 55,
+          "large": false
+        },
+        {
+          "index": 229,
+          "name": "Sea Monster",
+          "picture": 183,
+          "large": true
+        },
+        {
+          "index": 230,
+          "name": "Aquasaurus",
+          "picture": 55,
+          "large": false
+        }
+      ],
+      "frames": 6,
+      "thumbnail": "/gallery/monsters/55.png",
+      "sheet": "/gallery/monsters/55-sheet.png"
+    },
+    "57": {
+      "file": "57.anm",
+      "monsters": [
+        {
+          "index": 30,
+          "name": "Sprite",
+          "picture": 57,
+          "large": false
+        },
+        {
+          "index": 62,
+          "name": "Super Sprite",
+          "picture": 57,
+          "large": false
+        },
+        {
+          "index": 127,
+          "name": "Pixie",
+          "picture": 57,
+          "large": false
+        },
+        {
+          "index": 158,
+          "name": "Fire Faery",
+          "picture": 57,
+          "large": false
+        }
+      ],
+      "frames": 9,
+      "thumbnail": "/gallery/monsters/57.png",
+      "sheet": "/gallery/monsters/57-sheet.png"
+    },
+    "58": {
+      "file": "58.anm",
+      "monsters": [
+        {
+          "index": 61,
+          "name": "Nasty Witch",
+          "picture": 58,
+          "large": false
+        },
+        {
+          "index": 126,
+          "name": "Seductress",
+          "picture": 58,
+          "large": false
+        },
+        {
+          "index": 172,
+          "name": "Enchantress",
+          "picture": 58,
+          "large": false
+        },
+        {
+          "index": 188,
+          "name": "Sorceress",
+          "picture": 58,
+          "large": false
+        },
+        {
+          "index": 249,
+          "name": "Dawn",
+          "picture": 58,
+          "large": false
+        }
+      ],
+      "frames": 12,
+      "thumbnail": "/gallery/monsters/58.png",
+      "sheet": "/gallery/monsters/58-sheet.png"
+    },
+    "59": {
+      "file": "59.anm",
+      "monsters": [
+        {
+          "index": 109,
+          "name": "Iron Wizard",
+          "picture": 59,
+          "large": false
+        },
+        {
+          "index": 173,
+          "name": "Warbot",
+          "picture": 59,
+          "large": false
+        },
+        {
+          "index": 205,
+          "name": "Alien Probe",
+          "picture": 59,
+          "large": false
+        },
+        {
+          "index": 221,
+          "name": "Death in a Box",
+          "picture": 59,
+          "large": false
+        }
+      ],
+      "frames": 11,
+      "thumbnail": "/gallery/monsters/59.png",
+      "sheet": "/gallery/monsters/59-sheet.png"
+    },
+    "60": {
+      "file": "60.anm",
+      "monsters": [
+        {
+          "index": 13,
+          "name": "Fool",
+          "picture": 60,
+          "large": false
+        },
+        {
+          "index": 44,
+          "name": "Juggler",
+          "picture": 60,
+          "large": false
+        },
+        {
+          "index": 157,
+          "name": "Court Jester",
+          "picture": 60,
+          "large": false
+        },
+        {
+          "index": 189,
+          "name": "Mystic Clown",
+          "picture": 60,
+          "large": false
+        }
+      ],
+      "frames": 12,
+      "thumbnail": "/gallery/monsters/60.png",
+      "sheet": "/gallery/monsters/60-sheet.png"
+    }
+  }
+}
