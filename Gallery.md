@@ -4,7 +4,8 @@ Decoded game graphics exported from original `.32` / `.anm` assets.
 
 | Section | Contents |
 |---------|----------|
-| [Monsters](Monster-Sprites) | Combat `.anm` sprites × `monsters.dat` |
+| [Monsters](Monster-Sprites) | `.anm` GIFs + full `monsters.dat` catalog |
+| [Items](Items-Catalog) | All 256 `items.dat` records |
 | [Tilesets](Tilesets) | Planar `.32` image sheets (not `globe.32`) |
 | [Maps](Map-Cartography) | Auto-map cartography for 60 screens |
 | [map.dat](Map-dat-Grids) | Screen index, events, adjacency, decode refs |
