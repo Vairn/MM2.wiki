@@ -27,53 +27,53 @@ decoded N/E/S/W fields (north-up; disk row 0 = south). Red dot = collision
 
 ![Sandsobar map.dat](images/gallery/mapdat/04-sandsobar.png)
 
-### 05 — Outside Area 05
+### 05 — A1
 
-![Outside Area 05 map.dat](images/gallery/mapdat/05-outside-area-05.png)
+![A1 map.dat](images/gallery/mapdat/05-a1.png)
 
-### 06 — Outside Area 06
+### 06 — B1
 
-![Outside Area 06 map.dat](images/gallery/mapdat/06-outside-area-06.png)
+![B1 map.dat](images/gallery/mapdat/06-b1.png)
 
-### 07 — Outside Area 07
+### 07 — C1
 
-![Outside Area 07 map.dat](images/gallery/mapdat/07-outside-area-07.png)
+![C1 map.dat](images/gallery/mapdat/07-c1.png)
 
-### 08 — Outside Area 08
+### 08 — D1
 
-![Outside Area 08 map.dat](images/gallery/mapdat/08-outside-area-08.png)
+![D1 map.dat](images/gallery/mapdat/08-d1.png)
 
-### 09 — Outside Area 09
+### 09 — A2
 
-![Outside Area 09 map.dat](images/gallery/mapdat/09-outside-area-09.png)
+![A2 map.dat](images/gallery/mapdat/09-a2.png)
 
-### 10 — Outside Area 10
+### 10 — B2
 
-![Outside Area 10 map.dat](images/gallery/mapdat/10-outside-area-10.png)
+![B2 map.dat](images/gallery/mapdat/10-b2.png)
 
-### 11 — Outside Area 11
+### 11 — C2
 
-![Outside Area 11 map.dat](images/gallery/mapdat/11-outside-area-11.png)
+![C2 map.dat](images/gallery/mapdat/11-c2.png)
 
-### 12 — Outside Area 12
+### 12 — A3
 
-![Outside Area 12 map.dat](images/gallery/mapdat/12-outside-area-12.png)
+![A3 map.dat](images/gallery/mapdat/12-a3.png)
 
-### 13 — Outside Area 13
+### 13 — B3
 
-![Outside Area 13 map.dat](images/gallery/mapdat/13-outside-area-13.png)
+![B3 map.dat](images/gallery/mapdat/13-b3.png)
 
-### 14 — Outside Area 14
+### 14 — C3
 
-![Outside Area 14 map.dat](images/gallery/mapdat/14-outside-area-14.png)
+![C3 map.dat](images/gallery/mapdat/14-c3.png)
 
-### 15 — Outside Area 15
+### 15 — A4
 
-![Outside Area 15 map.dat](images/gallery/mapdat/15-outside-area-15.png)
+![A4 map.dat](images/gallery/mapdat/15-a4.png)
 
-### 16 — Outside Area 16
+### 16 — B4
 
-![Outside Area 16 map.dat](images/gallery/mapdat/16-outside-area-16.png)
+![B4 map.dat](images/gallery/mapdat/16-b4.png)
 
 ### 17 — Middlegate Cavern
 
@@ -139,37 +139,37 @@ decoded N/E/S/W fields (north-up; disk row 0 = south). Red dot = collision
 
 ![Nomadic Rift map.dat](images/gallery/mapdat/32-nomadic-rift.png)
 
-### 33 — Outside Area 33
+### 33 — E1
 
-![Outside Area 33 map.dat](images/gallery/mapdat/33-outside-area-33.png)
+![E1 map.dat](images/gallery/mapdat/33-e1.png)
 
-### 34 — Outside Area 34
+### 34 — D2
 
-![Outside Area 34 map.dat](images/gallery/mapdat/34-outside-area-34.png)
+![D2 map.dat](images/gallery/mapdat/34-d2.png)
 
-### 35 — Outside Area 35
+### 35 — E2
 
-![Outside Area 35 map.dat](images/gallery/mapdat/35-outside-area-35.png)
+![E2 map.dat](images/gallery/mapdat/35-e2.png)
 
-### 36 — Outside Area 36
+### 36 — D3
 
-![Outside Area 36 map.dat](images/gallery/mapdat/36-outside-area-36.png)
+![D3 map.dat](images/gallery/mapdat/36-d3.png)
 
-### 37 — Outside Area 37
+### 37 — E3
 
-![Outside Area 37 map.dat](images/gallery/mapdat/37-outside-area-37.png)
+![E3 map.dat](images/gallery/mapdat/37-e3.png)
 
-### 38 — Outside Area 38
+### 38 — C4
 
-![Outside Area 38 map.dat](images/gallery/mapdat/38-outside-area-38.png)
+![C4 map.dat](images/gallery/mapdat/38-c4.png)
 
-### 39 — Outside Area 39
+### 39 — D4
 
-![Outside Area 39 map.dat](images/gallery/mapdat/39-outside-area-39.png)
+![D4 map.dat](images/gallery/mapdat/39-d4.png)
 
-### 40 — Outside Area 40
+### 40 — E4
 
-![Outside Area 40 map.dat](images/gallery/mapdat/40-outside-area-40.png)
+![E4 map.dat](images/gallery/mapdat/40-e4.png)
 
 ### 41 — Elemental Plane of Air
 
