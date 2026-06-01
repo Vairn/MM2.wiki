@@ -25,6 +25,7 @@
 - [monsters.dat](monsters-dat-Format)
 - [roster.dat](roster-dat-Format)
 - [attrib.dat](attrib-dat-Format)
+- [map.dat](map-dat-Format)
 - [spells and item use](Spells-and-Item-Use)
 - [event.dat](event-dat-Format)
 - [Event Script Opcodes](Event-Script-Opcodes)
@@ -38,6 +39,7 @@
 - [Monster sprites](Monster-Sprites)
 - [Tilesets](Tilesets)
 - [Map cartography](Map-Cartography)
+- [map.dat grids](Map-dat-Grids)
 - [3D view graphics](3D-View-Graphics)
 
 ### Tools
