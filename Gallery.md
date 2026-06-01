@@ -5,7 +5,7 @@ Decoded game graphics exported from original `.32` / `.anm` assets.
 | Section | Contents |
 |---------|----------|
 | [Monster sprites](Monster-Sprites) | `.anm` combat animations (GIF) |
-| [World sprites](World-Sprites) | Town, overland, chest `.anm` |
+| [World sprites](World-Sprites) | NPC king/queen, town, overland, chest `.anm` |
 | [Monsters](Monsters) | Full `monsters.dat` catalog |
 | [Items](Items-Catalog) | All 256 `items.dat` records |
 | [Tilesets](Tilesets) | Planar `.32` image sheets (not `globe.32`) |

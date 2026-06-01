@@ -32,9 +32,24 @@
 - [event.dat](event-dat-Format)
 - [Event Script Opcodes](Event-Script-Opcodes)
 
-#### Game systems
+#### Combat
+- [Combat Overview](Combat-Overview)
 - [Combat System](Combat-System)
+- [monsters.dat abilities](monsters-dat-Format)
+- [Spells and item use](Spells-and-Item-Use)
+
+#### Audio
+- [Audio, sounds, music](Audio-Sounds-Music)
+
+#### Game systems
 - [Copy Protection](Copy-Protection)
+- [Time Era Calendar](Time-Era-Calendar)
+- [Game State Struct](Game-State-Struct)
+
+#### MM1 cross-walk
+- [MM1 MAZEDATA format](MM1-MAZEDATA-Format)
+- [MM1 to MM2 outdoor](MM1-to-MM2-Outdoor)
+- [MM1 WALLPIX by sector](MM1-Outdoor-WALLPIX)
 
 #### Gallery
 - [Gallery home](Gallery)

@@ -58,7 +58,8 @@
 <p>68000 traces for combat, world simulation, and scripts.</p>
 
 <ul>
-<li><a href="https://github.com/Vairn/MM2/wiki/Combat-System">Combat engine</a> — round loop, AI, rewards</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Combat-Overview">Combat overview</a> · <a href="https://github.com/Vairn/MM2/wiki/Combat-System">full ASM trace</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Audio-Sounds-Music">Audio / SFX / music</a> — <code>audio.device</code>, Controls menu</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">Event opcodes</a> — <code>0x00…0x32</code> reference</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Main-Loop-and-Map">Main loop &amp; map</a> · <a href="https://github.com/Vairn/MM2/wiki/Copy-Protection">copy protection</a></li>
@@ -127,7 +128,8 @@
 > [!TIP]
 > **New here?** Read [Overview](Overview), then the [format inventory](dat-Files-and-Formats).
 > Editing data files? Jump to [MM2ED Editor](MM2ED-Editor).
-> Tracing combat or scripts? [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes).
+> Tracing combat or scripts? [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes).
+> Audio? [Audio Sounds Music](Audio-Sounds-Music).
 
 > [!IMPORTANT]
 > **Endianness** — MM2 `.dat` multibyte fields are **little-endian on disk**
@@ -141,7 +143,9 @@
 |:---|:---|
 | Understand the project | [Overview](Overview) → [dat Files and Formats](dat-Files-and-Formats) |
 | Edit `.dat` files | [MM2ED Editor](MM2ED-Editor) + sidebar *Data formats* |
-| Trace combat or scripts | [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes) |
+| Trace combat or scripts | [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes) |
+| Audio / walk beep / SFX | [Audio Sounds Music](Audio-Sounds-Music) |
+| MM1 map cross-walk | [MM1 MAZEDATA](MM1-MAZEDATA-Format) · [MM1 outdoor](MM1-to-MM2-Outdoor) |
 | Browse decoded art | [Gallery](Gallery) |
 | See what's still unknown | [Open Questions](Open-Questions) |
 | Boot &amp; memory map | [Startup and Init](Startup-and-Init) · [Runtime Memory Map](Runtime-Memory-Map) |
