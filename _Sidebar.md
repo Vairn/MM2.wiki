@@ -37,9 +37,12 @@
 ### Gallery
 - [Gallery home](Gallery)
 - [Monster sprites](Monster-Sprites)
+- [Monsters](Monsters)
+- [Items catalog](Items-Catalog)
 - [Tilesets](Tilesets)
+- [Map walker (interactive)](Map-Walker)
 - [Map cartography](Map-Cartography)
-- [map.dat grids](Map-dat-Grids)
+- [map.dat reference](Map-dat-Grids)
 - [3D view graphics](3D-View-Graphics)
 
 ### Tools
