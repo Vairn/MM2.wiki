@@ -1,5 +1,25 @@
 {
   "sprites": {
+    "41": {
+      "file": "41.anm",
+      "label": "Queen (castle NPC)",
+      "category": "npc",
+      "frames": 5,
+      "thumbnail": "/gallery/world/41.png",
+      "gif": "/gallery/world/41.gif",
+      "sheet": "/gallery/world/41-sheet.png",
+      "has_gif": true
+    },
+    "56": {
+      "file": "56.anm",
+      "label": "King (castle NPC)",
+      "category": "npc",
+      "frames": 5,
+      "thumbnail": "/gallery/world/56.png",
+      "gif": "/gallery/world/56.gif",
+      "sheet": "/gallery/world/56-sheet.png",
+      "has_gif": true
+    },
     "61": {
       "file": "61.anm",
       "label": "City (overland map)",
