@@ -13,15 +13,15 @@ All **60** map screens (`map.dat` indices 0–59), grouped like the game world.
 
 ### Towns (0–4)
 
-![Towns](images/gallery/maps/overview-towns.png?v=4)
+![Towns](images/gallery/maps/overview-towns.png?v=5)
 
 ### Town caverns (17–21)
 
-![Town caverns](images/gallery/maps/overview-town-caverns.png?v=4)
+![Town caverns](images/gallery/maps/overview-town-caverns.png?v=5)
 
 ### Caves (22–32)
 
-![Caves](images/gallery/maps/overview-caves.png?v=4)
+![Caves](images/gallery/maps/overview-caves.png?v=5)
 
 ### Outdoor overland — 5×4 sectors (A1–E4)
 
@@ -29,25 +29,34 @@ Twenty surface maps in **column A–E, row 1–4** order (north at top), named
 by world sector (**A1** … **E4** from `attrib.dat` +0x15). **C2** is Middlegate
 overland; town maps are separate interior screens 0–4.
 
-![Outdoor overland](images/gallery/maps/overview-outdoor.png?v=4)
+![Outdoor overland](images/gallery/maps/overview-outdoor.png?v=5)
+
+### World overland map (1:1)
+
+All **20** surface sectors stitched at **native auto-map resolution** — **14×11** px
+per carto tile, **224×176** px per sector, **1120×704** px total (**80×64** cells).
+Columns **A–E**, rows **1–4** (north at top). Town interiors (screens 0–4) appear
+as terrain icons on this map; see the Towns section for dungeon layout detail.
+
+![World overland 1:1](images/gallery/maps/world-overland-1x1.png?v=5)
 
 ### Elemental planes (41–44)
 
-![Elemental planes](images/gallery/maps/overview-planes.png?v=4)
+![Elemental planes](images/gallery/maps/overview-planes.png?v=5)
 
 ### Castle dungeons (45–52)
 
 Two basement levels per castle: Hillstone, Woodhaven, Pinehurst, Luxus Palace.
 
-![Castle dungeons](images/gallery/maps/overview-castle-dungeons.png?v=4)
+![Castle dungeons](images/gallery/maps/overview-castle-dungeons.png?v=5)
 
 ### Castles (55–59)
 
-![Castles](images/gallery/maps/overview-castles.png?v=4)
+![Castles](images/gallery/maps/overview-castles.png?v=5)
 
 ### Ancients (53–54)
 
-![Ancients](images/gallery/maps/overview-ancients.png?v=4)
+![Ancients](images/gallery/maps/overview-ancients.png?v=5)
 
 ## Carto tilesets
 
@@ -63,240 +72,240 @@ Two basement levels per castle: Hillstone, Woodhaven, Pinehurst, Luxus Palace.
 
 ### 00 — Middlegate
 
-![Middlegate](images/gallery/maps/00-middlegate.png?v=4)
+![Middlegate](images/gallery/maps/00-middlegate.png?v=5)
 
 ### 01 — Atlantium
 
-![Atlantium](images/gallery/maps/01-atlantium.png?v=4)
+![Atlantium](images/gallery/maps/01-atlantium.png?v=5)
 
 ### 02 — Tundara
 
-![Tundara](images/gallery/maps/02-tundara.png?v=4)
+![Tundara](images/gallery/maps/02-tundara.png?v=5)
 
 ### 03 — Vulcania
 
-![Vulcania](images/gallery/maps/03-vulcania.png?v=4)
+![Vulcania](images/gallery/maps/03-vulcania.png?v=5)
 
 ### 04 — Sandsobar
 
-![Sandsobar](images/gallery/maps/04-sandsobar.png?v=4)
+![Sandsobar](images/gallery/maps/04-sandsobar.png?v=5)
 
 ### 05 — A1
 
-![A1](images/gallery/maps/05-a1.png?v=4)
+![A1](images/gallery/maps/05-a1.png?v=5)
 
 ### 06 — B1
 
-![B1](images/gallery/maps/06-b1.png?v=4)
+![B1](images/gallery/maps/06-b1.png?v=5)
 
 ### 07 — C1
 
-![C1](images/gallery/maps/07-c1.png?v=4)
+![C1](images/gallery/maps/07-c1.png?v=5)
 
 ### 08 — D1
 
-![D1](images/gallery/maps/08-d1.png?v=4)
+![D1](images/gallery/maps/08-d1.png?v=5)
 
 ### 09 — A2
 
-![A2](images/gallery/maps/09-a2.png?v=4)
+![A2](images/gallery/maps/09-a2.png?v=5)
 
 ### 10 — B2
 
-![B2](images/gallery/maps/10-b2.png?v=4)
+![B2](images/gallery/maps/10-b2.png?v=5)
 
 ### 11 — C2
 
-![C2](images/gallery/maps/11-c2.png?v=4)
+![C2](images/gallery/maps/11-c2.png?v=5)
 
 ### 12 — A3
 
-![A3](images/gallery/maps/12-a3.png?v=4)
+![A3](images/gallery/maps/12-a3.png?v=5)
 
 ### 13 — B3
 
-![B3](images/gallery/maps/13-b3.png?v=4)
+![B3](images/gallery/maps/13-b3.png?v=5)
 
 ### 14 — C3
 
-![C3](images/gallery/maps/14-c3.png?v=4)
+![C3](images/gallery/maps/14-c3.png?v=5)
 
 ### 15 — A4
 
-![A4](images/gallery/maps/15-a4.png?v=4)
+![A4](images/gallery/maps/15-a4.png?v=5)
 
 ### 16 — B4
 
-![B4](images/gallery/maps/16-b4.png?v=4)
+![B4](images/gallery/maps/16-b4.png?v=5)
 
 ### 17 — Middlegate Cavern
 
-![Middlegate Cavern](images/gallery/maps/17-middlegate-cavern.png?v=4)
+![Middlegate Cavern](images/gallery/maps/17-middlegate-cavern.png?v=5)
 
 ### 18 — Atlantium Cavern
 
-![Atlantium Cavern](images/gallery/maps/18-atlantium-cavern.png?v=4)
+![Atlantium Cavern](images/gallery/maps/18-atlantium-cavern.png?v=5)
 
 ### 19 — Tundara Cavern
 
-![Tundara Cavern](images/gallery/maps/19-tundara-cavern.png?v=4)
+![Tundara Cavern](images/gallery/maps/19-tundara-cavern.png?v=5)
 
 ### 20 — Vulcania Cavern
 
-![Vulcania Cavern](images/gallery/maps/20-vulcania-cavern.png?v=4)
+![Vulcania Cavern](images/gallery/maps/20-vulcania-cavern.png?v=5)
 
 ### 21 — Sandsobar Cavern
 
-![Sandsobar Cavern](images/gallery/maps/21-sandsobar-cavern.png?v=4)
+![Sandsobar Cavern](images/gallery/maps/21-sandsobar-cavern.png?v=5)
 
 ### 22 — Corak's Cave
 
-![Corak's Cave](images/gallery/maps/22-coraks-cave.png?v=4)
+![Corak's Cave](images/gallery/maps/22-coraks-cave.png?v=5)
 
 ### 23 — Square Lake Cave
 
-![Square Lake Cave](images/gallery/maps/23-square-lake-cave.png?v=4)
+![Square Lake Cave](images/gallery/maps/23-square-lake-cave.png?v=5)
 
 ### 24 — Ice Cavern
 
-![Ice Cavern](images/gallery/maps/24-ice-cavern.png?v=4)
+![Ice Cavern](images/gallery/maps/24-ice-cavern.png?v=5)
 
 ### 25 — Sarakin's Mine
 
-![Sarakin's Mine](images/gallery/maps/25-sarakins-mine.png?v=4)
+![Sarakin's Mine](images/gallery/maps/25-sarakins-mine.png?v=5)
 
 ### 26 — Murray's Cave
 
-![Murray's Cave](images/gallery/maps/26-murrays-cave.png?v=4)
+![Murray's Cave](images/gallery/maps/26-murrays-cave.png?v=5)
 
 ### 27 — Druid's Cave
 
-![Druid's Cave](images/gallery/maps/27-druids-cave.png?v=4)
+![Druid's Cave](images/gallery/maps/27-druids-cave.png?v=5)
 
 ### 28 — Forbidden Forest Cavern
 
-![Forbidden Forest Cavern](images/gallery/maps/28-forbidden-forest-cavern.png?v=4)
+![Forbidden Forest Cavern](images/gallery/maps/28-forbidden-forest-cavern.png?v=5)
 
 ### 29 — Dragon's Dominion
 
-![Dragon's Dominion](images/gallery/maps/29-dragons-dominion.png?v=4)
+![Dragon's Dominion](images/gallery/maps/29-dragons-dominion.png?v=5)
 
 ### 30 — Dawn's Mist Bog
 
-![Dawn's Mist Bog](images/gallery/maps/30-dawns-mist-bog.png?v=4)
+![Dawn's Mist Bog](images/gallery/maps/30-dawns-mist-bog.png?v=5)
 
 ### 31 — Gemmaker's Cave
 
-![Gemmaker's Cave](images/gallery/maps/31-gemmakers-cave.png?v=4)
+![Gemmaker's Cave](images/gallery/maps/31-gemmakers-cave.png?v=5)
 
 ### 32 — Nomadic Rift
 
-![Nomadic Rift](images/gallery/maps/32-nomadic-rift.png?v=4)
+![Nomadic Rift](images/gallery/maps/32-nomadic-rift.png?v=5)
 
 ### 33 — E1
 
-![E1](images/gallery/maps/33-e1.png?v=4)
+![E1](images/gallery/maps/33-e1.png?v=5)
 
 ### 34 — D2
 
-![D2](images/gallery/maps/34-d2.png?v=4)
+![D2](images/gallery/maps/34-d2.png?v=5)
 
 ### 35 — E2
 
-![E2](images/gallery/maps/35-e2.png?v=4)
+![E2](images/gallery/maps/35-e2.png?v=5)
 
 ### 36 — D3
 
-![D3](images/gallery/maps/36-d3.png?v=4)
+![D3](images/gallery/maps/36-d3.png?v=5)
 
 ### 37 — E3
 
-![E3](images/gallery/maps/37-e3.png?v=4)
+![E3](images/gallery/maps/37-e3.png?v=5)
 
 ### 38 — C4
 
-![C4](images/gallery/maps/38-c4.png?v=4)
+![C4](images/gallery/maps/38-c4.png?v=5)
 
 ### 39 — D4
 
-![D4](images/gallery/maps/39-d4.png?v=4)
+![D4](images/gallery/maps/39-d4.png?v=5)
 
 ### 40 — E4
 
-![E4](images/gallery/maps/40-e4.png?v=4)
+![E4](images/gallery/maps/40-e4.png?v=5)
 
 ### 41 — Elemental Plane of Air
 
-![Elemental Plane of Air](images/gallery/maps/41-elemental-plane-of-air.png?v=4)
+![Elemental Plane of Air](images/gallery/maps/41-elemental-plane-of-air.png?v=5)
 
 ### 42 — Elemental Plane of Fire
 
-![Elemental Plane of Fire](images/gallery/maps/42-elemental-plane-of-fire.png?v=4)
+![Elemental Plane of Fire](images/gallery/maps/42-elemental-plane-of-fire.png?v=5)
 
 ### 43 — Elemental Plane of Earth
 
-![Elemental Plane of Earth](images/gallery/maps/43-elemental-plane-of-earth.png?v=4)
+![Elemental Plane of Earth](images/gallery/maps/43-elemental-plane-of-earth.png?v=5)
 
 ### 44 — Elemental Plane of Water
 
-![Elemental Plane of Water](images/gallery/maps/44-elemental-plane-of-water.png?v=4)
+![Elemental Plane of Water](images/gallery/maps/44-elemental-plane-of-water.png?v=5)
 
 ### 45 — Hillstone Dungeon Level 1
 
-![Hillstone Dungeon Level 1](images/gallery/maps/45-hillstone-dungeon-level-1.png?v=4)
+![Hillstone Dungeon Level 1](images/gallery/maps/45-hillstone-dungeon-level-1.png?v=5)
 
 ### 46 — Hillstone Dungeon Level 2
 
-![Hillstone Dungeon Level 2](images/gallery/maps/46-hillstone-dungeon-level-2.png?v=4)
+![Hillstone Dungeon Level 2](images/gallery/maps/46-hillstone-dungeon-level-2.png?v=5)
 
 ### 47 — Woodhaven Dungeon Level 1
 
-![Woodhaven Dungeon Level 1](images/gallery/maps/47-woodhaven-dungeon-level-1.png?v=4)
+![Woodhaven Dungeon Level 1](images/gallery/maps/47-woodhaven-dungeon-level-1.png?v=5)
 
 ### 48 — Woodhaven Dungeon Level 2
 
-![Woodhaven Dungeon Level 2](images/gallery/maps/48-woodhaven-dungeon-level-2.png?v=4)
+![Woodhaven Dungeon Level 2](images/gallery/maps/48-woodhaven-dungeon-level-2.png?v=5)
 
 ### 49 — Pinehurst Dungeon Level 1
 
-![Pinehurst Dungeon Level 1](images/gallery/maps/49-pinehurst-dungeon-level-1.png?v=4)
+![Pinehurst Dungeon Level 1](images/gallery/maps/49-pinehurst-dungeon-level-1.png?v=5)
 
 ### 50 — Pinehurst Dungeon Level 2
 
-![Pinehurst Dungeon Level 2](images/gallery/maps/50-pinehurst-dungeon-level-2.png?v=4)
+![Pinehurst Dungeon Level 2](images/gallery/maps/50-pinehurst-dungeon-level-2.png?v=5)
 
 ### 51 — Luxus Palace Dungeon Level 1
 
-![Luxus Palace Dungeon Level 1](images/gallery/maps/51-luxus-palace-dungeon-level-1.png?v=4)
+![Luxus Palace Dungeon Level 1](images/gallery/maps/51-luxus-palace-dungeon-level-1.png?v=5)
 
 ### 52 — Luxus Palace Dungeon Level 2
 
-![Luxus Palace Dungeon Level 2](images/gallery/maps/52-luxus-palace-dungeon-level-2.png?v=4)
+![Luxus Palace Dungeon Level 2](images/gallery/maps/52-luxus-palace-dungeon-level-2.png?v=5)
 
 ### 53 — Ancients (Good)
 
-![Ancients (Good)](images/gallery/maps/53-ancients-good.png?v=4)
+![Ancients (Good)](images/gallery/maps/53-ancients-good.png?v=5)
 
 ### 54 — Ancients (Evil)
 
-![Ancients (Evil)](images/gallery/maps/54-ancients-evil.png?v=4)
+![Ancients (Evil)](images/gallery/maps/54-ancients-evil.png?v=5)
 
 ### 55 — Hillstone
 
-![Hillstone](images/gallery/maps/55-hillstone.png?v=4)
+![Hillstone](images/gallery/maps/55-hillstone.png?v=5)
 
 ### 56 — Woodhaven
 
-![Woodhaven](images/gallery/maps/56-woodhaven.png?v=4)
+![Woodhaven](images/gallery/maps/56-woodhaven.png?v=5)
 
 ### 57 — Pinehurst
 
-![Pinehurst](images/gallery/maps/57-pinehurst.png?v=4)
+![Pinehurst](images/gallery/maps/57-pinehurst.png?v=5)
 
 ### 58 — Luxus Palace Royale
 
-![Luxus Palace Royale](images/gallery/maps/58-luxus-palace-royale.png?v=4)
+![Luxus Palace Royale](images/gallery/maps/58-luxus-palace-royale.png?v=5)
 
 ### 59 — Castle Xabran
 
-![Castle Xabran](images/gallery/maps/59-castle-xabran.png?v=4)
+![Castle Xabran](images/gallery/maps/59-castle-xabran.png?v=5)
