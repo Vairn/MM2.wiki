@@ -1,6 +1,9 @@
 # MM2ED Editor
 
-# MM2ED — Might & Magic II (Amiga) Data Editor
+> **Navigation:** [Home](Home) · **Tools** · MM2ED Editor
+
+
+[TOC]
 
 A Dear ImGui + GLFW + OpenGL3 editor for the reverse-engineered MM2 `.dat`
 data files. Structured so that **each data type has its own self-contained
@@ -97,3 +100,12 @@ layout sanity checks without forcing a hard format interpretation.
 | spells.dat   | layout unknown                  | raw hex |
 | event.dat    | container decoded (python tool) | raw hex (structured TODO) |
 ```
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [dat Files and Formats](dat-Files-and-Formats) | What each section edits |
+| [RE Tools](RE-Tools) | Python codecs |

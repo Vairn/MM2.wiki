@@ -1,6 +1,6 @@
 # Copy Protection
 
-# MM2 Copy-Protection Challenge Table
+> **Navigation:** [Home](Home) · **Game systems** · Copy Protection
 
 Decoded from Amiga ASM flow around `0x26D38..0x26ED4` and extracted from
 `EXTRACTED/mm2.asm` data bytes.

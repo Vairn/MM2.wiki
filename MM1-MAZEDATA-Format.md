@@ -1,6 +1,6 @@
 # MM1 MAZEDATA Format
 
-# MM1 MAZEDATA.DTA format (DOS)
+> **Navigation:** [Home](Home) · **MM1 cross-walk** · MM1 MAZEDATA Format
 
 Might and Magic I stores maze geometry in **`MAZEDATA.DTA`**: **55** screens × **512** bytes = **28 160** bytes. Layout matches MM2 `map.dat` (see [map.dat format](map-dat-Format)):
 

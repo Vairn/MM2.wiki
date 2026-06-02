@@ -1,6 +1,11 @@
 # Startup and Init
 
-# Startup and Initialization
+> **Navigation:** [Home](Home) · **Runtime & engine** · Startup and Init
+
+<p align="center">
+<img src="images/diagrams/boot-pipeline.png" width="720" alt="Boot path overview"/>
+<br/><sub>Boot path overview</sub>
+</p>
 
 ## Entry
 

@@ -1,6 +1,6 @@
 # MM1 to MM2 Outdoor
 
-# MM1 overland → MM2 outdoor compatibility
+> **Navigation:** [Home](Home) · **MM1 cross-walk** · MM1 to MM2 Outdoor
 
 ## Same world grid
 

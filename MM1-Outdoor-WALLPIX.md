@@ -1,6 +1,6 @@
 # MM1 Outdoor WALLPIX
 
-# MM1 overland WALLPIX sheets by sector
+> **Navigation:** [Home](Home) · **MM1 cross-walk** · MM1 Outdoor WALLPIX
 
 Each outdoor map loads **three** `WALLPIX.DTA` entries (near / mid / far horizon lanes).
 Values are from each `*.OVR` data segment + ScummVM `TILE_AREA2` lookup (`MAP_1 = 2` for all `area*` maps).

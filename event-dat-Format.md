@@ -1,6 +1,14 @@
 # event dat Format
 
-# event.dat Format — Might & Magic II (Amiga)
+> **Navigation:** [Home](Home) · **Data formats** · event dat Format
+
+
+[TOC]
+
+<p align="center">
+<img src="images/diagrams/event-flow.png" width="720" alt="Step on tile → triplet match → script VM"/>
+<br/><sub>Step on tile → triplet match → script VM</sub>
+</p>
 
 Decoded from 68k assembly at routines `0x92F2` (loader), `0x1754A` (init/parse),
 `0x175E2` (tile lookup), and `0x172CA` (opcode interpreter).
@@ -126,3 +134,13 @@ python tools/decode_event.py [path_to_event.dat] [location_id]
 ```
 
 Omit location_id to dump all 71 locations.
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Event Script Opcodes](Event-Script-Opcodes) | 0x00..0x32 reference |
+| [map dat Format](map-dat-Format) | Collision triggers |
+| [MM2ED Editor](MM2ED-Editor) | Node-graph editor |

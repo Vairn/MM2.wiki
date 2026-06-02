@@ -1,6 +1,14 @@
 # dat Files and Formats
 
-# `.dat` Files and Formats
+> **Navigation:** [Home](Home) · **Data formats** · dat Files and Formats
+
+
+[TOC]
+
+<p align="center">
+<img src="images/diagrams/dat-inventory.png" width="720" alt=".dat file sizes and roles"/>
+<br/><sub>.dat file sizes and roles</sub>
+</p>
 
 MM2-local inventory and current format status for data files in this workspace.
 
@@ -148,3 +156,14 @@ Working rule:
 - Use ASM first (`EXTRACTED/mm2.capstone.asm`, `EXTRACTED/mm2.asm`) to identify true runtime reads/writes.
 - Use legacy Blitz3d reverse code as a cross-check.
 - Resolve conflicts in favor of observed assembly behavior.
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [items dat Format](items-dat-Format) | 256 items |
+| [map dat Format](map-dat-Format) | Visual + collision pages |
+| [event dat Format](event-dat-Format) | 71 script locations |
+| [MM2ED Editor](MM2ED-Editor) | Edit in GUI |

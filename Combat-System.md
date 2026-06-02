@@ -1,6 +1,9 @@
 # Combat System
 
-# Combat system (ASM trace)
+> **Navigation:** [Home](Home) · **Combat** · Combat System
+
+
+[TOC]
 
 Trace of the encounter/battle engine in `mm2.capstone.asm`. All addresses are
 code-hunk load addresses (base 0). `A4 = data_base + 0x7FFE`, so an `A4`
@@ -173,3 +176,13 @@ case.
   `0xCD90`/`0xCFD0`/`0x10118`.
 - HP/XP code -> value tables (`A4-$746C`, `A4-$7464`) numeric contents.
 - Full per-spell handler semantics (`0xBC00..0xC800`).
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Combat Overview](Combat-Overview) | Summary + mermaid |
+| [Spells and Item Use](Spells-and-Item-Use) | Combat spell flags |
+| [3D View and Game Screen](3D-View-and-Game-Screen) | Encounter sprites |

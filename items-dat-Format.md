@@ -1,6 +1,14 @@
 # items dat Format
 
-# items.dat — MM2 Item Record Format
+> **Navigation:** [Home](Home) · **Data formats** · items dat Format
+
+
+[TOC]
+
+<p align="center">
+<img src="images/diagrams/items-record.png" width="720" alt="20-byte record layout"/>
+<br/><sub>20-byte record layout</sub>
+</p>
 
 256 records × **20 bytes (0x14)** = 5120 bytes.
 
@@ -159,3 +167,13 @@ Note: the byte gives **Dove's Blood = C4/3 Cure Disease** (RPGClassics lists
 - Blitz3D reference: `b3dmm2/Item_ED.bb`, `b3dmm2/items.txt`.
 - ASM: gold byte-swap `0x26030`; use dispatch `0x133EC`; messages `0xe1e8`
   ("No special power") / `0xe1f9` ("No charges").
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Spells and Item Use](Spells-and-Item-Use) | Use-byte spell index |
+| [Items Catalog](Items-Catalog) | Gallery with thumbs |
+| [monsters dat Format](monsters-dat-Format) | Combat counterparts |

@@ -1,6 +1,6 @@
 # Time Era Calendar
 
-# Time, Era and Calendar System
+> **Navigation:** [Home](Home) · **Runtime & engine** · Time Era Calendar
 
 MM2 ("Gates to Another World") tracks an in-game calendar and supports time
 travel between **parallel timelines / eras**. This subsystem is pure runtime

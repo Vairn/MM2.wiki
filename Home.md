@@ -19,9 +19,19 @@
 
 <div align="center">
 
-[![Overview](https://img.shields.io/badge/Overview-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Overview) [![Data Formats](https://img.shields.io/badge/Data_Formats-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/dat-Files-and-Formats) [![Gallery](https://img.shields.io/badge/Gallery-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Gallery) [![MM2ED](https://img.shields.io/badge/MM2ED-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/MM2ED-Editor)
+[![Start Here](https://img.shields.io/badge/Start_Here-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Getting-Started) [![Overview](https://img.shields.io/badge/Overview-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Overview) [![Data Formats](https://img.shields.io/badge/Data_Formats-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/dat-Files-and-Formats) [![Gallery](https://img.shields.io/badge/Gallery-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/Gallery) [![MM2ED](https://img.shields.io/badge/MM2ED-731a1a?style=for-the-badge)](https://github.com/Vairn/MM2/wiki/MM2ED-Editor)
 
 </div>
+
+<br/>
+
+<h3 align="center">Visual guides</h3>
+
+<table align="center"><tr>
+<td align="center" width="33%" valign="top"><a href="Getting-Started"><img src="images/diagrams/architecture-overview.png" width="220" alt="RE pipeline"/></a><br/><sub><a href="Getting-Started">RE pipeline</a></sub></td>
+<td align="center" width="33%" valign="top"><a href="map-dat-Format"><img src="images/diagrams/map-dat-structure.png" width="220" alt="map.dat layout"/></a><br/><sub><a href="map-dat-Format">map.dat layout</a></sub></td>
+<td align="center" width="33%" valign="top"><a href="Combat-Overview"><img src="images/diagrams/combat-round.png" width="220" alt="Combat loop"/></a><br/><sub><a href="Combat-Overview">Combat loop</a></sub></td>
+</tr></table>
 
 <br/>
 
@@ -126,7 +136,7 @@
 ---
 
 > [!TIP]
-> **New here?** Read [Overview](Overview), then the [format inventory](dat-Files-and-Formats).
+> **New here?** Start with [Getting Started](Getting-Started) → [Overview](Overview) → [format inventory](dat-Files-and-Formats).
 > Editing data files? Jump to [MM2ED Editor](MM2ED-Editor).
 > Tracing combat or scripts? [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes).
 > Audio? [Audio Sounds Music](Audio-Sounds-Music).
@@ -141,7 +151,7 @@
 
 | If you want to… | Start here |
 |:---|:---|
-| Understand the project | [Overview](Overview) → [dat Files and Formats](dat-Files-and-Formats) |
+| Understand the project | [Getting Started](Getting-Started) → [Overview](Overview) → [dat Files and Formats](dat-Files-and-Formats) |
 | Edit `.dat` files | [MM2ED Editor](MM2ED-Editor) + sidebar *Data formats* |
 | Trace combat or scripts | [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes) |
 | Audio / walk beep / SFX | [Audio Sounds Music](Audio-Sounds-Music) |

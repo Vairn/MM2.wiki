@@ -1,6 +1,11 @@
 # Combat Overview
 
-# Combat (overview)
+> **Navigation:** [Home](Home) · **Combat** · Combat Overview
+
+<p align="center">
+<img src="images/diagrams/combat-round.png" width="720" alt="Round loop (mermaid chart also below)"/>
+<br/><sub>Round loop (mermaid chart also below)</sub>
+</p>
 
 Might & Magic II combat is a **turn-based round loop** with up to **11 monster slots**
 and parallel party character objects. This page is the hub; the full 68k trace lives
@@ -72,3 +77,13 @@ Unpack each slot with **`0x4C8E`** from `monsters.dat`, then AI at **`0x106A0`**
 ## Still open
 
 See [Combat System](Combat-System) § Open items — to-hit math, HP/XP tables, per-spell handlers.
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Combat System](Combat-System) | Full ASM trace |
+| [monsters dat Format](monsters-dat-Format) | Ability bytes |
+| [Event Script Opcodes](Event-Script-Opcodes) | OP_12 encounters |

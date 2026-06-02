@@ -1,6 +1,6 @@
 # ANM TV Format
 
-# MM2 `ANM` (`TV`) Format Notes + C Loader/Saver
+> **Navigation:** [Home](Home) · **Graphics** · ANM TV Format
 
 This documents the custom MM2 animation format used by files like `54.anm`..`74.anm`.
 

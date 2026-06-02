@@ -1,6 +1,6 @@
 # roster dat Format
 
-# roster.dat — MM2 Amiga Character Record Format
+> **Navigation:** [Home](Home) · **Data formats** · roster dat Format
 
 64 fixed-size records × **130 bytes (0x82)** = 8320 bytes total.
 

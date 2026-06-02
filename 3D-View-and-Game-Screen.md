@@ -1,6 +1,9 @@
 # 3D View and Game Screen
 
-# First-Person 3D View and Game-Screen Composition
+> **Navigation:** [Home](Home) · **Graphics** · 3D View and Game Screen
+
+
+[TOC]
 
 Reverse-engineered from `EXTRACTED/mm2.capstone.asm` (code hunk 0). All
 `d(A4)` offsets are global-state fields; `A4 = $7FFE` (see
@@ -370,3 +373,14 @@ To render either view from the data files alone:
   (resolve each `A4-$76xx` to data offset `$7FFE-disp` and dump like the
   cartography tables) and would need to be extracted for pixel-accurate output.
 - The auto-map ("cartography") view is already implemented in the Maps section.
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [GFX Loading](GFX-Loading) | Asset table |
+| [map dat Format](map-dat-Format) | Page 0 wall bits |
+| [3D View Graphics](3D-View-Graphics) | Gallery composites |
+| [Map Walker](Map-Walker) | Walk every screen |

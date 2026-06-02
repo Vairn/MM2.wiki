@@ -1,6 +1,6 @@
 # Spells and Item Use
 
-# MM2 Spells & Item "Use Power"
+> **Navigation:** [Home](Home) · **Data formats** · Spells and Item Use
 
 ## Spell organisation
 

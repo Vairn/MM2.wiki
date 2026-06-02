@@ -1,6 +1,6 @@
 # RE Tools
 
-# Reverse-engineering MM2 on Windows
+> **Navigation:** [Home](Home) · **Tools** · RE Tools
 
 ## Why IRA and Ghidra are painful here
 

@@ -1,6 +1,9 @@
 # Event Script Opcodes
 
-# event.dat Script Interpreter (Opcode Map)
+> **Navigation:** [Home](Home) · **Data formats** · Event Script Opcodes
+
+
+[TOC]
 
 This note decodes the bytecode dispatcher used by the `event.dat` script section.
 

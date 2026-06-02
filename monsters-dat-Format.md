@@ -1,6 +1,9 @@
 # monsters dat Format
 
-# monsters.dat — ability/attack decode (ASM-confirmed)
+> **Navigation:** [Home](Home) · **Data formats** · monsters dat Format
+
+
+[TOC]
 
 Record geometry: 256 records × 26 bytes (`0x1A`). Loader/accessor at asm `0x99C4`
 (`mulu.w #$1a`, "monsters.dat"). The authoritative per-record **stat unpacker**
@@ -85,3 +88,13 @@ party verb base A4-$6E56 -> entry[40] "sprays poison"
    => A4 = 0x26ADC + 0x6E56 = 0x2D932 = data_base + 0x7FFE   (consistent)
 party verb [29] = master[69] = "frenzies"                    (Cuisinart)
 ```
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Combat Overview](Combat-Overview) | Round loop hub |
+| [Monster Sprites](Monster-Sprites) | .anm animations |
+| [Monsters](Monsters) | Named catalog |

@@ -1,6 +1,6 @@
 # Workspace Notes
 
-# MM2 Workspace Notes
+> **Navigation:** [Home](Home) · **Getting started** · Workspace Notes
 
 ## Purpose
 

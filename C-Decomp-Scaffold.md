@@ -1,6 +1,6 @@
 # C Decomp Scaffold
 
-# MM2 Decomp Scaffold
+> **Navigation:** [Home](Home) · **Tools** · C Decomp Scaffold
 
 This directory contains a first-pass C lifting scaffold for the Amiga `mm2` executable.
 

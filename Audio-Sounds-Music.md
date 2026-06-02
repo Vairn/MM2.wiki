@@ -1,6 +1,9 @@
 # Audio Sounds Music
 
-# Audio, sounds, and music (Amiga)
+> **Navigation:** [Home](Home) · **Audio** · Audio Sounds Music
+
+
+[TOC]
 
 MM2 on Amiga routes playback through the standard **`audio.device`** driver. There is
 no separate `music.dat` in the shipped file set — samples and music live inside the
@@ -87,3 +90,12 @@ No ProTracker `.mod` path string appears in the main binary scan; music is likel
 - [Party and Session](Party-and-Session) — display/audio setup mention
 - [Full Analysis](Full-Analysis) §6.2 engine thunks
 - [Open Questions](Open-Questions)
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Main Loop and Map](Main-Loop-and-Map) | World simulation |
+| [RE Tools](RE-Tools) | Audio export scripts |

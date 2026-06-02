@@ -1,6 +1,9 @@
 # Full Analysis
 
-# Might and Magic II (`mm2`) — executable analysis
+> **Navigation:** [Home](Home) · **Getting started** · Full Analysis
+
+
+[TOC]
 
 Working notes for `mm2.capstone.asm` (Capstone 68000 listing) cross-checked with `mm2.asm` (IRA) and the raw `mm2` hunk binary.
 

@@ -3,6 +3,7 @@
 ---
 
 #### Getting started
+- [Getting Started](Getting-Started) ← **read this first**
 - [Overview](Overview)
 - [Workspace Notes](Workspace-Notes)
 - [Open Questions](Open-Questions)

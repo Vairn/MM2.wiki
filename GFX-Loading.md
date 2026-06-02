@@ -1,6 +1,6 @@
 # GFX Loading
 
-# Graphics Loading Path (`.32`)
+> **Navigation:** [Home](Home) · **Graphics** · GFX Loading
 
 ## What Is Confirmed
 

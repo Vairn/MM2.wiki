@@ -1,6 +1,6 @@
 # Main Loop and Map
 
-# Main Loop and Overland Map
+> **Navigation:** [Home](Home) · **Runtime & engine** · Main Loop and Map
 
 ## Scheduler Hub (`LAB_1280`)
 

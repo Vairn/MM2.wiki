@@ -1,6 +1,6 @@
 # Open Questions
 
-# Open Questions and Next Traces
+> **Navigation:** [Home](Home) · **Getting started** · Open Questions
 
 ## High-Value Targets
 

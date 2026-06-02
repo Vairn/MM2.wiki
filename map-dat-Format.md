@@ -1,6 +1,11 @@
 # map dat Format
 
-# map.dat format
+> **Navigation:** [Home](Home) · **Data formats** · map dat Format
+
+<p align="center">
+<img src="images/diagrams/map-dat-structure.png" width="720" alt="512-byte screen: visual page 0 + collision page 1"/>
+<br/><sub>512-byte screen: visual page 0 + collision page 1</sub>
+</p>
 
 `map.dat` — 60 map screens × 512 bytes = **30720** bytes. Loaded flat into runtime at
 `A4-$EEF4` (see `MapFile.cpp`, asm loader near `map.dat` string in resource table).
@@ -67,3 +72,14 @@ Wall-only decode for auto-map: `byte & 0x7F` before `kCartoTile[byte >> 2]` (int
 - [3D View and Game Screen](3D-View-and-Game-Screen) — hood / frustum reads page 0
 - [event.dat Format](event-dat-Format) — trigger alignment with collision page
 - [attrib.dat Format](attrib-dat-Format) — outdoor vs interior cartography branch
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [3D View and Game Screen](3D-View-and-Game-Screen) | Frustum renderer |
+| [attrib dat Format](attrib-dat-Format) | Per-screen env |
+| [event dat Format](event-dat-Format) | Event flag 0x80 |
+| [Map Walker](Map-Walker) | Interactive explorer |
