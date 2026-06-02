@@ -1,0 +1,144 @@
+{
+  "sprites": {
+    "41": {
+      "file": "41.anm",
+      "label": "Queen (castle NPC)",
+      "category": "npc",
+      "frames": 5,
+      "thumbnail": "/gallery/world/41.png",
+      "gif": "/gallery/world/41.gif",
+      "sheet": "/gallery/world/41-sheet.png",
+      "has_gif": true
+    },
+    "56": {
+      "file": "56.anm",
+      "label": "King (castle NPC)",
+      "category": "npc",
+      "frames": 5,
+      "thumbnail": "/gallery/world/56.png",
+      "gif": "/gallery/world/56.gif",
+      "sheet": "/gallery/world/56-sheet.png",
+      "has_gif": true
+    },
+    "61": {
+      "file": "61.anm",
+      "label": "City (overland map)",
+      "category": "overland",
+      "frames": 5,
+      "thumbnail": "/gallery/world/61.png",
+      "gif": "/gallery/world/61.gif",
+      "sheet": "/gallery/world/61-sheet.png",
+      "has_gif": true
+    },
+    "69": {
+      "file": "69.anm",
+      "label": "Castle (overland map)",
+      "category": "overland",
+      "frames": 4,
+      "thumbnail": "/gallery/world/69.png",
+      "gif": "/gallery/world/69.gif",
+      "sheet": "/gallery/world/69-sheet.png",
+      "has_gif": true
+    },
+    "62": {
+      "file": "62.anm",
+      "label": "Blacksmith",
+      "category": "town",
+      "frames": 4,
+      "thumbnail": "/gallery/world/62.png",
+      "gif": "/gallery/world/62.gif",
+      "sheet": "/gallery/world/62-sheet.png",
+      "has_gif": true
+    },
+    "63": {
+      "file": "63.anm",
+      "label": "Training guild",
+      "category": "town",
+      "frames": 6,
+      "thumbnail": "/gallery/world/63.png",
+      "gif": "/gallery/world/63.gif",
+      "sheet": "/gallery/world/63-sheet.png",
+      "has_gif": true
+    },
+    "65": {
+      "file": "65.anm",
+      "label": "Guild statue",
+      "category": "town",
+      "frames": 6,
+      "thumbnail": "/gallery/world/65.png",
+      "gif": "/gallery/world/65.gif",
+      "sheet": "/gallery/world/65-sheet.png",
+      "has_gif": true
+    },
+    "66": {
+      "file": "66.anm",
+      "label": "Tavern / food",
+      "category": "town",
+      "frames": 4,
+      "thumbnail": "/gallery/world/66.png",
+      "gif": "/gallery/world/66.gif",
+      "sheet": "/gallery/world/66-sheet.png",
+      "has_gif": true
+    },
+    "67": {
+      "file": "67.anm",
+      "label": "Temple / healer",
+      "category": "town",
+      "frames": 10,
+      "thumbnail": "/gallery/world/67.png",
+      "gif": "/gallery/world/67.gif",
+      "sheet": "/gallery/world/67-sheet.png",
+      "has_gif": true
+    },
+    "68": {
+      "file": "68.anm",
+      "label": "Arena / joust",
+      "category": "town",
+      "frames": 6,
+      "thumbnail": "/gallery/world/68.png",
+      "gif": "/gallery/world/68.gif",
+      "sheet": "/gallery/world/68-sheet.png",
+      "has_gif": true
+    },
+    "70": {
+      "file": "70.anm",
+      "label": "Treasure chest (blue)",
+      "category": "chest",
+      "frames": 12,
+      "thumbnail": "/gallery/world/70.png",
+      "gif": "/gallery/world/70.gif",
+      "sheet": "/gallery/world/70-sheet.png",
+      "has_gif": true
+    },
+    "72": {
+      "file": "72.anm",
+      "label": "Treasure chest (wood)",
+      "category": "chest",
+      "frames": 12,
+      "thumbnail": "/gallery/world/72.png",
+      "gif": "/gallery/world/72.gif",
+      "sheet": "/gallery/world/72-sheet.png",
+      "has_gif": true
+    },
+    "73": {
+      "file": "73.anm",
+      "label": "Treasure chest (wood, variant)",
+      "category": "chest",
+      "frames": 12,
+      "thumbnail": "/gallery/world/73.png",
+      "gif": "/gallery/world/73.gif",
+      "sheet": "/gallery/world/73-sheet.png",
+      "has_gif": true
+    },
+    "74": {
+      "file": "74.anm",
+      "label": "Treasure chest (wood, animated)",
+      "category": "chest",
+      "frames": 12,
+      "thumbnail": "/gallery/world/74.png",
+      "gif": "/gallery/world/74.gif",
+      "sheet": "/gallery/world/74-sheet.png",
+      "has_gif": true
+    }
+  }
+}

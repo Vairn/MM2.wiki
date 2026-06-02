@@ -1,45 +1,14 @@
-<div align="center">
+# Sprite gallery
 
-<img src="images/book-f00.png" width="64" alt="Spellbook"/>
+Decoded game graphics exported from original `.32` / `.anm` assets.
 
-# 🐉 Sprite gallery
-
-<sub>Decoded <code>.32</code> tilesets and <code>.anm</code> combat animations</sub>
-
-</div>
-
----
-
-Gallery images are generated from original game assets.
-
-```powershell
-python wiki/scripts/export-github-wiki.py
-python wiki/scripts/publish-github-wiki.py
-```
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>Combat &amp; world</h3>
-
-<ul>
-<li><a href="Monster-Sprites">Monster .anm</a> — GIF animations</li>
-<li><a href="World-Sprites">World sprites</a> — town &amp; overland</li>
-<li><a href="Monsters">Monsters catalog</a> · <a href="Items-Catalog">Items catalog</a></li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Maps &amp; tiles</h3>
-
-<ul>
-<li><a href="Tilesets">Tilesets</a> — planar <code>.32</code> sheets</li>
-<li><a href="Map-Cartography">Auto-map cartography</a></li>
-<li><a href="3D-View-Graphics">3D view compositing</a></li>
-</ul>
-
-</td>
-</tr>
-</table>
+| Section | Contents |
+|---------|----------|
+| [Monster sprites](Monster-Sprites) | `.anm` combat animations (GIF) |
+| [World sprites](World-Sprites) | NPC king/queen, town, overland, chest `.anm` |
+| [Monsters](Monsters) | Full `monsters.dat` catalog |
+| [Items](Items-Catalog) | All 256 `items.dat` records |
+| [Tilesets](Tilesets) | Planar `.32` image sheets (not `globe.32`) |
+| [Maps](Map-Cartography) | Auto-map cartography for 60 screens |
+| [map.dat](Map-dat-Grids) | Screen index, events, adjacency, decode refs |
+| [3D Views](3D-View-Graphics) | First-person wall/floor/sky compositing |
