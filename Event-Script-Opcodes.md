@@ -1,11 +1,11 @@
 # Event Script Opcodes
 
-> **Navigation:** [Home](Home) · **Data formats** · Event Script Opcodes
+> **Navigation:** [Home](Home) - **Data formats** - Event Script Opcodes
+
+This note decodes the bytecode dispatcher used by the `event.dat` script section.
 
 
 [TOC]
-
-This note decodes the bytecode dispatcher used by the `event.dat` script section.
 
 Derived from:
 - dispatch loop at `0x172CA` / `0x1750C`

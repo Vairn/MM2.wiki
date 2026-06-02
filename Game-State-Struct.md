@@ -1,6 +1,6 @@
 # Game State Struct
 
-> **Navigation:** [Home](Home) · **Runtime & engine** · Game State Struct
+> **Navigation:** [Home](Home) - **Runtime & engine** - Game State Struct
 
 MM2 keeps almost all mutable runtime state in **one contiguous RAM block**
 anchored by address register **`A4`**. At startup the engine executes

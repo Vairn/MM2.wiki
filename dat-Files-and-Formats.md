@@ -1,16 +1,32 @@
 # dat Files and Formats
 
-> **Navigation:** [Home](Home) · **Data formats** · dat Files and Formats
+> **Navigation:** [Home](Home) - **Data formats** - dat Files and Formats
+
+```mermaid
+flowchart LR
+  subgraph world["World data"]
+    map["map.dat"]
+    attrib["attrib.dat"]
+    event["event.dat"]
+  end
+  subgraph entities["Entities & rules"]
+    monsters["monsters.dat"]
+    items["items.dat"]
+    spells["spells.dat"]
+    roster["roster.dat"]
+  end
+  attrib -- selects tileset --> map
+  map -- bit 0x80 --> event
+  event -- OP_12 --> monsters
+  items -- use byte --> spells
+  roster -- equips --> items
+  roster -- knows --> spells
+```
+
+MM2-local inventory and current format status for data files in this workspace.
 
 
 [TOC]
-
-<p align="center">
-<img src="images/diagrams/dat-inventory.png" width="720" alt=".dat file sizes and roles"/>
-<br/><sub>.dat file sizes and roles</sub>
-</p>
-
-MM2-local inventory and current format status for data files in this workspace.
 
 ## MM2-Local Inventory
 

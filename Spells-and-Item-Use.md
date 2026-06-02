@@ -1,6 +1,6 @@
 # Spells and Item Use
 
-> **Navigation:** [Home](Home) · **Data formats** · Spells and Item Use
+> **Navigation:** [Home](Home) - **Data formats** - Spells and Item Use
 
 ## Spell organisation
 

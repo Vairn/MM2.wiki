@@ -1,6 +1,6 @@
 # Main Loop and Map
 
-> **Navigation:** [Home](Home) · **Runtime & engine** · Main Loop and Map
+> **Navigation:** [Home](Home) - **Runtime & engine** - Main Loop and Map
 
 ## Scheduler Hub (`LAB_1280`)
 

@@ -1,6 +1,6 @@
 # GFX Loading
 
-> **Navigation:** [Home](Home) · **Graphics** · GFX Loading
+> **Navigation:** [Home](Home) - **Graphics** - GFX Loading
 
 ## What Is Confirmed
 

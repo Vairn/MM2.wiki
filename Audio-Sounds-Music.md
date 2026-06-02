@@ -1,13 +1,24 @@
 # Audio Sounds Music
 
-> **Navigation:** [Home](Home) · **Audio** · Audio Sounds Music
+> **Navigation:** [Home](Home) - **Audio** - Audio Sounds Music
 
-
-[TOC]
+```mermaid
+flowchart TD
+  step["Party step / UI pump"] --> beep{"Walk Beep<br/>flag -$79AF?"}
+  beep -- on --> thunk["JSR -$7FD4(A4)<br/>sound dispatch"]
+  beep -- off --> silent["(no click)"]
+  snd{"Sounds master<br/>flag -$79B0?"} --> thunk
+  thunk --> dev["audio.device<br/>9 named channels"]
+  ctrl["Controls menu keys 1-4"] -.toggles.-> snd
+  ctrl -.toggles.-> beep
+```
 
 MM2 on Amiga routes playback through the standard **`audio.device`** driver. There is
 no separate `music.dat` in the shipped file set — samples and music live inside the
 executable / overlay segments and are triggered through engine thunks bound at startup.
+
+
+[TOC]
 
 ## Player-facing controls
 

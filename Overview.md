@@ -1,14 +1,19 @@
 # MM2 Reverse-Engineering Overview
 
-> **Navigation:** [Home](Home) · **Getting started** · Overview
+> **Navigation:** [Home](Home) - **Getting started** - Overview
+
+```mermaid
+flowchart LR
+  bin["Amiga binary<br/>mm2 (68000)"] --> dis["Disassembly<br/>IRA + Capstone"]
+  dis --> docs["EXTRACTED/docs<br/>format specs - ASM traces"]
+  docs --> cod["Codecs<br/>Python + C round-trip"]
+  docs --> ed["MM2ED editor"]
+  docs --> gal["Sprite gallery"]
+  docs --> walk["Map walker (HTML5)"]
+```
 
 This wiki splits the big [Full Analysis](Full-Analysis) narrative into focused pages
 that are easier to evolve while reversing and decompiling.
-
-<p align="center">
-<img src="images/diagrams/architecture-overview.png" width="720" alt="RE pipeline"/>
-<br/><sub>Binary → disassembly → docs → codecs → MM2ED + wiki</sub>
-</p>
 
 ## Document map
 
@@ -28,7 +33,7 @@ New here? Start with [Getting Started](Getting-Started), then [dat Files and For
 
 Editing data? Jump to [MM2ED Editor](MM2ED-Editor).
 
-Tracing combat or scripts? [Combat Overview](Combat-Overview) · [Event Script Opcodes](Event-Script-Opcodes).
+Tracing combat or scripts? [Combat Overview](Combat-Overview) - [Event Script Opcodes](Event-Script-Opcodes).
 
 ## Address rules
 
@@ -38,9 +43,9 @@ Tracing combat or scripts? [Combat Overview](Combat-Overview) · [Event Script O
 
 ## Source files (in repo)
 
-- `EXTRACTED/mm2.capstone.asm` — Capstone disassembly
-- `EXTRACTED/mm2.asm` — IRA listing
-- `EXTRACTED/mm2-ANALYSIS.md` — full running narrative → [Full Analysis](Full-Analysis)
+- `EXTRACTED/mm2.capstone.asm` - Capstone disassembly
+- `EXTRACTED/mm2.asm` - IRA listing
+- `EXTRACTED/mm2-ANALYSIS.md` - full running narrative -> [Full Analysis](Full-Analysis)
 
 ---
 

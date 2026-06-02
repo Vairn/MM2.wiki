@@ -1,14 +1,14 @@
 # monsters dat Format
 
-> **Navigation:** [Home](Home) · **Data formats** · monsters dat Format
-
-
-[TOC]
+> **Navigation:** [Home](Home) - **Data formats** - monsters dat Format
 
 Record geometry: 256 records × 26 bytes (`0x1A`). Loader/accessor at asm `0x99C4`
 (`mulu.w #$1a`, "monsters.dat"). The authoritative per-record **stat unpacker**
 is at `0x4C8E`: it copies one record (via `0x99C4`) into a local buffer and
 explodes the bytes into a block of A4-relative "current monster" combat globals.
+
+
+[TOC]
 
 ## Byte map (offsets within the 26-byte record)
 

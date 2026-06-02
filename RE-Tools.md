@@ -1,6 +1,6 @@
 # RE Tools
 
-> **Navigation:** [Home](Home) · **Tools** · RE Tools
+> **Navigation:** [Home](Home) - **Tools** - RE Tools
 
 ## Why IRA and Ghidra are painful here
 

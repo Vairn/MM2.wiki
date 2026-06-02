@@ -1,11 +1,18 @@
 # map dat Format
 
-> **Navigation:** [Home](Home) · **Data formats** · map dat Format
+> **Navigation:** [Home](Home) - **Data formats** - map dat Format
 
-<p align="center">
-<img src="images/diagrams/map-dat-structure.png" width="720" alt="512-byte screen: visual page 0 + collision page 1"/>
-<br/><sub>512-byte screen: visual page 0 + collision page 1</sub>
-</p>
+```mermaid
+flowchart TD
+  screen["map.dat screen<br/>512 bytes"]
+  screen --> p0["Page 0 - visual<br/>2-bit walls N/E/S/W"]
+  screen --> p1["Page 1 - collision<br/>(dark&lt;&lt;1)|wall - bit 0x80 = event"]
+  p0 --> r3d["3D renderer @ 0x2900"]
+  p1 --> ev["event.dat triplets"]
+  attrib["attrib.dat (per screen)"] -- selects --> r3d
+  attrib --> tiles[".32 tileset + carto mode"]
+  attrib --> nb["neighbour links"]
+```
 
 `map.dat` — 60 map screens × 512 bytes = **30720** bytes. Loaded flat into runtime at
 `A4-$EEF4` (see `MapFile.cpp`, asm loader near `map.dat` string in resource table).

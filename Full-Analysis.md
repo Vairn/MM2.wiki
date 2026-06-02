@@ -1,11 +1,11 @@
 # Full Analysis
 
-> **Navigation:** [Home](Home) · **Getting started** · Full Analysis
+> **Navigation:** [Home](Home) - **Getting started** - Full Analysis
+
+Working notes for `mm2.capstone.asm` (Capstone 68000 listing) cross-checked with `mm2.asm` (IRA) and the raw `mm2` hunk binary.
 
 
 [TOC]
-
-Working notes for `mm2.capstone.asm` (Capstone 68000 listing) cross-checked with `mm2.asm` (IRA) and the raw `mm2` hunk binary.
 
 > Split docs are now under `EXTRACTED/docs/` and first-pass C lift scaffolding is under `EXTRACTED/decomp/`.
 

@@ -1,15 +1,15 @@
 # Combat System
 
-> **Navigation:** [Home](Home) · **Combat** · Combat System
-
-
-[TOC]
+> **Navigation:** [Home](Home) - **Combat** - Combat System
 
 Trace of the encounter/battle engine in `mm2.capstone.asm`. All addresses are
 code-hunk load addresses (base 0). `A4 = data_base + 0x7FFE`, so an `A4`
 displacement `-d` maps to data-hunk offset `0x7FFE - d` (see doc 16). Confidence
 is high for control flow and data layout; the exact HP/to-hit/damage arithmetic
 is only partially reduced (noted inline).
+
+
+[TOC]
 
 ## Top-level flow
 

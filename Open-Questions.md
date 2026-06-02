@@ -1,6 +1,6 @@
 # Open Questions
 
-> **Navigation:** [Home](Home) · **Getting started** · Open Questions
+> **Navigation:** [Home](Home) - **Getting started** - Open Questions
 
 ## High-Value Targets
 

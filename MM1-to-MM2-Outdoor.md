@@ -1,6 +1,6 @@
 # MM1 to MM2 Outdoor
 
-> **Navigation:** [Home](Home) · **MM1 cross-walk** · MM1 to MM2 Outdoor
+> **Navigation:** [Home](Home) - **MM1 cross-walk** - MM1 to MM2 Outdoor
 
 ## Same world grid
 

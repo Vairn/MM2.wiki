@@ -1,11 +1,11 @@
 # Runtime Memory Map
 
-> **Navigation:** [Home](Home) · **Runtime & engine** · Runtime Memory Map
+> **Navigation:** [Home](Home) - **Runtime & engine** - Runtime Memory Map
+
+## `A4` Workspace
 
 
 [TOC]
-
-## `A4` Workspace
 
 `A4` is anchored at fixed address `$7FFE` and used as the global state base.
 

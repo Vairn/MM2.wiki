@@ -1,17 +1,22 @@
 # event dat Format
 
-> **Navigation:** [Home](Home) · **Data formats** · event dat Format
+> **Navigation:** [Home](Home) - **Data formats** - event dat Format
 
-
-[TOC]
-
-<p align="center">
-<img src="images/diagrams/event-flow.png" width="720" alt="Step on tile → triplet match → script VM"/>
-<br/><sub>Step on tile → triplet match → script VM</sub>
-</p>
+```mermaid
+flowchart LR
+  mv["Party moves"] --> chk{"Collision<br/>bit 0x80 set?"}
+  chk -- no --> mv
+  chk -- yes --> scan["Scan triplets<br/>pos + flags &amp; facing"]
+  scan --> seg["Load location<br/>71-entry header"]
+  seg --> vm["Script VM @ 0x172CA<br/>opcodes 0x00..0x32"]
+  vm --> fx["Effects: text - items<br/>teleport - OP_12 combat"]
+```
 
 Decoded from 68k assembly at routines `0x92F2` (loader), `0x1754A` (init/parse),
 `0x175E2` (tile lookup), and `0x172CA` (opcode interpreter).
+
+
+[TOC]
 
 ## File Layout
 

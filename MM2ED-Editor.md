@@ -1,14 +1,14 @@
 # MM2ED Editor
 
-> **Navigation:** [Home](Home) · **Tools** · MM2ED Editor
-
-
-[TOC]
+> **Navigation:** [Home](Home) - **Tools** - MM2ED Editor
 
 A Dear ImGui + GLFW + OpenGL3 editor for the reverse-engineered MM2 `.dat`
 data files. Structured so that **each data type has its own self-contained
 section** (modeled on the GRACE and LorED editors), with a clean split between
 the data layer (`core/`) and the UI layer (`sections/`).
+
+
+[TOC]
 
 ## Build
 

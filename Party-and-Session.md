@@ -1,6 +1,6 @@
 # Party and Session
 
-> **Navigation:** [Home](Home) · **Runtime & engine** · Party and Session
+> **Navigation:** [Home](Home) - **Runtime & engine** - Party and Session
 
 ## New-Game / Party Setup (`0x51F0`-`0x532C`)
 

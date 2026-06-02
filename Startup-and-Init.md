@@ -1,11 +1,15 @@
 # Startup and Init
 
-> **Navigation:** [Home](Home) · **Runtime & engine** · Startup and Init
+> **Navigation:** [Home](Home) - **Runtime & engine** - Startup and Init
 
-<p align="center">
-<img src="images/diagrams/boot-pipeline.png" width="720" alt="Boot path overview"/>
-<br/><sub>Boot path overview</sub>
-</p>
+```mermaid
+flowchart TD
+  dos["DOS/Exec hunk load"] --> load["Load .dat + .32 assets"]
+  load --> a4["A4 workspace<br/>data_base + 0x7FFE"]
+  a4 --> loop["Main loop LAB_1280"]
+  loop --> vp["Viewport refresh 0x5382"]
+  vp --> v3d["3D view 0x2ECE"]
+```
 
 ## Entry
 
@@ -38,3 +42,12 @@
 - This init is hybrid: DOS/Exec setup plus custom engine bootstrap.
 - It does not map cleanly to a single `main()` call/return flow.
 
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [Runtime Memory Map](Runtime-Memory-Map) | A4 workspace |
+| [Main Loop and Map](Main-Loop-and-Map) | Scheduler |

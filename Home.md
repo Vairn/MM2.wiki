@@ -23,15 +23,21 @@
 
 </div>
 
-<br/>
+## How it all fits together
 
-<h3 align="center">Visual guides</h3>
+```mermaid
+flowchart LR
+  map["map.dat<br/>geometry"] --> r3d["3D view 0x2ECE"]
+  attrib["attrib.dat<br/>environment"] -- tileset --> r3d
+  map -- bit 0x80 --> event["event.dat<br/>scripts"]
+  event --> vm["script VM 0x172CA"]
+  vm -- OP_12 --> combat["combat 0x12A22"]
+  combat --> monsters["monsters.dat"]
+  roster["roster.dat<br/>party"] -- equips --> items["items.dat"]
+  items -- use byte --> spells["spells.dat"]
+```
 
-<table align="center"><tr>
-<td align="center" width="33%" valign="top"><a href="Getting-Started"><img src="images/diagrams/architecture-overview.png" width="220" alt="RE pipeline"/></a><br/><sub><a href="Getting-Started">RE pipeline</a></sub></td>
-<td align="center" width="33%" valign="top"><a href="map-dat-Format"><img src="images/diagrams/map-dat-structure.png" width="220" alt="map.dat layout"/></a><br/><sub><a href="map-dat-Format">map.dat layout</a></sub></td>
-<td align="center" width="33%" valign="top"><a href="Combat-Overview"><img src="images/diagrams/combat-round.png" width="220" alt="Combat loop"/></a><br/><sub><a href="Combat-Overview">Combat loop</a></sub></td>
-</tr></table>
+<div align="center"><sub><a href="Getting-Started">Getting Started</a> walks each of these paths.</sub></div>
 
 <br/>
 

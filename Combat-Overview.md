@@ -1,11 +1,6 @@
 # Combat Overview
 
-> **Navigation:** [Home](Home) · **Combat** · Combat Overview
-
-<p align="center">
-<img src="images/diagrams/combat-round.png" width="720" alt="Round loop (mermaid chart also below)"/>
-<br/><sub>Round loop (mermaid chart also below)</sub>
-</p>
+> **Navigation:** [Home](Home) - **Combat** - Combat Overview
 
 Might & Magic II combat is a **turn-based round loop** with up to **11 monster slots**
 and parallel party character objects. This page is the hub; the full 68k trace lives

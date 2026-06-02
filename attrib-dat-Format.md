@@ -1,6 +1,6 @@
 # attrib dat Format
 
-> **Navigation:** [Home](Home) · **Data formats** · attrib dat Format
+> **Navigation:** [Home](Home) - **Data formats** - attrib dat Format
 
 Per-screen map attribute table that parallels `map.dat` (tiles) and supplies
 environment, world-adjacency, and roof data for each of the 60 map screens.

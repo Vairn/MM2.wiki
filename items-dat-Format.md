@@ -1,16 +1,15 @@
 # items dat Format
 
-> **Navigation:** [Home](Home) · **Data formats** · items dat Format
-
-
-[TOC]
+> **Navigation:** [Home](Home) - **Data formats** - items dat Format
 
 <p align="center">
-<img src="images/diagrams/items-record.png" width="720" alt="20-byte record layout"/>
-<br/><sub>20-byte record layout</sub>
+<img src="images/diagrams/items-record.png" width="720" alt="20-byte items.dat record layout"/>
 </p>
 
 256 records × **20 bytes (0x14)** = 5120 bytes.
+
+
+[TOC]
 
 File byte order: **little-endian** (matches the Blitz3D reference editor
 `Item_ED.bb` and the PC original; the Amiga 68000 port byte-swaps the gold

@@ -1,15 +1,27 @@
 # 3D View and Game Screen
 
-> **Navigation:** [Home](Home) · **Graphics** · 3D View and Game Screen
+> **Navigation:** [Home](Home) - **Graphics** - 3D View and Game Screen
 
-
-[TOC]
+```mermaid
+flowchart TD
+  refresh["session refresh 0x5436"] --> vp["viewport 0x5382"]
+  vp --> mode{"view mode -$79E2"}
+  mode -- "0" --> persp["3D first-person 0x2ECE"]
+  mode -- else --> alt["auto-map / text -$7D34"]
+  persp --> floor["floor backdrop"]
+  persp --> sky["sky / ceiling backdrop"]
+  persp --> cells["wall-cell builder 0x2900"]
+  cells --> paint["paint walls back-to-front"]
+```
 
 Reverse-engineered from `EXTRACTED/mm2.capstone.asm` (code hunk 0). All
 `d(A4)` offsets are global-state fields; `A4 = $7FFE` (see
 `02-runtime-memory-map.md`). The single blit primitive used everywhere is the
 thunk `JSR -$7C20(A4)` — `blit(sheet_ptr, frame, y, x)` (4 longword/word args,
 `LEA $A(A7),A7` after each call).
+
+
+[TOC]
 
 ## 1. Tileset roles per environment
 

@@ -1,6 +1,10 @@
 # roster dat Format
 
-> **Navigation:** [Home](Home) · **Data formats** · roster dat Format
+> **Navigation:** [Home](Home) - **Data formats** - roster dat Format
+
+<p align="center">
+<img src="images/diagrams/roster-record.png" width="720" alt="130-byte roster.dat record layout"/>
+</p>
 
 64 fixed-size records × **130 bytes (0x82)** = 8320 bytes total.
 
@@ -108,3 +112,13 @@ File byte order: **little-endian** (matches the DOS/PC original; the Amiga
   match but can diverge if alignment shifts during gameplay.
 - The `$0B` town byte's bit 7 appears to mark characters currently in the active
   party (cleared when dismissed to an inn).
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [items dat Format](items-dat-Format) | Equipped item ids |
+| [Spells and Item Use](Spells-and-Item-Use) | Spellbook bytes |
+| [Game State Struct](Game-State-Struct) | Party in memory |
