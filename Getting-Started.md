@@ -49,7 +49,8 @@ flowchart LR
 1. [Main Loop and Map](Main-Loop-and-Map) - scheduler
 2. [Combat Overview](Combat-Overview) -> [Combat System](Combat-System)
 3. [Event Script Opcodes](Event-Script-Opcodes) - script VM
-4. [3D View and Game Screen](3D-View-and-Game-Screen) - renderer
+4. [Town Services](Town-Services) - pub, temple, guild, training
+5. [3D View and Game Screen](3D-View-and-Game-Screen) - renderer
 
 </td>
 </tr>

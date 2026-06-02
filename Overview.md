@@ -35,6 +35,8 @@ Editing data? Jump to [MM2ED Editor](MM2ED-Editor).
 
 Tracing combat or scripts? [Combat Overview](Combat-Overview) - [Event Script Opcodes](Event-Script-Opcodes).
 
+Town shops, temples, and spell acquisition? [Town Services](Town-Services) - [Spell Sources](Spell-Sources).
+
 ## Address rules
 
 - Capstone addresses are code-hunk-relative (segment 0 base 0).

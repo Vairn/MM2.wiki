@@ -159,13 +159,17 @@ Notes:
 - Row 0 on disk = south; MM2ED and wiki grids draw north-up.
 - Full field decode: [map.dat format](map-dat-Format).
 
+## Decoded formats
+
+- **event.dat** (95687 bytes) — 71 location records; see [06-event-dat-format.md](event-dat-Format), [07-event-script-opcodes.md](Event-Script-Opcodes), [08-event-runtime.md](08-event-runtime.md)
+- **spells.dat** (256 bytes) — see [19-spells-and-item-use.md](Spells-and-Item-Use)
+- **attrib.dat** (3840 bytes) — see [12-attrib-dat-format.md](attrib-dat-Format)
+
 ## Partially Characterized / TODO
 
-These files are inventoried and size-confirmed, but structure still needs field-level confirmation against ASM call sites:
+These files still need additional field-level work against ASM call sites:
 
-- `event.dat` (95687 bytes)
-- `spells.dat` (256 bytes)
-- `attrib.dat` (3840 bytes)
+- (none of the primary `.dat` containers remain fully TODO)
 
 Working rule:
 

@@ -43,6 +43,10 @@
 - [Audio, sounds, music](Audio-Sounds-Music)
 
 #### Game systems
+- [Town Services](Town-Services)
+- [Spell Sources](Spell-Sources)
+- [Event to String Path](Event-to-String-Path)
+- [Embedded Exe Strings](Embedded-Exe-Strings)
 - [Copy Protection](Copy-Protection)
 - [Time Era Calendar](Time-Era-Calendar)
 - [Game State Struct](Game-State-Struct)

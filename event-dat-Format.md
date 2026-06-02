@@ -66,7 +66,7 @@ All 71 entries are contiguous (entry[n].offset + entry[n].length == entry[n+1].o
 
 | Byte | Meaning                                              |
 |------|------------------------------------------------------|
-| 0    | Tile position: `(x << 4) | y` in 16×16 grid         |
+| 0    | Tile position: `(y << 4) | x` in 16×16 grid         |
 | 1    | Event handler ID (dispatched to script interpreter)  |
 | 2    | Condition flags (AND-masked with facing/context byte)|
 
@@ -119,8 +119,22 @@ Indexed positionally — event scripts reference strings by sequential order.
 
 Both are indexed by `screen_id`. The map uses fixed 512-byte blocks
 (2 × 256-byte pages per screen); events use variable-length records.
-Locations 60–70 are extra areas (quest zones, special dungeons) that
-may share map screens or use extended addressing.
+Locations 60–70 are **overlay records** indexed the same way by
+`screen_mode_id`, but many use alternate layouts (string banks, castle blobs,
+meta reference text). See [08-event-runtime.md](08-event-runtime.md) and
+`EXTRACTED/event_location_inventory.json`.
+
+| Loc | Purpose (summary) |
+|-----|-------------------|
+| 60 | Nordon/Nordonna/Corak intro quest strings |
+| 61 | Encoded spell/hireling index tables |
+| 62 | Chris cartography, Gertrude/Rat Fink side quests |
+| 63, 65, 68 | Castle blobs (no `00 00 00` terminator) |
+| 64 | Lord Haart heirloom quest |
+| 66 | Endgame Corak / Murray / Horvath |
+| 67 | Hall of Spells mixed text/script pool |
+| 69 | Queen Lamanda (Luxus) storyline |
+| 70 | Meta bank: HoS, Hireling Hall, bishops, puzzles |
 
 ## Runtime Flow
 

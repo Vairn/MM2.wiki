@@ -39,13 +39,6 @@ flowchart LR
 
 <div align="center"><sub><a href="Getting-Started">Getting Started</a> walks each of these paths.</sub></div>
 
-<br/>
-
-<table align="center"><tr>
-<td align="center" width="33%" valign="top"><a href="Monster-Sprites"><img src="images/gallery/monsters/01.gif" width="160" alt="Creepy Crawler"/></a><br/><sub><a href="Monster-Sprites">Creepy Crawler</a></sub></td>
-<td align="center" width="33%" valign="top"><a href="Map-Cartography"><img src="images/gallery/maps/overview-towns.png" width="160" alt="Town auto-maps"/></a><br/><sub><a href="Map-Cartography">Town auto-maps</a></sub></td>
-</tr></table>
-
 ---
 
 <table>
@@ -75,9 +68,11 @@ flowchart LR
 
 <ul>
 <li><a href="https://github.com/Vairn/MM2/wiki/Combat-Overview">Combat overview</a> · <a href="https://github.com/Vairn/MM2/wiki/Combat-System">full ASM trace</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Town-Services">Town services</a> — pub, temple, guild, training</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Spell-Sources">Spell sources</a> — where every spell is obtained</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Audio-Sounds-Music">Audio / SFX / music</a> — <code>audio.device</code>, Controls menu</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map</li>
-<li><a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">Event opcodes</a> — <code>0x00…0x32</code> reference</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">Event opcodes</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-to-String-Path">script → text</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Main-Loop-and-Map">Main loop &amp; map</a> · <a href="https://github.com/Vairn/MM2/wiki/Copy-Protection">copy protection</a></li>
 </ul>
 
@@ -160,7 +155,9 @@ flowchart LR
 | Understand the project | [Getting Started](Getting-Started) → [Overview](Overview) → [dat Files and Formats](dat-Files-and-Formats) |
 | Edit `.dat` files | [MM2ED Editor](MM2ED-Editor) + sidebar *Data formats* |
 | Trace combat or scripts | [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes) |
+| Town shops &amp; services | [Town Services](Town-Services) · [Spell Sources](Spell-Sources) · [Event to String Path](Event-to-String-Path) |
 | Audio / walk beep / SFX | [Audio Sounds Music](Audio-Sounds-Music) |
+| Exe-embedded UI strings | [Embedded Exe Strings](Embedded-Exe-Strings) |
 | MM1 map cross-walk | [MM1 MAZEDATA](MM1-MAZEDATA-Format) · [MM1 outdoor](MM1-to-MM2-Outdoor) |
 | Browse decoded art | [Gallery](Gallery) |
 | See what's still unknown | [Open Questions](Open-Questions) |
