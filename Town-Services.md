@@ -111,6 +111,29 @@ Olympic Trial tiles `0x12`–`0x25`).
   before **`0x9BCA`**. Stat path calls **`-$7EB4`** with mode **`1`** @ **`0x9BC0`**;
   HP path enters **`0x9BCA`** when mode **`2`**.
 
+### 1.4 Training / healing cost formulas (FAQ-sourced)
+
+> **FAQ §3-6 (lines 1171-1175).** Closed-form expressions; exact multiply/index
+> sequence in `0x9B48`/`0x9BCA`/`0x1D208` not yet ASM-confirmed.
+
+```
+Training  = current_level × town_index × 50  gp
+Healing   = current_level × town_index × 10  gp
+           (dead: × 100 gp total = × 10 gp × 10)
+           (eradicated: × 1000 gp total = × 10 gp × 100)
+```
+
+Town index: Middlegate=1, Tundara=2, Sandsobar=2, Vulcania=4, Atlantium=5.
+
+See [`34-commerce-formulas.md`](34-commerce-formulas.md) for town-index table,
+day-bonus cycle, portals, bar food/drinks, and Fly landing coords.
+
+### 1.5 Portal connections (FAQ-sourced)
+
+See [`34-commerce-formulas.md`](34-commerce-formulas.md) § Portal connections.
+Portal selector bytes (`0x64`, `0x7E`–`0x83`) are handled by the `OP_0E`
+default-range path (§1.2 above, entry `0x64`, `0x7E`–`0x83`).
+
 ---
 
 ## 2. Per-town service matrix (event.dat)
@@ -643,10 +666,19 @@ Regenerate: `python tools/dump_shop_tables.py --json EXTRACTED/shop_tables.json`
 | Training town index | FAQ §3-6 (not map order) | 1, 5, 2, 4, 2 |
 | Temple donation ×100 | **`A4-$6714`** (by **map** 0→4) | 1, 5, 2, 3, 2 → GP 100…500 |
 
-### 13.2 Training (ASM + FAQ)
+### 13.2 Training + Healing closed-form formulas (FAQ §3-6)
 
-**Training cost (FAQ):** `level × training_town_index × 50`. Indices:
+**Training cost:** `level × training_town_index × 50`. Indices:
 **1** Middlegate, **2** Sandsobar & Tundara, **4** Vulcania, **5** Atlantium.
+
+**Healing cost:** `level × training_town_index × 10`  (same town index as training).
+- ×10 multiplier when character is **dead**: `level × index × 100`
+- ×100 multiplier when **eradicated**: `level × index × 1,000`
+- Go to Middlegate (index 1) for cheapest healing. [FAQ §3-6]
+
+**Portal table:** see [`34-commerce-formulas.md §3`](34-commerce-formulas.md) — five portals linking all towns, costs 10–100 gp per leg.
+
+**Day-based shop bonus cycle:** see [`34-commerce-formulas.md §2`](34-commerce-formulas.md) — ~30-day cycle; best bonus on days 30/60/90/120/150/180 (+5/+6/+7/+8/+9/+12). Calendar day at `A4-$79DE`; era at `A4-$79B6`.
 
 **HP path @ `0x9BCA`** (calendar mode **`2`**): might-sum + **`divu #10`** RNG addend;
 **`cmp.b`** vs **`A4-$5608`** @ **`0x9C52`**. Does **not** read **`A4-$6714`**.

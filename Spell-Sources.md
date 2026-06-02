@@ -15,6 +15,10 @@ Related docs:
 - [18-items-dat-format.md](items-dat-Format) — item effect byte @ `0x0F`
 - [07-event-script-opcodes.md](Event-Script-Opcodes) — `OP_2E` / `OP_1F` party effects, HoS hints
 - Machine-readable shops: [`../shop_tables.json`](../shop_tables.json) (`tools/dump_shop_tables.py`)
+- Player FAQ cross-check: [`Might and Magic FAQ.txt`](Might%20and%20Magic%20FAQ.txt) §3-2-2 (WHERE TO FIND THEM)
+
+Overland **sector tiles** use FAQ notation **(column, row)** — e.g. C3 (1,9) north of Middlegate
+ferry line. Guild/temple prices below come from retail data tables, not FAQ dollar hints.
 
 ## Acquisition types
 
@@ -99,27 +103,27 @@ Guild **`OP_0E` `0x05`** sells **four sorcerer spells per town** (`A4-$66E2[town
 | 1 | 5 | Light | Non-combat only | Item: Lantern; Item: Torch |
 | 1 | 6 | Location | Non-combat only | Item: Compass; Item: Sextant |
 | 1 | 7 | Sleep | Combat only | Bought: Mage guild Middlegate (key C); Item: Slumber Club |
-| 2 | 1 | Eagle Eye | Non-combat only; Outdoor | Learn: Sorcerer level 2 (assumed) |
-| 2 | 2 | Electric Arrow | Combat only | Item: Shock Flail; World: Quest goblet / Nordon line (event loc 60) |
+| 2 | 1 | Eagle Eye | Non-combat only; Outdoor | World: Nordon quest — Eagle Eye (event loc 60; overland C2 (10,2); retrieve goblet from cave below) |
+| 2 | 2 | Electric Arrow | Combat only | Item: Shock Flail |
 | 2 | 3 | Identify Monster | Combat only | Bought: Mage guild Middlegate (key D); Item: Monster Tome |
 | 2 | 4 | Jump | Non-combat only | Item: Rope'n'Hooks |
 | 2 | 5 | Levitate | Non-combat only | Learn: Sorcerer level 2 (assumed) |
-| 2 | 6 | Lloyd's Beacon | Non-combat only | Learn: Sorcerer level 2 (assumed) |
+| 2 | 6 | Lloyd's Beacon | Non-combat only | World: Corak's Cave (map 22), tile (11,7) — Lloyd's Beacon behind fake walls (event loc 22) |
 | 2 | 7 | Protection from Magic | Anytime | Bought: Mage guild Sandsobar (key A); Item: Magic Charm |
 | 3 | 1 | Acid Stream | Combat only | Bought: Mage guild Sandsobar (key B); Item: Acidic Sword |
 | 3 | 2 | Fly | Non-combat only; Outdoor | Item: Witch Broom |
 | 3 | 3 | Invisibility | Combat only | Item: Elven Cloak; Item: Invisocloak |
 | 3 | 4 | Lightning Bolt | Combat only | Bought: Mage guild Sandsobar (key C); Item: Electric Axe; Item: Flash Sword; Item: Storm Wand; Item: Thunder Swd; Item: Voltage Bow |
 | 3 | 5 | Web | Combat only | Item: Web Caster |
-| 3 | 6 | Wizard Eye | Non-combat only | Learn: Sorcerer level 3 (assumed) |
+| 3 | 6 | Wizard Eye | Non-combat only | World: Sandsobar (map 4), tile (7,4) — beggar at "The Beggar's Gift" (door signs evt 41/42); event loc 4 evt 43, exec_selector 0x51, 100 gp (FAQ §3-2-2, §4-3) |
 | 4 | 1 | Cold Beam | Combat only | Bought: Mage guild Sandsobar (key D); Item: Cold Blade; Item: Ice Sickle |
 | 4 | 2 | Feeble Mind | Combat only | Bought: Mage guild Tundara (key A) |
 | 4 | 3 | Fire Ball | Combat only | Bought: Mage guild Tundara (key B); Item: Cinder Pipe; Item: Fiery Spear; Item: Fire Glaive; Item: Fireball Bow; Item: Flaming Swd; Item: Lava Grenade |
 | 4 | 4 | Guard Dog | Non-combat only | Item: Dog Whistle |
 | 4 | 5 | Shield | Combat only | Item: Defense Ring |
 | 4 | 6 | Time Distortion | Combat only | Item: Hourglass |
-| 5 | 1 | Disrupt | Combat only | Bought: Mage guild Tundara (key C); Item: Disruptor; World: Woodhaven / Lost Soul's Woods scroll (event loc 7, tile 1,1) |
-| 5 | 2 | Fingers of Death | Combat only | Item: Lich Hand; Item: Soul Scythe |
+| 5 | 1 | Disrupt | Combat only | Bought: Mage guild Tundara (key C); Item: Disruptor |
+| 5 | 2 | Fingers of Death | Combat only | Item: Lich Hand; Item: Soul Scythe; World: Overland C1 (map 7), tile (1,8) — Fingers of Death scroll; eat Devil's Food Brownie, face east (event loc 7) |
 | 5 | 3 | Sand Storm | Combat only; Outdoor | Bought: Mage guild Tundara (key D) |
 | 5 | 4 | Shelter | Non-combat only | Item: Instant Keep |
 | 5 | 5 | Teleport | Non-combat only | Item: Teleport Orb |
@@ -128,7 +132,7 @@ Guild **`OP_0E` `0x05`** sells **four sorcerer spells per town** (`A4-$66E2[town
 | 6 | 3 | Fantastic Freeze | Combat only | Bought: Mage guild Vulcania (key B); Item: Freeze Wand; Item: Ice Scimitar |
 | 6 | 4 | Recharge Item | Non-combat only | Item: Energizer |
 | 6 | 5 | Super Shock | Combat only | Bought: Mage guild Vulcania (key C); Item: Electric Swd |
-| 7 | 1 | Dancing Sword | Combat only | World: Dragon's Dominion — Mist Warrior (event loc 9, tile 11,15) |
+| 7 | 1 | Dancing Sword | Combat only | World: Overland A2 (map 9), tile (15,11) — Mist Warrior (Dancing Sword; event loc 9, tile (11,15)) |
 | 7 | 2 | Duplication | Non-combat only | Bought: Mage guild Vulcania (key D); Item: Magic Mirror |
 | 7 | 3 | Etherealize | Non-combat only | Learn: Sorcerer level 7 (assumed) |
 | 7 | 4 | Prismatic Light | Combat only | Item: Wizard Staff |
@@ -138,8 +142,8 @@ Guild **`OP_0E` `0x05`** sells **four sorcerer spells per town** (`A4-$66E2[town
 | 8 | 4 | Power Shield | Combat only | Learn: Sorcerer level 8 (assumed) |
 | 9 | 1 | Implosion | Combat only | Bought: Mage guild Atlantium (key C); Item: Photon Blade |
 | 9 | 2 | Inferno | Combat only | Bought: Mage guild Atlantium (key D) |
-| 9 | 3 | Star Burst | Combat only; Outdoor | Item: Element Orb; Item: Star Bow |
-| 9 | 4 | Enchant Item | Non-combat only | World: Tundara Cavern Gemmaker hint (event loc 19, tile 8,11); World: Gemmaker's Cave (event loc 31, tile 3,3) |
+| 9 | 3 | Star Burst | Combat only; Outdoor | Item: Element Orb; Item: Star Bow; World: Overland D1 (map 8), tile (5,6) — Star Burst in Dead Zone (event loc 8, tile (6,5); FAQ: Nature's Gate on day 93) |
+| 9 | 4 | Enchant Item | Non-combat only | World: Gemmaker's Cave (event loc 31, tile (3,3)) |
 
 ## Cleric spells
 
@@ -154,7 +158,7 @@ Guild **`OP_0E` `0x05`** sells **four sorcerer spells per town** (`A4-$66E2[town
 | 1 | 7 | Turn Undead | Combat only | Item: Holy Charm |
 | 2 | 1 | Cure Wounds | Anytime | Item: Herbal Patch |
 | 2 | 2 | Heroism | Combat only | Bought: Temple Sandsobar (cleric D); Item: Hero Medal |
-| 2 | 3 | Nature's Gate | Non-combat only; Outdoor | World: Overland C3 (map 14), tile (9,1) — druid / Red Hot Wolf Nipple Chips (exec_selector 0x59; strings event loc 64) |
+| 2 | 3 | Nature's Gate | Non-combat only; Outdoor | World: Overland C3 (map 14), tile (1,9) — Nature's Gate after Red Hot Wolf Nipple Chips (event loc 14, tile (9,1); exec_selector 0x59; strings event loc 64) |
 | 2 | 4 | Pain | Combat only | Item: Sonic Whip |
 | 2 | 5 | Protection From Elements | Anytime | Bought: Temple Sandsobar (cleric E) |
 | 2 | 6 | Silence | Combat only | Item: Quiet Sling; Item: Silent Horn |
@@ -164,33 +168,33 @@ Guild **`OP_0E` `0x05`** sells **four sorcerer spells per town** (`A4-$66E2[town
 | 3 | 3 | Cure Poison | Anytime | Item: Antidote Ale |
 | 3 | 4 | Immobilize | Combat only | Learn: Cleric level 3 (assumed) |
 | 3 | 5 | Lasting Light | Non-combat only | Bought: Temple Tundara (cleric E); Item: Burning xBow; Item: Super Flare |
-| 3 | 6 | Walk on Water | Non-combat only; Outdoor | Learn: Cleric level 3 (assumed) |
+| 3 | 6 | Walk on Water | Non-combat only; Outdoor | World: Overland C2 (map 11), tile (11,1) — Walk on Water for 50 gp (event loc 11, tile (1,11)) |
 | 4 | 1 | Acid Spray | Combat only | Learn: Cleric level 4 (assumed) |
-| 4 | 2 | Air Transmutation | Non-combat only; Outdoor | Item: Air Disc; World: Overland A1 (map 5), tile (8,8) — Air plane outpost scroll (event loc 5; OP_2E) |
+| 4 | 2 | Air Transmutation | Non-combat only; Outdoor | Item: Air Disc; World: Overland A1 (map 5), tile (8,8) — Air Transmutation scroll (event loc 5; OP_2E) |
 | 4 | 3 | Cure Disease | Anytime | Item: Dove's Blood |
 | 4 | 4 | Restore Alignment | Non-combat only | Bought: Temple Tundara (cleric F) |
 | 4 | 5 | Surface | Non-combat only | Learn: Cleric level 4 (assumed) |
 | 4 | 6 | Holy Bonus | Combat only | Bought: Temple Vulcania (cleric D) |
-| 5 | 1 | Air Encasement | Combat only | Item: Air Talon; Item: Wind Staff; World: Overland A1 (map 5), tile (14,1) — after Elemental Plane of Air (event loc 5; OP_2E) |
+| 5 | 1 | Air Encasement | Combat only | Item: Air Talon; Item: Wind Staff; World: Overland A1 (map 5), tile (1,14) — Air Encasement after Elemental Plane of Air (event loc 5, tile (14,1); OP_2E) |
 | 5 | 2 | Deadly Swarm | Combat only | Learn: Cleric level 5 (assumed) |
-| 5 | 3 | Frenzy | Combat only | Item: Speed Boots |
-| 5 | 4 | Paralyze | Combat only | World: Murray's Cave natives (event loc 16, tile 1,8) |
+| 5 | 3 | Frenzy | Combat only | Item: Speed Boots; World: Murray's Cave (map 26), tile (1,8) — Frenzy after 15 Crazed Natives (event loc 16; FAQ §3-2-2 C5-3) |
+| 5 | 4 | Paralyze | Combat only | Learn: Cleric level 5 (assumed) |
 | 5 | 5 | Remove Condition | Anytime | Bought: Temple Vulcania (cleric E); Item: Cureall Wand |
-| 6 | 1 | Earth Transmutation | Non-combat only; Outdoor | Item: Earth Disc; World: Overland E4 (map 40), tile (8,8) — earth outpost tablet (event loc 40; OP_2E) |
+| 6 | 1 | Earth Transmutation | Non-combat only; Outdoor | Item: Earth Disc; World: Overland E4 (map 40), tile (8,8) — Earth Transmutation tablet (event loc 40; OP_2E) |
 | 6 | 2 | Rejuvenate | Non-combat only | Learn: Cleric level 6 (assumed) |
 | 6 | 3 | Stone to Flesh | Anytime | Learn: Cleric level 6 (assumed) |
-| 6 | 4 | Water Encasement | Combat only | Item: Water Talon; World: Overland A4 (map 15), tile (1,1) — after Elemental Plane of Water (event loc 15; OP_2E) |
-| 6 | 5 | Water Transmutation | Non-combat only; Outdoor | Item: Water Disc; World: Overland A4 (map 15), tile (8,8) — water garrison scroll (event loc 15; OP_2E) |
-| 7 | 1 | Earth Encasement | Combat only | Item: Earth Talon; World: Overland E4 (map 40), tile (1,14) — after Elemental Plane of Earth (event loc 40; OP_2E) |
+| 6 | 4 | Water Encasement | Combat only | Item: Water Talon; World: Overland A4 (map 15), tile (1,1) — Water Encasement after Elemental Plane of Water (event loc 15; OP_2E) |
+| 6 | 5 | Water Transmutation | Non-combat only; Outdoor | Item: Water Disc; World: Overland A4 (map 15), tile (8,8) — Water Transmutation scroll (event loc 15; OP_2E) |
+| 7 | 1 | Earth Encasement | Combat only | Item: Earth Talon; World: Overland E4 (map 40), tile (14,1) — Earth Encasement after Elemental Plane of Earth (event loc 40, tile (1,14); OP_2E) |
 | 7 | 2 | Fiery Flail | Combat only | Bought: Temple Vulcania (cleric F) |
 | 7 | 3 | Moon Ray | Combat only; Outdoor | Item: Moon Halberd; Item: Moon Rock |
 | 7 | 4 | Raise Dead | Anytime | Item: Ruby Ankh |
-| 8 | 1 | Fire Encasement | Combat only | Item: Fire Talon; World: Overland E1 (map 33), tile (14,14) — after Elemental Plane of Fire (event loc 33; OP_2E) |
-| 8 | 2 | Fire Transmutation | Non-combat only; Outdoor | Item: Fire Disc; World: Overland E1 (map 33), tile (8,8) — fire fort plaque (event loc 33; OP_2E) |
+| 8 | 1 | Fire Encasement | Combat only | Item: Fire Talon; World: Overland E1 (map 33), tile (14,14) — Fire Encasement after Elemental Plane of Fire (event loc 33; OP_2E) |
+| 8 | 2 | Fire Transmutation | Non-combat only; Outdoor | Item: Fire Disc; World: Overland E1 (map 33), tile (8,8) — Fire Transmutation plaque (event loc 33; OP_2E) |
 | 8 | 3 | Mass Distortion | Combat only | Bought: Temple Atlantium (cleric D) |
 | 8 | 4 | Town Portal | Non-combat only | Learn: Cleric level 8 (assumed) |
-| 9 | 1 | Divine Intervention | Combat only | Item: Divine Mace; World: Druid's Cave (map 27), tile (14,15) — Elder Druid cleric quest (exec_selector 0x67; strings event loc 66) |
-| 9 | 2 | Holy Word | Combat only | Item: Holy Cudgel; World: Woodhaven / Lost Soul's Woods tree (event loc 7, tile 5,5) |
+| 9 | 1 | Divine Intervention | Combat only | Item: Divine Mace; World: Druid's Cave (map 27), tile (15,14) — Elder Druid quest vs Horvath (exec_selector 0x67; strings event loc 66) |
+| 9 | 2 | Holy Word | Combat only | Item: Holy Cudgel; World: Overland C1 (map 7), tile (5,5) — Holy Word carved on tree, face south (event loc 7; FAQ §3-2-2) |
 | 9 | 3 | Resurrection | Non-combat only | Bought: Temple Atlantium (cleric E) |
 | 9 | 4 | Uncurse Item | Non-combat only | Bought: Temple Atlantium (cleric F) |
 
@@ -282,23 +286,26 @@ Guild **`OP_0E` `0x05`** sells **four sorcerer spells per town** (`A4-$66E2[town
 
 | Spell | Acquisition (world) |
 |-------|---------------------|
-| S2/2 Electric Arrow | World: Quest goblet / Nordon line (event loc 60) |
-| S5/1 Disrupt | World: Woodhaven / Lost Soul's Woods scroll (event loc 7, tile 1,1) |
-| S7/1 Dancing Sword | World: Dragon's Dominion — Mist Warrior (event loc 9, tile 11,15) |
-| S9/4 Enchant Item | World: Tundara Cavern Gemmaker hint (event loc 19, tile 8,11) |
-| S9/4 Enchant Item | World: Gemmaker's Cave (event loc 31, tile 3,3) |
-| C2/3 Nature's Gate | World: Overland C3 (map 14), tile (9,1) — druid / Red Hot Wolf Nipple Chips (exec_selector 0x59; strings event loc 64) |
-| C4/2 Air Transmutation | World: Overland A1 (map 5), tile (8,8) — Air plane outpost scroll (event loc 5; OP_2E) |
-| C5/1 Air Encasement | World: Overland A1 (map 5), tile (14,1) — after Elemental Plane of Air (event loc 5; OP_2E) |
-| C5/4 Paralyze | World: Murray's Cave natives (event loc 16, tile 1,8) |
-| C6/1 Earth Transmutation | World: Overland E4 (map 40), tile (8,8) — earth outpost tablet (event loc 40; OP_2E) |
-| C6/4 Water Encasement | World: Overland A4 (map 15), tile (1,1) — after Elemental Plane of Water (event loc 15; OP_2E) |
-| C6/5 Water Transmutation | World: Overland A4 (map 15), tile (8,8) — water garrison scroll (event loc 15; OP_2E) |
-| C7/1 Earth Encasement | World: Overland E4 (map 40), tile (1,14) — after Elemental Plane of Earth (event loc 40; OP_2E) |
-| C8/1 Fire Encasement | World: Overland E1 (map 33), tile (14,14) — after Elemental Plane of Fire (event loc 33; OP_2E) |
-| C8/2 Fire Transmutation | World: Overland E1 (map 33), tile (8,8) — fire fort plaque (event loc 33; OP_2E) |
-| C9/1 Divine Intervention | World: Druid's Cave (map 27), tile (14,15) — Elder Druid cleric quest (exec_selector 0x67; strings event loc 66) |
-| C9/2 Holy Word | World: Woodhaven / Lost Soul's Woods tree (event loc 7, tile 5,5) |
+| S2/1 Eagle Eye | World: Nordon quest — Eagle Eye (event loc 60; overland C2 (10,2); retrieve goblet from cave below) |
+| S2/6 Lloyd's Beacon | World: Corak's Cave (map 22), tile (11,7) — Lloyd's Beacon behind fake walls (event loc 22) |
+| S3/6 Wizard Eye | World: Sandsobar (map 4), tile (7,4) — beggar at "The Beggar's Gift" (door signs evt 41/42); event loc 4 evt 43, exec_selector 0x51, 100 gp (FAQ §3-2-2, §4-3) |
+| S5/2 Fingers of Death | World: Overland C1 (map 7), tile (1,8) — Fingers of Death scroll; eat Devil's Food Brownie, face east (event loc 7) |
+| S7/1 Dancing Sword | World: Overland A2 (map 9), tile (15,11) — Mist Warrior (Dancing Sword; event loc 9, tile (11,15)) |
+| S9/3 Star Burst | World: Overland D1 (map 8), tile (5,6) — Star Burst in Dead Zone (event loc 8, tile (6,5); FAQ: Nature's Gate on day 93) |
+| S9/4 Enchant Item | World: Gemmaker's Cave (event loc 31, tile (3,3)) |
+| C2/3 Nature's Gate | World: Overland C3 (map 14), tile (1,9) — Nature's Gate after Red Hot Wolf Nipple Chips (event loc 14, tile (9,1); exec_selector 0x59; strings event loc 64) |
+| C3/6 Walk on Water | World: Overland C2 (map 11), tile (11,1) — Walk on Water for 50 gp (event loc 11, tile (1,11)) |
+| C4/2 Air Transmutation | World: Overland A1 (map 5), tile (8,8) — Air Transmutation scroll (event loc 5; OP_2E) |
+| C5/1 Air Encasement | World: Overland A1 (map 5), tile (1,14) — Air Encasement after Elemental Plane of Air (event loc 5, tile (14,1); OP_2E) |
+| C5/3 Frenzy | World: Murray's Cave (map 26), tile (1,8) — Frenzy after 15 Crazed Natives (event loc 16; FAQ §3-2-2 C5-3) |
+| C6/1 Earth Transmutation | World: Overland E4 (map 40), tile (8,8) — Earth Transmutation tablet (event loc 40; OP_2E) |
+| C6/4 Water Encasement | World: Overland A4 (map 15), tile (1,1) — Water Encasement after Elemental Plane of Water (event loc 15; OP_2E) |
+| C6/5 Water Transmutation | World: Overland A4 (map 15), tile (8,8) — Water Transmutation scroll (event loc 15; OP_2E) |
+| C7/1 Earth Encasement | World: Overland E4 (map 40), tile (14,1) — Earth Encasement after Elemental Plane of Earth (event loc 40, tile (1,14); OP_2E) |
+| C8/1 Fire Encasement | World: Overland E1 (map 33), tile (14,14) — Fire Encasement after Elemental Plane of Fire (event loc 33; OP_2E) |
+| C8/2 Fire Transmutation | World: Overland E1 (map 33), tile (8,8) — Fire Transmutation plaque (event loc 33; OP_2E) |
+| C9/1 Divine Intervention | World: Druid's Cave (map 27), tile (15,14) — Elder Druid quest vs Horvath (exec_selector 0x67; strings event loc 66) |
+| C9/2 Holy Word | World: Overland C1 (map 7), tile (5,5) — Holy Word carved on tree, face south (event loc 7; FAQ §3-2-2) |
 
 ---
 
