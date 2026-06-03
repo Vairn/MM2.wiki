@@ -55,6 +55,7 @@ Town shops, temples, and spell acquisition? [Town Services](Town-Services) - [Sp
 
 | Page | Why |
 |------|-----|
+| [Docs Wiki Hub](Docs-Wiki-Hub) | Full documentation index |
 | [Getting Started](Getting-Started) | Reading roadmap with diagrams |
 | [dat Files and Formats](dat-Files-and-Formats) | All .dat layouts |
 | [Full Analysis](Full-Analysis) | Complete narrative |

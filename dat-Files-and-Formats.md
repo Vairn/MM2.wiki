@@ -161,7 +161,7 @@ Notes:
 
 ## Decoded formats
 
-- **event.dat** (95687 bytes) — 71 location records; see [06-event-dat-format.md](event-dat-Format), [07-event-script-opcodes.md](Event-Script-Opcodes), [08-event-runtime.md](08-event-runtime.md)
+- **event.dat** (95687 bytes) — 71 location records; see [06-event-dat-format.md](event-dat-Format), [07-event-script-opcodes.md](Event-Script-Opcodes), [08-event-runtime.md](Event-Runtime)
 - **spells.dat** (256 bytes) — see [19-spells-and-item-use.md](Spells-and-Item-Use)
 - **attrib.dat** (3840 bytes) — see [12-attrib-dat-format.md](attrib-dat-Format)
 

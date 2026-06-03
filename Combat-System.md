@@ -173,7 +173,7 @@ case.
 
 ## Character combat stats (FAQ)
 
-From FAQ §2-5 / §3-8 — detail in [`32-character-mechanics.md`](32-character-mechanics.md):
+From FAQ §2-5 / §3-8 — detail in [`32-character-mechanics.md`](Character-Mechanics):
 
 - **Extra attacks:** `floor(level / divisor)` — divisor 4 (Knight/Paladin/Barbarian),
   5 (Archer/Robber/Ninja), 7 (Cleric), 10 (Sorcerer). *ASM divisor table TBD.*
@@ -193,12 +193,12 @@ Extra attacks per round = `floor(level / x)` where `x` is class-dependent:
 | 10 | Sorcerer |
 
 **Status: FAQ-sourced.** ASM computation site not yet located in the current trace.
-See also [`32-character-mechanics.md §4`](32-character-mechanics.md) for HP/level baseline.
+See also [`32-character-mechanics.md §4`](Character-Mechanics) for HP/level baseline.
 
 ## HP per level baseline [FAQ §2-5]
 
 At Endurance 11–12 (no bonus): Knight 12, Paladin/Archer/Ninja 10, Cleric/Robber 8, Sorcerer 6, Barbarian 15 HP/level.
-Endurance above 12 adds a bonus (see [`32-character-mechanics.md §3`](32-character-mechanics.md)).
+Endurance above 12 adds a bonus (see [`32-character-mechanics.md §3`](Character-Mechanics)).
 Training at Atlantium vs Middlegate is ~6 HP/level difference. [FAQ §4-2]
 
 ## XP rules (FAQ §3-8)

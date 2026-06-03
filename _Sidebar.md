@@ -3,11 +3,13 @@
 ---
 
 #### Getting started
+- [Docs Wiki Hub](Docs-Wiki-Hub) ← **full doc index**
 - [Getting Started](Getting-Started) ← **read this first**
 - [Overview](Overview)
 - [Workspace Notes](Workspace-Notes)
 - [Open Questions](Open-Questions)
 - [Full Analysis](Full-Analysis)
+- [Game Remake](Game-Remake)
 
 #### Runtime & engine
 - [Startup and Init](Startup-and-Init)
@@ -21,6 +23,11 @@
 - [GFX Loading](GFX-Loading)
 - [ANM TV Format](ANM-TV-Format)
 - [3D View and Game Screen](3D-View-and-Game-Screen)
+- [Title Screen Assets](Title-Screen-Assets)
+- [Title Screen Animation](Title-Screen-Animation)
+
+#### UI
+- [Character UI View Create](Character-UI-View-Create)
 
 #### Data formats (.dat)
 - [Format inventory](dat-Files-and-Formats)
@@ -36,15 +43,27 @@
 #### Combat
 - [Combat Overview](Combat-Overview)
 - [Combat System](Combat-System)
+- [Encounter Tables](Encounter-Tables)
+- [Spell Cast ASM](Spell-Cast-ASM)
 - [monsters.dat abilities](monsters-dat-Format)
 - [Spells and item use](Spells-and-Item-Use)
 
 #### Audio
 - [Audio, sounds, music](Audio-Sounds-Music)
+- [MM2 music format](MM2-Music-Format)
+- [Title/death audio paths](Audio-Title-Death-Paths)
+- [Known songs catalog](Known-Songs-Catalog)
 
 #### Game systems
 - [Town Services](Town-Services)
 - [Spell Sources](Spell-Sources)
+- [Character Mechanics](Character-Mechanics)
+- [Skills and Hirelings](Skills-and-Hirelings)
+- [Commerce Formulas](Commerce-Formulas)
+- [Commerce World Services](Commerce-World-Services)
+- [Mount Farview Class Quest](Mount-Farview-Class-Quest)
+- [Class Quest HP Bug](Class-Quest-HP-Bug)
+- [Event Runtime](Event-Runtime)
 - [Event to String Path](Event-to-String-Path)
 - [Embedded Exe Strings](Embedded-Exe-Strings)
 - [Copy Protection](Copy-Protection)

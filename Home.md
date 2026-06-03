@@ -81,6 +81,7 @@ flowchart LR
 <li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">Event opcodes</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-to-String-Path">script → text</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Main-Loop-and-Map">Main loop &amp; map</a> · <a href="https://github.com/Vairn/MM2/wiki/Copy-Protection">copy protection</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Title-Screen-Animation">Title screen</a> · <a href="https://github.com/Vairn/MM2/wiki/Character-UI-View-Create">character UI</a></li>
 </ul>
 
 <p><b><a href="https://github.com/Vairn/MM2/wiki/Full-Analysis">→ Full analysis</a></b></p>

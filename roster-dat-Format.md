@@ -40,8 +40,8 @@ runtime — it is a packed quest/calendar/combat-state blob. The editor keeps sl
 | `$13` | 1 | Speed (current) | |
 | `$14` | 1 | Accuracy (current) | |
 | `$15` | 1 | Luck (current) | Copied to `$70` on party load |
-| `$16` | 1 | **Thievery %** | Robber 30% / Ninja 10% at creation; +1%/level (FAQ) — see [`32-character-mechanics.md`](32-character-mechanics.md) |
-| `$17`–`$19` | 3 | **Secondary skills** | Skill bytes (Cartographer, Pathfinder, …); sellers in [`33-skills-and-hirelings.md`](33-skills-and-hirelings.md). Often 5/5/5 or 10/10/10 in saves |
+| `$16` | 1 | **Thievery %** | Robber 30% / Ninja 10% at creation; +1%/level (FAQ) — see [`32-character-mechanics.md`](Character-Mechanics) |
+| `$17`–`$19` | 3 | **Secondary skills** | Skill bytes (Cartographer, Pathfinder, …); sellers in [`33-skills-and-hirelings.md`](Skills-and-Hirelings). Often 5/5/5 or 10/10/10 in saves |
 | `$1A`–`$20` | 7 | *Quest / progress flags* | Likely class-quest and world-quest bits; FAQ condition strings (`[PALADINS ONLY]`, `CORAK'S SOUL`, `ADMIT 8 PASS`) — **not ASM-mapped** |
 | `$21` | 1 | **Age** | Starts at 18 |
 | `$22`–`$23` | 2 | *Unknown* (word, LE) | |
@@ -72,7 +72,7 @@ runtime — it is a packed quest/calendar/combat-state blob. The editor keeps sl
 | `$74`–`$75` | 2 | **HP current** | Word (LE). Display code: `MOVE.W $74(A0)` |
 | `$76`–`$77` | 2 | **Temp/score word** | u16 LE; purpose unknown |
 | `$78` | 1 | **Script/work flag** | Transient script/work flag |
-| `$79` | 1 | **Class-quest / guild mask** | Bit 7: in-game class **'+'** display; low bits AND `A4-$66A9[town]` for mage-guild purchase gate @ `0x1E41A`; OR'd on quest completion @ `0x9FE0` |
+| `$79` | 1 | **Class-quest / guild mask** | Bit 7: in-game class **'+'** display; low bits AND `A4-$66A9[town]` for mage-guild purchase gate @ `0x1E41A`; OR'd on quest completion @ `0x9FE0`. **Bug:** @ `0x9FBE` the reward handler uses table **`A4-$7154`** as a roster **offset** before `$79`, so the OR often hits **`$7E`** (padding) or the next record — see [`36-class-quest-hp-bug.md`](Class-Quest-HP-Bug). |
 | `$7A`–`$81` | 10 | *Padding / unknown* | Mostly zero |
 
 ## Global save stream (file `$1860`, runtime via `0x823C`)
@@ -166,10 +166,10 @@ Tail byte indices used by the editor mirror the memcpy order in that routine; se
 | Value | Town |
 |-------|------|
 | 1 | Middlegate |
-| 2 | Sandsobar |
-| 3 | Vulcania |
-| 4 | Atlantium |
-| 5 | Tundara |
+| 2 | Atlantium |
+| 3 | Tundara |
+| 4 | Vulcania |
+| 5 | Sandsobar |
 
 ## ASM Cross-References
 

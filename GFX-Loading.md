@@ -18,6 +18,8 @@ In DATA hunk 0, offset `0x07B0..0x0838` is a contiguous array of relocated longw
 - `disk.32`
 - `book.32`
 - `throw.32`
+- `intro.32` (title background — see [`38-title-screen-and-intro-assets.md`](Title-Screen-Assets), animation [`39-title-screen-animation.md`](Title-Screen-Animation))
+- `introclips.32` (title animated clips — pegasus overlays + peekers)
 - `xfer.32`
 - `sky.32`
 - `event.dat`

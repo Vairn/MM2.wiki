@@ -121,7 +121,7 @@ Both are indexed by `screen_id`. The map uses fixed 512-byte blocks
 (2 × 256-byte pages per screen); events use variable-length records.
 Locations 60–70 are **overlay records** indexed the same way by
 `screen_mode_id`, but many use alternate layouts (string banks, castle blobs,
-meta reference text). See [08-event-runtime.md](08-event-runtime.md) and
+meta reference text). See [08-event-runtime.md](Event-Runtime) and
 `EXTRACTED/event_location_inventory.json`.
 
 | Loc | Purpose (summary) |
