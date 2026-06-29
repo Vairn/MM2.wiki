@@ -20,7 +20,7 @@ Source of truth: `EXTRACTED/docs/`, `EXTRACTED/mm2-ANALYSIS.md`, `tools/`, `edit
 |------|------------|
 | Project overview | [`00-overview.md`](Overview) → [`mm2-ANALYSIS.md`](Full-Analysis) |
 | All `.dat` layouts | [`07-dat-files-and-formats.md`](dat-Files-and-Formats) |
-| Edit data files | [`editor/README.md`](C-Decomp-Scaffold) |
+| Edit data files | [`editor/README.md`](MM2ED-Editor) |
 | Run the remake | [`game/README.md`](C-Decomp-Scaffold) |
 | RE tooling | [`tools/RE-TOOLS.md`](RE-Tools) |
 | Open unknowns | [`05-open-questions.md`](Open-Questions) |
@@ -35,11 +35,13 @@ Source of truth: `EXTRACTED/docs/`, `EXTRACTED/mm2-ANALYSIS.md`, `tools/`, `edit
 | [`01-startup-init.md`](Startup-and-Init) | Boot path, hunk entry, DOS/Exec, MANX heap |
 | [`02-runtime-memory-map.md`](Runtime-Memory-Map) | `A4` workspace, thunk tables, wrappers |
 | [`03-main-loop-and-map.md`](Main-Loop-and-Map) | Main scheduler `LAB_1280`, overland map |
+| [`43-exploration-input-and-ingame-options.md`](Exploration-Input-and-Options) | **Exploration key dispatch `$1482`** — full key table, Options/Protect panels, Controls screen, char-sheet/cast entry |
 | [`04-party-and-session.md`](Party-and-Session) | New game, party copy, session restart |
 | [`05-open-questions.md`](Open-Questions) | Unknowns and next trace targets |
 | [`08-event-runtime.md`](Event-Runtime) | Event VM dispatch and collision triggers |
 | [`13-time-era-calendar.md`](Time-Era-Calendar) | In-game calendar, day/night, era |
 | [`14-game-state-struct.md`](Game-State-Struct) | `A4` field layout and party state |
+| [`49-data-hunk-mm2_data_00.md`](Data-Hunk-mm2-data-00) | **`mm2_data_00.bin` reference** — initialized `A4` data hunk + jump table, `file_offset==EA`, decoded static tables |
 | [`29-embedded-exe-strings.md`](Embedded-Exe-Strings) | Code-hunk ASCII tables and UI text |
 
 ---
@@ -58,6 +60,8 @@ Source of truth: `EXTRACTED/docs/`, `EXTRACTED/mm2-ANALYSIS.md`, `tools/`, `edit
 | [`21-map-dat-format.md`](map-dat-Format) | `map.dat` — 60 screens, visual + collision pages |
 | [`06-event-dat-format.md`](event-dat-Format) | `event.dat` — 71-location container format |
 | [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Script VM opcodes `0x00..0x32` |
+| [`45-event-graphics-opcodes.md`](Event-Graphics-Opcodes) | **Event VM sprite/sign ops** — `OP_0B`, Corak/Pegasus paths |
+| [`42-event-dsl-format.md`](Event-Script-DSL) | **`.mm2evt` script DSL** — `tools/mm2_event_lang/` decompile/patch/roundtrip |
 | [`16-monster-ability-format.md`](monsters-dat-Format) | `monsters.dat` — 256 × 26-byte records |
 | [`20-copy-protection-table.md`](Copy-Protection) | `globe.32` / `disk.32` XOR string tables |
 
@@ -69,9 +73,13 @@ python tools\build_event_location_docs.py             # events/loc_*.md (71 file
 python tools\build_doc37.py                           # 37-mount-farview-class-quest-event.md
 python tools\decode_spells.py spells.dat              # spells round-trip check
 python tools\mm2_codec.py items-decode items.dat …    # items / str codecs
+python -m mm2_event_lang decompile -o events event.dat  # .mm2evt DSL (see doc 42)
+python tools\dump_shop_tables.py                      # blacksmith tables → doc 28 §4.1
+python tools\mm2_town_tables.py                       # town commerce + smith inventories
+python tools\mm2_found_items.py                       # OP_2A / OP_19 found-item buffer codec
 ```
 
-Per-location event reference: [`events/README.md`](C-Decomp-Scaffold).
+**Events per map (71 locations):** [`events/README.md`](Events-by-Location) · [`40-events-by-location.md`](Events-By-Location-Hub)
 
 ---
 
@@ -82,6 +90,10 @@ Per-location event reference: [`events/README.md`](C-Decomp-Scaffold).
 | [`15-3d-view-and-game-screen.md`](3D-View-and-Game-Screen) | First-person hood, wall bits, auto-map |
 | [`38-title-screen-and-intro-assets.md`](Title-Screen-Assets) | Title boot, `intro.32` / `introclips.32` / `nwcp.32` |
 | [`39-title-screen-animation.md`](Title-Screen-Animation) | Pegasus overlays, peekers, menu — **authoritative coords** |
+| [`45-event-graphics-opcodes.md`](Event-Graphics-Opcodes) | In-game `OP_0B` signboards vs title-screen pegasus |
+| [`46-scripted-scene-graphics.md`](Scripted-Scene-Graphics) | **Corak ghost + Pegasus illustration** — castle engine (`0x6FB8`/`0x64F8`/`0x316E`); **§10 full scene catalog** (loc 60–70, blobs 63/65/68, `play_song_scripted` ids 2–6) |
+| [`47-amiga-3d-render-process.md`](Amiga-3D-Render-Process) | **3D blit pipeline** — environment dispatch, frustum builder, painter's algorithm |
+| [`48-amiga-cpp-play-screen-draw-walkthrough.md`](Amiga-Cpp-Play-Screen-Draw) | **Remake play screen** — per-frame vs per-move draw path in `game/` (Amiga ACE) |
 
 ---
 
@@ -113,11 +125,14 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 
 | Doc | Description |
 |-----|-------------|
+| **[`events/README.md`](Events-by-Location)** | **Index of all 71 locations** — triggers, scripts, strings per map |
+| [`40-events-by-location.md`](Events-By-Location-Hub) | Hub link into `events/` + format cross-refs |
 | [`06-event-dat-format.md`](event-dat-Format) | Location header, triplets, string banks |
-| [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Opcode argc, names, pseudo-code |
+| [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Opcode argc, names, pseudo-code — **OP_2A/OP_19 found-item buffer** |
+| [`42-event-dsl-format.md`](Event-Script-DSL) | `.mm2evt` readable script format + patch CLI |
 | [`08-event-runtime.md`](Event-Runtime) | Collision `0x80` → interpreter @ `0x172CA` |
 | [`30-event-to-string-path.md`](Event-to-String-Path) | When scripts use `str.dat` vs exe text |
-| [`events/README.md`](C-Decomp-Scaffold) | Index of 71 per-location decode pages |
+| [`44-event-text-rendering.md`](Event-Text-Rendering) | **Pixel-exact event text** — draw thunks, window kernel, per-op dest rects, prompt loops |
 | [`37-mount-farview-class-quest-event.md`](Mount-Farview-Class-Quest) | Class quests + Juror turn-in (loc 34) |
 | [`36-class-quest-hp-bug.md`](Class-Quest-HP-Bug) | Class-quest reward HP bug @ `0x9D76` |
 
@@ -131,8 +146,15 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 | [`33-skills-and-hirelings.md`](Skills-and-Hirelings) | 15 skill sellers, 24 hirelings A–X |
 | [`34-commerce-formulas.md`](Commerce-Formulas) | Training, healing, portals, bar, shop cycle |
 | [`34-commerce-and-world-services.md`](Commerce-World-Services) | Extended commerce / world services notes |
-| [`28-town-services.md`](Town-Services) | Inn, temple, guild, training ASM handlers |
+| [`28-town-services.md`](Town-Services) | Inn, temple, guild, training, **blacksmith inventories** (data hunk) |
 | [`31-spell-sources.md`](Spell-Sources) | Where each spell is obtained in-game |
+
+**Runtime codecs (C + Python, not `.dat` files)**
+
+| Module | Description |
+|--------|-------------|
+| `EXTRACTED/decomp/mm2_found_items.{h,c}` · `tools/mm2_found_items.py` | Pending loot buffer — OP_2A treasure fill, OP_19 backpack overflow, Search predicate |
+| `EXTRACTED/decomp/mm2_town_tables.{h,c}` · `tools/mm2_town_tables.py` | Per-town training/donation constants + blacksmith shop tables from data hunk |
 
 ---
 
@@ -162,7 +184,7 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 | Doc | Description |
 |-----|-------------|
 | [`tools/RE-TOOLS.md`](RE-Tools) | Disasm, Ghidra import, symbol harvest |
-| [`editor/README.md`](C-Decomp-Scaffold) | MM2ED ImGui data editor |
+| [`editor/README.md`](MM2ED-Editor) | MM2ED ImGui data editor |
 | [`EXTRACTED/decomp/README.md`](C-Decomp-Scaffold) | C lift scaffold (`mm2_lift.c`, codecs) |
 | [`CLAUDE.md`](Workspace-Notes) | Workspace quick-reference for agents |
 | [`mm2-ANALYSIS.md`](Full-Analysis) | Full narrative analysis (parts 1–13) |
@@ -184,6 +206,7 @@ Outputs: `EXTRACTED/mm2.annotated.asm`, `EXTRACTED/asm/` splits.
 | Doc | Description |
 |-----|-------------|
 | [`game/README.md`](C-Decomp-Scaffold) | Build targets (SDL2 / Amiga ACE), phases |
+| [`41-aga-port-plan.md`](41-aga-port-plan.md) | **AGA 6bp port** — palette zones, ACE planar, multi-combat sprites, future UI, extension dungeons/art |
 | [`39-title-screen-animation.md`](Title-Screen-Animation) | Title screen fidelity reference |
 | [`39-character-ui-view-create.md`](Character-UI-View-Create) | Character UI backends |
 

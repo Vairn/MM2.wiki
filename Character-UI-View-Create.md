@@ -159,12 +159,19 @@ Field index → row/col tables: **`A4-$8AF8` / `A4-$8AE0`** (`$38EA`).
 
 **Gap:** title **C** thunk in older notes (`JSR -$82A2` @ `$13C4`) does **not** match the current annotated dispatch (`$13C4` → `$14F2`). Treat **`$01C684`** as the verified stat-create session entry.
 
+> **Update (doc 43):** the `-$82A2` thunk (signed `-$7D5E`, data file offset `0x2A0`) is
+> confirmed to jump to **`0x13CCE` = the Controls screen** (Sounds/Walk Beep/Disposition/
+> Delay), not character creation. The `$1482` dispatcher's `C` handler (`$139C`) therefore
+> opens **Controls** both in-game and from the title/continue menu. How the title menu
+> reaches the create session (`$01C684`) remains the open gap above. See
+> `43-exploration-input-and-ingame-options.md` §5.
+
 ### Stat roll — **`$01C00E`**
 
 | Item | ASM | Notes |
 |------|-----|-------|
 | Roll loop | `$01C0E2`–`$01C13C` | Seven stats (`cmpi #6` → indices 0..6). |
-| RNG | `$01C10C` `moveq #$14,d1` + **`JSR -$7B54`** | **1d20** per stat (confirmed). |
+| RNG | `$01C10C` `moveq #$14,d1` + **`JSR -$7B54`** | **1d20** per stat (confirmed); manual ratings **3..21** = roll + 2, cap 21. |
 | Source tables | **`A4-$68EE` / `-$68D0`** (+ jump table @ `$01C09E`) | Per-step table pair; race re-roll path @ **`$01B646`**. |
 | Eligibility byte | `$01C244` `move.b $d(a1)` → **`A4-$5A12[]`** | Stored from rolled-stat block +0x0D. |
 | Class mask AND | **`$01BC8A`** | **`A4-$67F9[class]`** (`data_hunk` @ file **`0x1805`**: `80 40 20 10 08 04 02 01 …`) AND **`A4-$5A12[stat]`**; ineligible → `'-'`. |
@@ -189,7 +196,10 @@ Post-class steps ( **`A4-$5AD0`**: 5=race **`$01BC26`**, 6=sex/name **`$01B6E0`*
 | Item | ASM | Cells (row, col, w, h) |
 |------|-----|-------------------------|
 | Red frame | **`JSR -$809E`** @ **`$01BE06`** | **(19, 14, 19, 7)** |
-| Asset | **`throw.32`** | Loaded via resource table; SDL blit @ `AmigaCharacterUiLayout.h` **`kCreateDice*`** |
+| Asset | **`throw.32`** | Loaded via resource table; SDL blit @ `AmigaCharacterUiLayout.h` **`kCreateThrow*`** |
+| Rest blit | **`LAB_551A`** @ `$00551A` | `SelectBob` **A4-$7A51**, `BlitBob` col **39**, y **$12** (18 px); if **A4-$79E5==0**, `Locate`+`Print` die stats cols **12/21/31** rows **16/18** |
+| Anim tick | **`LAB_5632`** @ `$005632` | `SelectBob` hand frame, **`LAB_60DE`** highlight fills, **`LAB_62F0`** die text — **no hand re-blit** (BOB/ANIMATE keeps tableau) |
+| SDL composite | `preview_throw_anim.py` | **Orange bar + slice**; frames **1–5** blit @ tableau **x=8**, **6–10** right-anchored @ col 39; validate `--ref-dir` → `refs_validation.png` |
 
 ### Obfuscated name tables
 

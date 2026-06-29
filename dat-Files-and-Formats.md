@@ -185,5 +185,6 @@ Working rule:
 |------|-----|
 | [items dat Format](items-dat-Format) | 256 items |
 | [map dat Format](map-dat-Format) | Visual + collision pages |
-| [event dat Format](event-dat-Format) | 71 script locations |
+| [Events by Location](Events-by-Location) | 71 per-map script pages |
+| [event dat Format](event-dat-Format) | event.dat container |
 | [MM2ED Editor](MM2ED-Editor) | Edit in GUI |

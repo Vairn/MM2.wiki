@@ -60,7 +60,8 @@ flowchart LR
 <li><a href="https://github.com/Vairn/MM2/wiki/items-dat-Format">items.dat</a> — 256 items, class masks, use spells</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/monsters-dat-Format">monsters.dat</a> — abilities, attacks, sprites</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/map-dat-Format">map.dat</a> — 60 screens × 512 bytes</li>
-<li><a href="https://github.com/Vairn/MM2/wiki/event-dat-Format">event.dat</a> — 71 locations, script VM</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/event-dat-Format">event.dat</a> — container format</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Events-by-Location">Events by location</a> — all 71 scripts</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/roster-dat-Format">roster.dat</a> · <a href="https://github.com/Vairn/MM2/wiki/Spells-and-Item-Use">spells</a> · <a href="https://github.com/Vairn/MM2/wiki/attrib-dat-Format">attrib.dat</a></li>
 </ul>
 
@@ -78,8 +79,9 @@ flowchart LR
 <li><a href="https://github.com/Vairn/MM2/wiki/Town-Services">Town services</a> — pub, temple, guild, training</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Spell-Sources">Spell sources</a> — where every spell is obtained</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Audio-Sounds-Music">Audio / SFX / music</a> — <code>audio.device</code>, Controls menu</li>
-<li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map</li>
-<li><a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">Event opcodes</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-to-String-Path">script → text</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map · <a href="https://github.com/Vairn/MM2/wiki/Exploration-Input-and-Options">exploration keys</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Events-by-Location">Events per map</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">opcodes</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-Text-Rendering">text rendering</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-to-String-Path">script → text</a></li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Data-Hunk-mm2-data-00">Data hunk</a> — static <code>A4</code> tables · <a href="https://github.com/Vairn/MM2/wiki/Town-Services">town services</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Main-Loop-and-Map">Main loop &amp; map</a> · <a href="https://github.com/Vairn/MM2/wiki/Copy-Protection">copy protection</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Title-Screen-Animation">Title screen</a> · <a href="https://github.com/Vairn/MM2/wiki/Character-UI-View-Create">character UI</a></li>
 </ul>
@@ -162,14 +164,18 @@ flowchart LR
 |:---|:---|
 | Understand the project | [Getting Started](Getting-Started) → [Overview](Overview) → [dat Files and Formats](dat-Files-and-Formats) |
 | Edit `.dat` files | [MM2ED Editor](MM2ED-Editor) + sidebar *Data formats* |
-| Trace combat or scripts | [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes) |
+| Trace combat or scripts | [Combat Overview](Combat-Overview) · [Events by location](Events-by-Location) · [Event Script Opcodes](Event-Script-Opcodes) |
 | Town shops &amp; services | [Town Services](Town-Services) · [Spell Sources](Spell-Sources) · [Event to String Path](Event-to-String-Path) |
 | Audio / walk beep / SFX | [Audio Sounds Music](Audio-Sounds-Music) |
 | Exe-embedded UI strings | [Embedded Exe Strings](Embedded-Exe-Strings) |
 | MM1 map cross-walk | [MM1 MAZEDATA](MM1-MAZEDATA-Format) · [MM1 outdoor](MM1-to-MM2-Outdoor) |
 | Browse decoded art | [Gallery](Gallery) |
 | See what's still unknown | [Open Questions](Open-Questions) |
-| Boot &amp; memory map | [Startup and Init](Startup-and-Init) · [Runtime Memory Map](Runtime-Memory-Map) |
+| Boot &amp; memory map | [Startup and Init](Startup-and-Init) · [Runtime Memory Map](Runtime-Memory-Map) · [Data Hunk](Data-Hunk-mm2-data-00) |
+| Exploration keys &amp; options | [Exploration Input and Options](Exploration-Input-and-Options) |
+| Event script authoring | [Event Script DSL](Event-Script-DSL) · [Event Text Rendering](Event-Text-Rendering) |
+| 3D renderer deep-dive | [Amiga 3D Render Process](Amiga-3D-Render-Process) · [Scripted Scene Graphics](Scripted-Scene-Graphics) |
+| Remake draw path | [Amiga Cpp Play Screen Draw](Amiga-Cpp-Play-Screen-Draw) · [Game Remake](Game-Remake) |
 | RE tooling | [RE Tools](RE-Tools) |
 
 </details>

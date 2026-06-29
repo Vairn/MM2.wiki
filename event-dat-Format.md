@@ -176,6 +176,7 @@ Omit location_id to dump all 71 locations.
 
 | Page | Why |
 |------|-----|
+| [Events by Location](Events-by-Location) | All 71 location scripts |
 | [Event Script Opcodes](Event-Script-Opcodes) | 0x00..0x32 reference |
 | [map dat Format](map-dat-Format) | Collision triggers |
 | [MM2ED Editor](MM2ED-Editor) | Node-graph editor |

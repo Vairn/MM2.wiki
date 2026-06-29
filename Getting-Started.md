@@ -47,10 +47,12 @@ flowchart LR
 ### Trace game logic
 
 1. [Main Loop and Map](Main-Loop-and-Map) - scheduler
-2. [Combat Overview](Combat-Overview) -> [Combat System](Combat-System)
-3. [Event Script Opcodes](Event-Script-Opcodes) - script VM
-4. [Town Services](Town-Services) - pub, temple, guild, training
-5. [3D View and Game Screen](3D-View-and-Game-Screen) - renderer
+2. [Exploration Input and Options](Exploration-Input-and-Options) - key dispatch
+3. [Combat Overview](Combat-Overview) -> [Combat System](Combat-System)
+4. [Events by location](Events-by-Location) - all 71 map scripts
+5. [Event Script Opcodes](Event-Script-Opcodes) - script VM · [Event Script DSL](Event-Script-DSL)
+6. [Town Services](Town-Services) - pub, temple, guild, training, blacksmith
+7. [3D View and Game Screen](3D-View-and-Game-Screen) - renderer · [Data Hunk](Data-Hunk-mm2-data-00)
 
 </td>
 </tr>

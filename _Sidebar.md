@@ -15,19 +15,25 @@
 - [Startup and Init](Startup-and-Init)
 - [Runtime Memory Map](Runtime-Memory-Map)
 - [Main Loop and Map](Main-Loop-and-Map)
+- [Exploration Input and Options](Exploration-Input-and-Options)
 - [Party and Session](Party-and-Session)
 - [Game State Struct](Game-State-Struct)
+- [Data Hunk mm2 data 00](Data-Hunk-mm2-data-00)
 - [Time Era Calendar](Time-Era-Calendar)
 
 #### Graphics
 - [GFX Loading](GFX-Loading)
 - [ANM TV Format](ANM-TV-Format)
 - [3D View and Game Screen](3D-View-and-Game-Screen)
+- [Amiga 3D Render Process](Amiga-3D-Render-Process)
+- [Scripted Scene Graphics](Scripted-Scene-Graphics)
+- [Event Graphics Opcodes](Event-Graphics-Opcodes)
 - [Title Screen Assets](Title-Screen-Assets)
 - [Title Screen Animation](Title-Screen-Animation)
 
 #### UI
 - [Character UI View Create](Character-UI-View-Create)
+- [Amiga Cpp Play Screen Draw](Amiga-Cpp-Play-Screen-Draw)
 
 #### Data formats (.dat)
 - [Format inventory](dat-Files-and-Formats)
@@ -38,7 +44,12 @@
 - [map.dat](map-dat-Format)
 - [spells & item use](Spells-and-Item-Use)
 - [event.dat](event-dat-Format)
+- [Events by location](Events-by-Location) ← **71 maps**
+- [Events hub (numbered)](Events-By-Location-Hub)
 - [Event Script Opcodes](Event-Script-Opcodes)
+- [Event Script DSL](Event-Script-DSL) ← **`.mm2evt` authoring**
+- [Event Text Rendering](Event-Text-Rendering)
+- [Event Graphics Opcodes](Event-Graphics-Opcodes)
 
 #### Combat
 - [Combat Overview](Combat-Overview)
