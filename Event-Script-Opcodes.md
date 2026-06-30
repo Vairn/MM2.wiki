@@ -232,14 +232,14 @@ static pc-relative calls (statically resolvable):
 
 | selector | handler | note |
 |----------|---------|------|
-| `1` (`0x01`) | sets `-$7946=1`; `jsr 0x1a132` | tavern/food |
-| `2` (`0x02`) | `jsr -$7CD4` | inn/rest |
-| `3` (`0x03`) | `jsr 0x1d208` | (static) temple/healer |
-| `4` (`0x04`) | `jsr -$7D16` | training hall |
+| `1` (`0x01`) | sets `-$7946=1`; `jsr 0x1a132` | inn / rest |
+| `2` (`0x02`) | `jsr -$7CD4` | training hall |
+| `3` (`0x03`) | `jsr 0x1d208` | (static) tavern / food |
+| `4` (`0x04`) | `jsr -$7D16` | temple / healer |
 | `5` (`0x05`) | `jsr -$7D10` | mage guild |
 | `6` (`0x06`) | `jsr 0x1c54a` | (static) blacksmith |
-| `7` (`0x07`) | `jsr -$7DB8` | shop |
-| `8` (`0x08`) | `jsr -$7DBE` | shop |
+| `7` (`0x07`) | `jsr -$7DB8` | general store |
+| `8` (`0x08`) | `jsr -$7DBE` | arena / special shop |
 | `100` (`0x64`) | `jsr -$7D9A` | portal/travel |
 | `126` (`0x7E`) | `jsr -$7DB2` | special |
 | `127` (`0x7F`) | `jsr -$7DAC` | special |
@@ -271,14 +271,14 @@ transaction to the unported engine:
 
 | selector | faithful entry now shown | str.dat lines | deferred engine (handler) |
 |----------|--------------------------|---------------|---------------------------|
-| `0x01` tavern | NPC y/n intro (Amber/Rowena/Belinthra/Gabrielle/Lucindra by map index) | 89–108 | menu A–E (`0x1A132`): food `0x18EC0`, drinks `0x18F78`, rumors `0x97FC` |
-| `0x02` inn | OP_0B sign title + SPACE | (no NPC intro) | rest/dismiss (`-$7CD4`); rest HP/SP+day amounts not ASM-confirmed |
-| `0x03` temple | priest y/n intro by map index | 343–357 | A) Restore Cond B) Restore Algn C) Donations D–F) cleric spells (`0x1D208`); healing = `level×index×10` (×10 dead/×100 erad) per selected char |
-| `0x04` training | OP_0B sign title + SPACE | (no NPC intro) | stat `0x1C898` / HP `0x9BCA` (`-$7D16`→`0x8050`); cost = `level×index×50` per trained char |
+| `0x01` inn | OP_0B sign title + SPACE | (no NPC intro) | rest/dismiss (`0x1A132`); rest HP/SP+day amounts not ASM-confirmed |
+| `0x02` training | OP_0B sign title + SPACE | (no NPC intro) | level-up menu (`-$7CD4`→`0x8050`); cost = `level×index×50` per trained char |
+| `0x03` tavern | NPC y/n intro (Amber/Rowena/Belinthra/Gabrielle/Lucindra by map index) | 89–108 | menu A–E (`0x1D208`): food `0x18EC0`, drinks `0x18F78`, rumors `0x97FC` |
+| `0x04` temple | priest y/n intro by map index | 343–357 | A) Restore Cond B) Restore Algn C) Donations D–F) cleric spells (`-$7D16`); healing = `level×index×10` (×10 dead/×100 erad) per selected char |
 | `0x05` guild | hall y/n intro by map index | 328–342 | 4 sorcerer spells/town (`-$7D10`→`0x1E3E6`), membership gate `0x1E410` |
 | `0x06` smith | **PORTED buy menu** when UI+items bound, else smith y/n intro by map index | 255–273 | A–D buy ported (`0x1C54A`/`0x1C00E`/`0x1BE44`); Sell `0x1BC26` / Identify `0x1B6E0` deferred |
-| `0x07` store | OP_0B sign title + SPACE | (generic shell) | category shop (`-$7DB8`→`-$7DFA`→`0x9D76`); engine-gated |
-| `0x08` special | OP_0B sign title + SPACE | (generic shell) | category shop (`-$7DBE`→`-$7DFA`→`0x9D76`); engine-gated |
+| `0x07` store | OP_0B sign title + SPACE | (generic shell) | category shop (`-$7DB8`→`-$7DFA`→`0x9D76`); Middlegate m11 + Vulcania k6 only |
+| `0x08` arena | OP_0B sign title + SPACE | (generic shell) | arena / special shop (`-$7DBE`→`-$7DFA`→`0x9D76`); engine-gated |
 
 Cost formulas are kept as documented helpers `eventVmTrainingCostPerChar` /
 `eventVmHealingCostPerChar` (FAQ §3-6, doc 34 §13.2; map→town-index `[1,5,2,4,2]`)
@@ -293,7 +293,7 @@ faithful per-character mutations the temple/training engine performs are
 implemented in `game/src/events/TownServiceTransactions.{h,cpp}` and driven by a
 **swappable UI backend** `ITownServiceUi` (`TownServiceMenu.{h,cpp}`), so the
 LOGIC/costs/state are ASM-canonical while interaction is pluggable (CLAUDE.md).
-`eventExecTownSelector` now runs the real temple (`0x03`) / training (`0x04`)
+`eventExecTownSelector` now runs the real temple (`0x04`) / training (`0x02`)
 menu when a UI backend is bound (`EventRuntime::bindTownServiceUi`); with no
 backend it falls back to the str.dat intro + deferral (no fabrication, so the
 current runtime is unchanged). Ported leaves:
@@ -323,13 +323,13 @@ Poorman's Portal (Middlegate) remains a self-contained fixed-cost transaction
 - Smith **Sell** (`0x1BC26`) / **Identify** (`0x1B6E0`) leaves (presentation-heavy);
   Today's-Specials **date-roll** bonus (`0x1C146`, `A4-$79B6`→`$681C`/`$6816`);
   Merchant-skill half-price discount (`-$7F32` @ `0x1BFB4`, FAQ "cut in half").
-- **Tavern** (`0x01`): intro `0x1A132`; food/drink submenus enter via selectors
+- **Tavern** (`0x03`): intro `0x1D208`; food/drink submenus enter via selectors
   `0xC9`/`0xCA` → `0x1980A` through vtable `-$7D40`; cost leaves `0x18EC0`/`0x18F78`
   are **RNG-gated** (`-$7BB4`) and write an encoding to roster `+$78`/`+$7C`
   (`0x019030`) rather than deducting gp; drink stat bonuses are applied by
   unported VM opcode handlers; sick/success roll `0x19D64`/`0x19B28`; rumors
   `0x97FC` walk per-location bytecode `A4-$119A` (display-only).
-- **Store/Special** (`0x07`/`0x08`): shared category-shop **mega-handler** `0x9D76`
+- **Store** (`0x07`) / **Arena** (`0x08`): shared category-shop **mega-handler** `0x9D76`
   (via `-$7DB8`/`-$7DBE`→`-$7DFA`; runtime stubs init `0x24928`). Buy loop `0xA62C`
   uses a hard `record+$66 ≥ 100 gp` gate (`0xA75E`) and an effect jump table
   `0xA3AE` keyed on roster `+$50` nibbles; item pools `A4-$7136`/`-$713C`.

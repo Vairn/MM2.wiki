@@ -81,10 +81,14 @@
 - [Time Era Calendar](Time-Era-Calendar)
 - [Game State Struct](Game-State-Struct)
 
-#### MM1 cross-walk
+#### Might and Magic I (DOS)
+- [MM1 Overview](MM1-Overview) ← **hub + decode status**
 - [MM1 MAZEDATA format](MM1-MAZEDATA-Format)
 - [MM1 to MM2 outdoor](MM1-to-MM2-Outdoor)
 - [MM1 WALLPIX by sector](MM1-Outdoor-WALLPIX)
+- [MM1 art &amp; graphics](MM1-Art-and-Graphics)
+- [MM1 items / monsters (status)](MM1-Items-Monsters-Events)
+- [MM1 map walker ↗](MM1-Map-Walker)
 
 #### Gallery
 - [Gallery home](Gallery)

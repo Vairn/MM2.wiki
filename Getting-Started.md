@@ -87,8 +87,15 @@ Combat is a round loop kicked off by event opcode **OP_12** - see
 | Tool | Link | What it does |
 |------|------|--------------|
 | **Map walker** | [GitHub Pages](https://Vairn.github.io/MM2/maze-walker/) | First-person 3D - all 60 screens |
+| **MM1 map walker** | [GitHub Pages](https://Vairn.github.io/MM2/mm1-maze-walker/) | MM1 MAZEDATA - 55 screens |
 | **Sprite gallery** | [Gallery](Gallery) | Decoded `.32` tilesets + `.anm` combat art |
 | **MM2ED** | [Editor docs](MM2ED-Editor) | Edit `.dat` files with live hex + previews |
+
+### Might and Magic I (DOS)
+
+Cross-walk docs for the predecessor: [MM1 Overview](MM1-Overview) - [MAZEDATA](MM1-MAZEDATA-Format) -
+[outdoor conversion](MM1-to-MM2-Outdoor) - [WALLPIX art](MM1-Art-and-Graphics).
+Items and monsters are **not decoded** yet - see [status page](MM1-Items-Monsters-Events).
 
 ---
 

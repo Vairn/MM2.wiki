@@ -70,8 +70,8 @@ Disk **row 0 = south**; tables below use **column a–p, row 1–16** (`a1` = SW
 | 50 | Pinehurst Dungeon Level 2 | castle | 43 | 37 | 0 | h8 | 09 b3 | — |
 | 51 | Luxus Palace Dungeon Level 1 | castle | 104 | 57 | 33 | j9 | 34 o15 | — |
 | 52 | Luxus Palace Dungeon Level 2 | castle | 44 | 38 | 0 | a1 | 34 o15 | — |
-| 53 | Ancients (Good) | castle | 121 | 80 | 90 | a1 | 13 e5 | — |
-| 54 | Ancients (Evil) | castle | 128 | 80 | 80 | p16 | 16 e11 | — |
+| 53 | Ancients (Evil) | castle | 121 | 80 | 90 | a1 | 13 e5 | — |
+| 54 | Ancients (Good) | castle | 128 | 80 | 80 | p16 | 16 e11 | — |
 | 55 | Hillstone | castle | 95 | 72 | 95 | h16 | 39 n2 | — |
 | 56 | Woodhaven | castle | 129 | 129 | 77 | h1 | 07 d15 | — |
 | 57 | Pinehurst | castle | 57 | 31 | 70 | p8 | 09 b2 | — |
@@ -2899,7 +2899,7 @@ Expand a screen for **event tile list**, terrain ids (overland), and stats.
 
 </details>
 
-<details><summary><strong>53 — Ancients (Good)</strong> (80 events, 90 doors)</summary>
+<details><summary><strong>53 — Ancients (Evil)</strong> (80 events, 90 doors)</summary>
 
 - **Env:** castle · **Unique visual bytes:** 50 · **Torches:** 132 · **Dark dirs:** 0
 - **Entry:** a1 · **Era gate:** `0x09`
@@ -2989,7 +2989,7 @@ Expand a screen for **event tile list**, terrain ids (overland), and stats.
 
 </details>
 
-<details><summary><strong>54 — Ancients (Evil)</strong> (80 events, 80 doors)</summary>
+<details><summary><strong>54 — Ancients (Good)</strong> (80 events, 80 doors)</summary>
 
 - **Env:** castle · **Unique visual bytes:** 48 · **Torches:** 132 · **Dark dirs:** 0
 - **Entry:** p16 · **Era gate:** `0x09`

@@ -282,13 +282,13 @@ Two basement levels per castle: Hillstone, Woodhaven, Pinehurst, Luxus Palace.
 
 ![Luxus Palace Dungeon Level 2](images/gallery/maps/52-luxus-palace-dungeon-level-2.png?v=16)
 
-### 53 — Ancients (Good)
+### 53 — Ancients (Evil)
 
-![Ancients (Good)](images/gallery/maps/53-ancients-good.png?v=16)
+![Ancients (Evil)](images/gallery/maps/53-ancients-evil.png?v=16)
 
-### 54 — Ancients (Evil)
+### 54 — Ancients (Good)
 
-![Ancients (Evil)](images/gallery/maps/54-ancients-evil.png?v=16)
+![Ancients (Good)](images/gallery/maps/54-ancients-good.png?v=16)
 
 ### 55 — Hillstone
 

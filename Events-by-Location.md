@@ -113,8 +113,8 @@ Decoder: `tools/decode_event.py` · Editor: [`editor/README.md`](MM2ED-Editor) (
 
 | Loc | Map | Area | Doc |
 |-----|-----|------|-----|
-| 53 | 53 | Ancients (Good) | [loc_53_ancients_good.md](Event-Loc-53-Ancients-Good) |
-| 54 | 54 | Ancients (Evil) | [loc_54_ancients_evil.md](Event-Loc-54-Ancients-Evil) |
+| 53 | 53 | Ancients (Evil) | [loc_53_ancients_evil.md](Event-Loc-53-Ancients-Evil) |
+| 54 | 54 | Ancients (Good) | [loc_54_ancients_good.md](Event-Loc-54-Ancients-Good) |
 | 55 | 55 | Hillstone | [loc_55_hillstone.md](Event-Loc-55-Hillstone) |
 | 56 | 56 | Woodhaven | [loc_56_woodhaven.md](Event-Loc-56-Woodhaven) |
 | 57 | 57 | Pinehurst | [loc_57_pinehurst.md](Event-Loc-57-Pinehurst) |

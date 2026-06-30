@@ -168,7 +168,7 @@ flowchart LR
 | Town shops &amp; services | [Town Services](Town-Services) · [Spell Sources](Spell-Sources) · [Event to String Path](Event-to-String-Path) |
 | Audio / walk beep / SFX | [Audio Sounds Music](Audio-Sounds-Music) |
 | Exe-embedded UI strings | [Embedded Exe Strings](Embedded-Exe-Strings) |
-| MM1 map cross-walk | [MM1 MAZEDATA](MM1-MAZEDATA-Format) · [MM1 outdoor](MM1-to-MM2-Outdoor) |
+| MM1 (DOS) maps &amp; art | [MM1 Overview](MM1-Overview) · [MAZEDATA](MM1-MAZEDATA-Format) · [MM1 map walker ↗](MM1-Map-Walker) |
 | Browse decoded art | [Gallery](Gallery) |
 | See what's still unknown | [Open Questions](Open-Questions) |
 | Boot &amp; memory map | [Startup and Init](Startup-and-Init) · [Runtime Memory Map](Runtime-Memory-Map) · [Data Hunk](Data-Hunk-mm2-data-00) |

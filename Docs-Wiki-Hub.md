@@ -173,9 +173,14 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 
 | Doc | Description |
 |-----|-------------|
+| [`50-mm1-overview.md`](MM1-Overview) | **MM1 hub** — decode status, 55-screen index, walker, tools |
 | [`22-mm1-mazedata-format.md`](MM1-MAZEDATA-Format) | DOS `MAZEDATA.DTA` layout |
 | [`23-mm1-to-mm2-outdoor.md`](MM1-to-MM2-Outdoor) | MM1 outdoor → MM2 sector mapping |
 | [`24-mm1-outdoor-wallpix-by-sector.md`](MM1-Outdoor-WALLPIX) | MM1 wall sprite ids by sector |
+| [`51-mm1-art-and-graphics.md`](MM1-Art-and-Graphics) | WALLPIX sheets, lagdotcom exports, walker art |
+| [`52-mm1-items-monsters-events.md`](MM1-Items-Monsters-Events) | Items / monsters / OVR events — **not decoded yet** |
+
+Interactive walker: [vairn.github.io/MM2/mm1-maze-walker/](https://vairn.github.io/MM2/mm1-maze-walker/)
 
 ---
 

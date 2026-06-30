@@ -1,6 +1,6 @@
 # MM1 to MM2 Outdoor
 
-> **Navigation:** [Home](Home) - **MM1 cross-walk** - MM1 to MM2 Outdoor
+> **Navigation:** [Home](Home) - **Might and Magic I (DOS)** - MM1 to MM2 Outdoor
 
 ## Same world grid
 
@@ -67,3 +67,13 @@ Overland screens export with `"outdoor": true`, optional `"wallLanes"` / `"wallB
 - [map.dat format](map-dat-Format)
 - [attrib.dat format](attrib-dat-Format)
 - [3D view / outdoor branch](3D-View-and-Game-Screen)
+
+---
+
+### See also
+
+| Page | Why |
+|------|-----|
+| [MM1 Outdoor WALLPIX](MM1-Outdoor-WALLPIX) | Per-sector horizon lanes |
+| [MM1 Art and Graphics](MM1-Art-and-Graphics) | WALLPIX sheet layout |
+| [map dat Format](map-dat-Format) | MM2 outdoor page 0 |

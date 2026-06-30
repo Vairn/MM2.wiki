@@ -243,7 +243,7 @@
 
 ```
 00: service_sign(idx=0x05 -> sign 67 [67.anm], pos=0x00)
-01: exec_selector(0x04)  # open_training
+01: exec_selector(0x04)  # open_temple
 ```
 
 **Event 18** — triggers: (11,4)/DIR_N?
@@ -254,7 +254,7 @@
 
 ```
 00: service_sign(idx=0x04 -> sign 66 [66.anm], pos=0x00)
-01: exec_selector(0x03)  # open_temple
+01: exec_selector(0x03)  # open_tavern_food
 ```
 
 **Event 19** — triggers: (10,3)/DIR_E?
@@ -265,7 +265,7 @@
 
 ```
 00: service_sign(idx=0x03 -> sign 63 [63.anm], pos=0x00)
-01: exec_selector(0x01)  # open_tavern_food
+01: exec_selector(0x01)  # open_inn_lodging
 ```
 
 **Event 20** — triggers: (7,3)/DIR_E?
@@ -276,7 +276,7 @@
 
 ```
 00: service_sign(idx=0x06 -> sign 68 [68.anm], pos=0x00)
-01: exec_selector(0x02)  # open_inn_lodging
+01: exec_selector(0x02)  # open_training
 ```
 
 **Event 21** — triggers: (7,6)/DIR_E?
@@ -370,7 +370,7 @@
 ```
 
 ```
-00: exec_selector(0x08)  # open_special_shop
+00: exec_selector(0x08)  # open_arena_shop
 ```
 
 **Event 27** — triggers: (1,10)/DIR_E?

@@ -66,14 +66,14 @@ Chained subtraction on the selector byte:
 
 | Selector                                             | Name (decoder)         | Handler                          | Role                                      |
 | ---------------------------------------------------- | ---------------------- | -------------------------------- | ----------------------------------------- |
-| `0x01`                                               | `open_tavern_food`     | `0x1A132`                        | Pub / food / drinks / rumors              |
-| `0x02`                                               | `open_inn_lodging`     | `-$7CD4`                         | Inn rest / roster dismiss                 |
-| `0x03`                                               | `open_temple`          | `0x1D208`                        | Temple services + donations               |
-| `0x04`                                               | `open_training`        | `-$7D16`                         | Training (HP / stats / skills)            |
+| `0x01`                                               | `open_inn_lodging`     | `0x1A132`                        | Inn rest / roster dismiss                 |
+| `0x02`                                               | `open_training`        | `-$7CD4`                         | Training (level-up from XP)               |
+| `0x03`                                               | `open_tavern_food`     | `0x1D208`                        | Pub / food / drinks / rumors              |
+| `0x04`                                               | `open_temple`          | `-$7D16`                         | Temple services + donations               |
 | `0x05`                                               | `open_mages_guild`     | `-$7D10`                         | Mage guild spell shop                     |
 | `0x06`                                               | `open_blacksmith_shop` | `0x1C54A`                        | Blacksmith (weapons/armor/specials)       |
-| `0x07`                                               | `open_general_store`   | `-$7DB8`                         | General store                             |
-| `0x08`                                               | `open_special_shop`    | `-$7DBE`                         | Special shop                              |
+| `0x07`                                               | `open_general_store`   | `-$7DB8`                         | General store (Middlegate m11, Vulcania k6 only) |
+| `0x08`                                               | `open_arena_shop`      | `-$7DBE`                         | Arena / special shop                      |
 | `0x0A`                                               | `goblet_quest`         | `-$7DAC`                         | Goblet / farthing side quest              |
 | `0x0D`                                               | `enroll_mages_guild`   | `-$7DA0` (+ `$1A1F8` on success) | Guild membership                          |
 | `0x64`, `0x7E`–`0x83`, `0xC9`–`0xCF`, `0xE2`, `0xFD` | specials               | various                          | Portals / quests                          |
@@ -216,13 +216,13 @@ faithful by construction. (A character's `cond` byte is the facing mask: `W`
 > and claimed Tundara had "no `OP_0E` hits"). The Middlegate **Smith `(4,4)/W`**
 > is the known-good in-game reference; every other selector is corrected below.
 
-| Town       | Pub `0x01` | Inn `0x02` | Temple `0x03` | Train `0x04` | Guild `0x05` | Smith `0x06` | Store `0x07` | Notes                                                                              |
-| ---------- | ---------- | ---------- | ------------- | ------------ | ------------ | ------------ | ------------ | ---------------------------------------------------------------------------------- |
-| Middlegate | (3,7)/S    | (7,10)/E   | (6,4)/W       | (7,7)/N      | (14,7)/N     | (4,4)/W      | (10,12)/S    | special `0x08` (2,13)/ANY; goblet `0x0A` (2,10)/W; enroll `0x0D` (12,1)/W; portal `0x11` (5,0)/W |
-| Atlantium  | (13,9)/S   | (4,10)/E   | (10,12)/E     | (7,4)/W      | (4,5)/W      | (13,6)/S     | —            | special `0x08` (9,7)/ANY; Olympic/skill tiles `0x12`–`0x25` on separate tiles      |
-| Tundara    | (11,7)/W   | (6,11)/S   | (9,7)/W       | (13,11)/N    | (13,14)/S    | (10,11)/E    | —            | full `OP_0E` set present (the old "no hits" note was a cached-decode artifact)     |
-| Vulcania   | (0,7)/S    | (3,4)/W    | (2,3)/W       | (8,11)/W     | (5,11)/S     | (8,15)/E     | (5,10)/S     | many arena selectors `0x3E`–`0x48`                                                 |
-| Sandsobar  | (10,3)/E   | (7,3)/E    | (11,4)/N      | (11,6)/E     | (7,6)/E      | (15,7)/N     | —            | special `0x08` (8,13)/ANY; arena `0x49`–`0x54`                                     |
+| Town       | Inn `0x01` | Train `0x02` | Tavern `0x03` | Temple `0x04` | Guild `0x05` | Smith `0x06` | Store `0x07` | Notes                                                                              |
+| ---------- | ---------- | ------------ | ------------- | ------------- | ------------ | ------------ | ------------ | ---------------------------------------------------------------------------------- |
+| Middlegate | (3,7)/S    | (7,10)/E     | (6,4)/W       | (7,7)/N      | (14,7)/N     | (4,4)/W      | (10,12)/S    | arena `0x08` (2,13)/ANY; goblet `0x0A` (2,10)/W; enroll `0x0D` (12,1)/W; portal `0x11` (5,0)/W |
+| Atlantium  | (13,9)/S   | (4,10)/E     | (10,12)/E     | (7,4)/W      | (4,5)/W      | (13,6)/S     | —            | arena `0x08` (9,7)/ANY; Olympic/skill tiles `0x12`–`0x25` on separate tiles      |
+| Tundara    | (11,7)/W   | (6,11)/S     | (9,7)/W       | (13,11)/N    | (13,14)/S    | (10,11)/E    | —            | full `OP_0E` set present (the old "no hits" note was a cached-decode artifact)     |
+| Vulcania   | (0,7)/S    | (3,4)/W      | (2,3)/W       | (8,11)/W     | (5,11)/S     | (8,15)/E     | (5,10)/S     | many arena selectors `0x3E`–`0x48`                                                 |
+| Sandsobar  | (10,3)/E   | (7,3)/E      | (11,4)/N      | (11,6)/E     | (7,6)/E      | (15,7)/N     | —            | arena `0x08` (8,13)/ANY; arena `0x49`–`0x54`                                     |
 
 
 ### 2.1 `OP_0B` window titles (event strings)

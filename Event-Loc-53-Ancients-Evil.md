@@ -1,9 +1,9 @@
-# Event Loc 53 Ancients Good
+# Event Loc 53 Ancients Evil
 
-> **Navigation:** [Home](Home) - **Wiki** - Event Loc 53 Ancients Good
+> **Navigation:** [Home](Home) - **Wiki** - Event Loc 53 Ancients Evil
 
 - **event.dat** offset `0x0106E7`, length **1468** bytes
-- **Map:** map screen **53**; Ancients (Good)
+- **Map:** map screen **53**; Ancients (Evil)
 - **Record kind:** `standard`
 - **Triggers:** 80; **script segments:** 44; **strings:** 47
 
