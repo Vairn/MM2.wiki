@@ -97,6 +97,7 @@
 - [Monster sprites](Monster-Sprites)
 - [Monster variants (Amiga / PC)](Monster-Variants)
 - [Platform graphics index](Platform-Graphics-Index)
+- [Platform monsters 01–74](Platform-Monsters-01-74)
 - [World sprites](World-Sprites)
 - [Monsters catalog](Monsters)
 - [Items catalog](Items-Catalog)
