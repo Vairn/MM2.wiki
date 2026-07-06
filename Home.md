@@ -99,6 +99,7 @@ flowchart LR
 
 <ul>
 <li><a href="https://github.com/Vairn/MM2/wiki/Monster-Sprites">Monster .anm</a> — GIF + contact sheets</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Monster-Variants">Monster variants</a> — Amiga vs CGA/EGA</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/World-Sprites">World sprites</a> · <a href="https://github.com/Vairn/MM2/wiki/Tilesets">tilesets</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Monsters">Monsters catalog</a> · <a href="https://github.com/Vairn/MM2/wiki/Items-Catalog">items catalog</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Map-Cartography">Auto-map cartography</a> · <a href="https://github.com/Vairn/MM2/wiki/3D-View-Graphics">3D views</a></li>

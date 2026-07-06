@@ -80,13 +80,16 @@ The HTML walker does **not** render these PNGs yet — it uses MM2 `.32` sheets 
 
 ## Wiki gallery
 
-When lagdotcom exports are present locally, run:
+Rendered PNGs (regenerate anytime):
 
 ```powershell
-python wiki/scripts/export-mm1-gallery.py
+python tools/export_mm1_gallery.py          # 55 maps + WALLPIX sheets → wiki/public/gallery/mm1/
+python wiki/scripts/export-gfx-gallery.py # MM2 maps, monsters, tilesets → wiki/public/gallery/
 ```
 
-This copies `wall07.png`…`wall14.png` (and any other `wall*.png` found) into the VitePress gallery at `/docs/gallery/mm1-walls`. Without GOG assets the page still documents the layout above.
+Browse locally: `cd wiki && npm run dev` → [MM1 maps](/docs/gallery/mm1-maps), [MM1 walls](/docs/gallery/mm1-walls).
+
+When lagdotcom exports are present, wall sheets include labeled **slice atlases** (12 frustum pieces per `wallNN.png`).
 
 ---
 

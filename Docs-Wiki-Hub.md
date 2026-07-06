@@ -94,6 +94,7 @@ python tools\mm2_found_items.py                       # OP_2A / OP_19 found-item
 | [`46-scripted-scene-graphics.md`](Scripted-Scene-Graphics) | **Corak ghost + Pegasus illustration** — castle engine (`0x6FB8`/`0x64F8`/`0x316E`); **§10 full scene catalog** (loc 60–70, blobs 63/65/68, `play_song_scripted` ids 2–6) |
 | [`47-amiga-3d-render-process.md`](Amiga-3D-Render-Process) | **3D blit pipeline** — environment dispatch, frustum builder, painter's algorithm |
 | [`48-amiga-cpp-play-screen-draw-walkthrough.md`](Amiga-Cpp-Play-Screen-Draw) | **Remake play screen** — per-frame vs per-move draw path in `game/` (Amiga ACE) |
+| [`54-pc-dos-graphics-formats.md`](PC-DOS-Graphics-Formats) | **PC DOS `.4` / `.16`** — LZW sheets, monster RLE, three MONSTERS loaders, Amiga `NN.anm` cross-ref |
 
 ---
 
@@ -135,6 +136,14 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 | [`44-event-text-rendering.md`](Event-Text-Rendering) | **Pixel-exact event text** — draw thunks, window kernel, per-op dest rects, prompt loops |
 | [`37-mount-farview-class-quest-event.md`](Mount-Farview-Class-Quest) | Class quests + Juror turn-in (loc 34) |
 | [`36-class-quest-hp-bug.md`](Class-Quest-HP-Bug) | Class-quest reward HP bug @ `0x9D76` |
+| [`53-nordon-nordonna-quests.md`](Nordon-Nordonna-Quests) | **Nordon goblet** `0x0A` `(10,2)`, **Nordonna** `(1,2)`, **Feldecarb** `0x0E` `(15,15)` |
+
+**Remake port (2026-07):** town-service menus in `TownServiceMenu.cpp` +
+`PlayTownServiceUi.cpp`; wiki walker in `townServices.js`. Pub/temple intro y/n
+→ menu; blacksmith direct shop — [`28-town-services.md`](Town-Services) §1.4.3.
+**Arena Games (`OP_0E 0x08`, ticket items) and Feldecarb Fountain farthing-flick
+(`0x0A` @ Middlegate `(2,10)`) are unrelated** — see doc 28 §5.2.1. Most
+per-location scripts remain unported.
 
 ---
 
@@ -146,7 +155,7 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 | [`33-skills-and-hirelings.md`](Skills-and-Hirelings) | 15 skill sellers, 24 hirelings A–X |
 | [`34-commerce-formulas.md`](Commerce-Formulas) | Training, healing, portals, bar, shop cycle |
 | [`34-commerce-and-world-services.md`](Commerce-World-Services) | Extended commerce / world services notes |
-| [`28-town-services.md`](Town-Services) | Inn, temple, guild, training, **blacksmith inventories** (data hunk) |
+| [`28-town-services.md`](Town-Services) | Inn, temple, guild, training, blacksmith — **OP_0E dispatch**, static tables, **PlayTownServiceUi** port status (§1.4.3 intro flow) |
 | [`31-spell-sources.md`](Spell-Sources) | Where each spell is obtained in-game |
 
 **Runtime codecs (C + Python, not `.dat` files)**
@@ -222,6 +231,7 @@ Outputs: `EXTRACTED/mm2.annotated.asm`, `EXTRACTED/asm/` splits.
 ```powershell
 python wiki/scripts/export-github-wiki.py          # full gallery if assets present
 python wiki/scripts/export-github-wiki.py --skip-gallery
+python wiki/scripts/export-pc-gfx-gallery.py       # PC DOS .4/.16 gallery (needs GOG install)
 python wiki/scripts/publish-github-wiki.py       # push to MM2.wiki.git
 ```
 

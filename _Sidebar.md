@@ -89,10 +89,13 @@
 - [MM1 art &amp; graphics](MM1-Art-and-Graphics)
 - [MM1 items / monsters (status)](MM1-Items-Monsters-Events)
 - [MM1 map walker ↗](MM1-Map-Walker)
+- [MM1 2D maps gallery](MM1-Maps-Gallery)
+- [MM1 WALLPIX gallery](MM1-Walls-Gallery)
 
 #### Gallery
 - [Gallery home](Gallery)
 - [Monster sprites](Monster-Sprites)
+- [Monster variants (Amiga / PC)](Monster-Variants)
 - [World sprites](World-Sprites)
 - [Monsters catalog](Monsters)
 - [Items catalog](Items-Catalog)
