@@ -96,6 +96,7 @@
 - [Gallery home](Gallery)
 - [Monster sprites](Monster-Sprites)
 - [Monster variants (Amiga / PC)](Monster-Variants)
+- [Platform graphics index](Platform-Graphics-Index)
 - [World sprites](World-Sprites)
 - [Monsters catalog](Monsters)
 - [Items catalog](Items-Catalog)
