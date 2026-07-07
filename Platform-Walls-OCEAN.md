@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**20** Amiga · **10** CGA · **10** EGA frames.
+**20** Amiga · **20** CGA · **20** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -16,13 +16,13 @@
 | 07 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/07.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/07.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/07.png) |
 | 08 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/08.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/08.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/08.png) |
 | 09 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/09.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/09.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/09.png) |
-| 10 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/10.png) |
-| 11 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/11.png) |
-| 12 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/12.png) |
-| 13 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/13.png) |
-| 14 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/14.png) |
-| 15 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/15.png) |
-| 16 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/16.png) |
-| 17 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/17.png) |
-| 18 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/18.png) |
-| 19 | — | — | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/19.png) |
+| 10 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/10.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/10.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/10.png) |
+| 11 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/11.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/11.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/11.png) |
+| 12 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/12.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/12.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/12.png) |
+| 13 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/13.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/13.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/13.png) |
+| 14 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/14.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/14.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/14.png) |
+| 15 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/15.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/15.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/15.png) |
+| 16 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/16.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/16.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/16.png) |
+| 17 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/17.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/17.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/17.png) |
+| 18 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/18.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/18.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/18.png) |
+| 19 | ![](images/gallery/platform-compare/assets/walls/ocean/cga/19.png) | ![](images/gallery/platform-compare/assets/walls/ocean/ega/19.png) | ![](images/gallery/platform-compare/assets/walls/ocean/amiga/19.png) |

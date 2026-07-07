@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**36** Amiga · **18** CGA · **32** EGA frames.
+**36** Amiga · **36** CGA · **36** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -24,21 +24,21 @@
 | 15 | ![](images/gallery/platform-compare/assets/walls/outb/cga/15.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/15.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/15.png) |
 | 16 | ![](images/gallery/platform-compare/assets/walls/outb/cga/16.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/16.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/16.png) |
 | 17 | ![](images/gallery/platform-compare/assets/walls/outb/cga/17.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/17.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/17.png) |
-| 18 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/18.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/18.png) |
-| 19 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/19.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/19.png) |
-| 20 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/20.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/20.png) |
-| 21 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/21.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/21.png) |
-| 22 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/22.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/22.png) |
-| 23 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/23.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/23.png) |
-| 24 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/24.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/24.png) |
-| 25 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/25.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/25.png) |
-| 26 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/26.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/26.png) |
-| 27 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/27.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/27.png) |
-| 28 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/28.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/28.png) |
-| 29 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/29.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/29.png) |
-| 30 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/30.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/30.png) |
-| 31 | — | ![](images/gallery/platform-compare/assets/walls/outb/ega/31.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/31.png) |
-| 32 | — | — | ![](images/gallery/platform-compare/assets/walls/outb/amiga/32.png) |
-| 33 | — | — | ![](images/gallery/platform-compare/assets/walls/outb/amiga/33.png) |
-| 34 | — | — | ![](images/gallery/platform-compare/assets/walls/outb/amiga/34.png) |
-| 35 | — | — | ![](images/gallery/platform-compare/assets/walls/outb/amiga/35.png) |
+| 18 | ![](images/gallery/platform-compare/assets/walls/outb/cga/18.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/18.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/18.png) |
+| 19 | ![](images/gallery/platform-compare/assets/walls/outb/cga/19.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/19.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/19.png) |
+| 20 | ![](images/gallery/platform-compare/assets/walls/outb/cga/20.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/20.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/20.png) |
+| 21 | ![](images/gallery/platform-compare/assets/walls/outb/cga/21.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/21.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/21.png) |
+| 22 | ![](images/gallery/platform-compare/assets/walls/outb/cga/22.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/22.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/22.png) |
+| 23 | ![](images/gallery/platform-compare/assets/walls/outb/cga/23.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/23.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/23.png) |
+| 24 | ![](images/gallery/platform-compare/assets/walls/outb/cga/24.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/24.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/24.png) |
+| 25 | ![](images/gallery/platform-compare/assets/walls/outb/cga/25.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/25.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/25.png) |
+| 26 | ![](images/gallery/platform-compare/assets/walls/outb/cga/26.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/26.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/26.png) |
+| 27 | ![](images/gallery/platform-compare/assets/walls/outb/cga/27.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/27.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/27.png) |
+| 28 | ![](images/gallery/platform-compare/assets/walls/outb/cga/28.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/28.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/28.png) |
+| 29 | ![](images/gallery/platform-compare/assets/walls/outb/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/29.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/29.png) |
+| 30 | ![](images/gallery/platform-compare/assets/walls/outb/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/30.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/30.png) |
+| 31 | ![](images/gallery/platform-compare/assets/walls/outb/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/31.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/31.png) |
+| 32 | ![](images/gallery/platform-compare/assets/walls/outb/cga/32.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/32.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/32.png) |
+| 33 | ![](images/gallery/platform-compare/assets/walls/outb/cga/33.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/33.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/33.png) |
+| 34 | ![](images/gallery/platform-compare/assets/walls/outb/cga/34.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/34.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/34.png) |
+| 35 | ![](images/gallery/platform-compare/assets/walls/outb/cga/35.png) | ![](images/gallery/platform-compare/assets/walls/outb/ega/35.png) | ![](images/gallery/platform-compare/assets/walls/outb/amiga/35.png) |

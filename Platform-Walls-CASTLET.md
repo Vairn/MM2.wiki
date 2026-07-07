@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**27** Amiga · **36** CGA · **28** EGA frames.
+**27** Amiga · **36** CGA · **36** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -34,11 +34,11 @@
 | 25 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/25.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/25.png) | ![](images/gallery/platform-compare/assets/walls/castlet/amiga/25.png) |
 | 26 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/26.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/26.png) | ![](images/gallery/platform-compare/assets/walls/castlet/amiga/26.png) |
 | 27 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/27.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/27.png) | — |
-| 28 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/28.png) | — | — |
-| 29 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/29.png) | — | — |
-| 30 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/30.png) | — | — |
-| 31 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/31.png) | — | — |
-| 32 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/32.png) | — | — |
-| 33 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/33.png) | — | — |
-| 34 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/34.png) | — | — |
-| 35 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/35.png) | — | — |
+| 28 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/28.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/28.png) | — |
+| 29 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/29.png) | — |
+| 30 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/30.png) | — |
+| 31 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/31.png) | — |
+| 32 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/32.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/32.png) | — |
+| 33 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/33.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/33.png) | — |
+| 34 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/34.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/34.png) | — |
+| 35 | ![](images/gallery/platform-compare/assets/walls/castlet/cga/35.png) | ![](images/gallery/platform-compare/assets/walls/castlet/ega/35.png) | — |

@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**32** Amiga · **16** CGA · **16** EGA frames.
+**32** Amiga · **32** CGA · **32** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -22,19 +22,19 @@
 | 13 | ![](images/gallery/platform-compare/assets/walls/cave/cga/13.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/13.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/13.png) |
 | 14 | ![](images/gallery/platform-compare/assets/walls/cave/cga/14.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/14.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/14.png) |
 | 15 | ![](images/gallery/platform-compare/assets/walls/cave/cga/15.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/15.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/15.png) |
-| 16 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/16.png) |
-| 17 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/17.png) |
-| 18 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/18.png) |
-| 19 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/19.png) |
-| 20 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/20.png) |
-| 21 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/21.png) |
-| 22 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/22.png) |
-| 23 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/23.png) |
-| 24 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/24.png) |
-| 25 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/25.png) |
-| 26 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/26.png) |
-| 27 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/27.png) |
-| 28 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/28.png) |
-| 29 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/29.png) |
-| 30 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/30.png) |
-| 31 | — | — | ![](images/gallery/platform-compare/assets/walls/cave/amiga/31.png) |
+| 16 | ![](images/gallery/platform-compare/assets/walls/cave/cga/16.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/16.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/16.png) |
+| 17 | ![](images/gallery/platform-compare/assets/walls/cave/cga/17.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/17.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/17.png) |
+| 18 | ![](images/gallery/platform-compare/assets/walls/cave/cga/18.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/18.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/18.png) |
+| 19 | ![](images/gallery/platform-compare/assets/walls/cave/cga/19.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/19.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/19.png) |
+| 20 | ![](images/gallery/platform-compare/assets/walls/cave/cga/20.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/20.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/20.png) |
+| 21 | ![](images/gallery/platform-compare/assets/walls/cave/cga/21.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/21.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/21.png) |
+| 22 | ![](images/gallery/platform-compare/assets/walls/cave/cga/22.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/22.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/22.png) |
+| 23 | ![](images/gallery/platform-compare/assets/walls/cave/cga/23.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/23.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/23.png) |
+| 24 | ![](images/gallery/platform-compare/assets/walls/cave/cga/24.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/24.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/24.png) |
+| 25 | ![](images/gallery/platform-compare/assets/walls/cave/cga/25.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/25.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/25.png) |
+| 26 | ![](images/gallery/platform-compare/assets/walls/cave/cga/26.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/26.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/26.png) |
+| 27 | ![](images/gallery/platform-compare/assets/walls/cave/cga/27.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/27.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/27.png) |
+| 28 | ![](images/gallery/platform-compare/assets/walls/cave/cga/28.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/28.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/28.png) |
+| 29 | ![](images/gallery/platform-compare/assets/walls/cave/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/29.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/29.png) |
+| 30 | ![](images/gallery/platform-compare/assets/walls/cave/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/30.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/30.png) |
+| 31 | ![](images/gallery/platform-compare/assets/walls/cave/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/cave/ega/31.png) | ![](images/gallery/platform-compare/assets/walls/cave/amiga/31.png) |

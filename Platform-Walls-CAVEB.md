@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**0** Amiga · **32** CGA · **32** EGA frames.
+**0** Amiga · **36** CGA · **36** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -38,3 +38,7 @@
 | 29 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/29.png) | — |
 | 30 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/30.png) | — |
 | 31 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/31.png) | — |
+| 32 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/32.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/32.png) | — |
+| 33 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/33.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/33.png) | — |
+| 34 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/34.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/34.png) | — |
+| 35 | ![](images/gallery/platform-compare/assets/walls/caveb/cga/35.png) | ![](images/gallery/platform-compare/assets/walls/caveb/ega/35.png) | — |

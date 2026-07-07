@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**8** Amiga · **4** CGA · **4** EGA frames.
+**8** Amiga · **8** CGA · **8** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -10,7 +10,7 @@
 | 01 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/01.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/01.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/01.png) |
 | 02 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/02.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/02.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/02.png) |
 | 03 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/03.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/03.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/03.png) |
-| 04 | — | — | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/04.png) |
-| 05 | — | — | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/05.png) |
-| 06 | — | — | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/06.png) |
-| 07 | — | — | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/07.png) |
+| 04 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/04.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/04.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/04.png) |
+| 05 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/05.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/05.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/05.png) |
+| 06 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/06.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/06.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/06.png) |
+| 07 | ![](images/gallery/platform-compare/assets/walls/outdoor2/cga/07.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/ega/07.png) | ![](images/gallery/platform-compare/assets/walls/outdoor2/amiga/07.png) |

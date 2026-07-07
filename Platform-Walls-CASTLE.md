@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**32** Amiga · **16** CGA · **16** EGA frames.
+**32** Amiga · **32** CGA · **32** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -22,19 +22,19 @@
 | 13 | ![](images/gallery/platform-compare/assets/walls/castle/cga/13.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/13.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/13.png) |
 | 14 | ![](images/gallery/platform-compare/assets/walls/castle/cga/14.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/14.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/14.png) |
 | 15 | ![](images/gallery/platform-compare/assets/walls/castle/cga/15.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/15.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/15.png) |
-| 16 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/16.png) |
-| 17 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/17.png) |
-| 18 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/18.png) |
-| 19 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/19.png) |
-| 20 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/20.png) |
-| 21 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/21.png) |
-| 22 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/22.png) |
-| 23 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/23.png) |
-| 24 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/24.png) |
-| 25 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/25.png) |
-| 26 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/26.png) |
-| 27 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/27.png) |
-| 28 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/28.png) |
-| 29 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/29.png) |
-| 30 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/30.png) |
-| 31 | — | — | ![](images/gallery/platform-compare/assets/walls/castle/amiga/31.png) |
+| 16 | ![](images/gallery/platform-compare/assets/walls/castle/cga/16.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/16.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/16.png) |
+| 17 | ![](images/gallery/platform-compare/assets/walls/castle/cga/17.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/17.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/17.png) |
+| 18 | ![](images/gallery/platform-compare/assets/walls/castle/cga/18.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/18.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/18.png) |
+| 19 | ![](images/gallery/platform-compare/assets/walls/castle/cga/19.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/19.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/19.png) |
+| 20 | ![](images/gallery/platform-compare/assets/walls/castle/cga/20.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/20.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/20.png) |
+| 21 | ![](images/gallery/platform-compare/assets/walls/castle/cga/21.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/21.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/21.png) |
+| 22 | ![](images/gallery/platform-compare/assets/walls/castle/cga/22.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/22.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/22.png) |
+| 23 | ![](images/gallery/platform-compare/assets/walls/castle/cga/23.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/23.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/23.png) |
+| 24 | ![](images/gallery/platform-compare/assets/walls/castle/cga/24.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/24.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/24.png) |
+| 25 | ![](images/gallery/platform-compare/assets/walls/castle/cga/25.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/25.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/25.png) |
+| 26 | ![](images/gallery/platform-compare/assets/walls/castle/cga/26.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/26.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/26.png) |
+| 27 | ![](images/gallery/platform-compare/assets/walls/castle/cga/27.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/27.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/27.png) |
+| 28 | ![](images/gallery/platform-compare/assets/walls/castle/cga/28.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/28.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/28.png) |
+| 29 | ![](images/gallery/platform-compare/assets/walls/castle/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/29.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/29.png) |
+| 30 | ![](images/gallery/platform-compare/assets/walls/castle/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/30.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/30.png) |
+| 31 | ![](images/gallery/platform-compare/assets/walls/castle/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/castle/ega/31.png) | ![](images/gallery/platform-compare/assets/walls/castle/amiga/31.png) |

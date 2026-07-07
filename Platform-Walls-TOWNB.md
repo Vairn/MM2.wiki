@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**36** Amiga · **32** CGA · **32** EGA frames.
+**36** Amiga · **36** CGA · **36** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -38,7 +38,7 @@
 | 29 | ![](images/gallery/platform-compare/assets/walls/townb/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/29.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/29.png) |
 | 30 | ![](images/gallery/platform-compare/assets/walls/townb/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/30.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/30.png) |
 | 31 | ![](images/gallery/platform-compare/assets/walls/townb/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/31.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/31.png) |
-| 32 | — | — | ![](images/gallery/platform-compare/assets/walls/townb/amiga/32.png) |
-| 33 | — | — | ![](images/gallery/platform-compare/assets/walls/townb/amiga/33.png) |
-| 34 | — | — | ![](images/gallery/platform-compare/assets/walls/townb/amiga/34.png) |
-| 35 | — | — | ![](images/gallery/platform-compare/assets/walls/townb/amiga/35.png) |
+| 32 | ![](images/gallery/platform-compare/assets/walls/townb/cga/32.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/32.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/32.png) |
+| 33 | ![](images/gallery/platform-compare/assets/walls/townb/cga/33.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/33.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/33.png) |
+| 34 | ![](images/gallery/platform-compare/assets/walls/townb/cga/34.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/34.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/34.png) |
+| 35 | ![](images/gallery/platform-compare/assets/walls/townb/cga/35.png) | ![](images/gallery/platform-compare/assets/walls/townb/ega/35.png) | ![](images/gallery/platform-compare/assets/walls/townb/amiga/35.png) |

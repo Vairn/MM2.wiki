@@ -2,7 +2,7 @@
 
 [← Platform index](Platform-Graphics-Index)
 
-**0** Amiga · **18** CGA · **32** EGA frames.
+**0** Amiga · **36** CGA · **36** EGA frames.
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
@@ -24,17 +24,21 @@
 | 15 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/15.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/15.png) | — |
 | 16 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/16.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/16.png) | — |
 | 17 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/17.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/17.png) | — |
-| 18 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/18.png) | — |
-| 19 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/19.png) | — |
-| 20 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/20.png) | — |
-| 21 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/21.png) | — |
-| 22 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/22.png) | — |
-| 23 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/23.png) | — |
-| 24 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/24.png) | — |
-| 25 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/25.png) | — |
-| 26 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/26.png) | — |
-| 27 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/27.png) | — |
-| 28 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/28.png) | — |
-| 29 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/29.png) | — |
-| 30 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/30.png) | — |
-| 31 | — | ![](images/gallery/platform-compare/assets/walls/castleb/ega/31.png) | — |
+| 18 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/18.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/18.png) | — |
+| 19 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/19.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/19.png) | — |
+| 20 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/20.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/20.png) | — |
+| 21 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/21.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/21.png) | — |
+| 22 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/22.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/22.png) | — |
+| 23 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/23.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/23.png) | — |
+| 24 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/24.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/24.png) | — |
+| 25 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/25.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/25.png) | — |
+| 26 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/26.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/26.png) | — |
+| 27 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/27.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/27.png) | — |
+| 28 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/28.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/28.png) | — |
+| 29 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/29.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/29.png) | — |
+| 30 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/30.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/30.png) | — |
+| 31 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/31.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/31.png) | — |
+| 32 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/32.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/32.png) | — |
+| 33 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/33.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/33.png) | — |
+| 34 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/34.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/34.png) | — |
+| 35 | ![](images/gallery/platform-compare/assets/walls/castleb/cga/35.png) | ![](images/gallery/platform-compare/assets/walls/castleb/ega/35.png) | — |
