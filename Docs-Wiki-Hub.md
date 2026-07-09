@@ -52,7 +52,9 @@ Source of truth: `EXTRACTED/docs/`, `EXTRACTED/mm2-ANALYSIS.md`, `tools/`, `edit
 |-----|-------------|
 | [`07-dat-files-and-formats.md`](dat-Files-and-Formats) | Inventory hub — all MM2 data files |
 | [`06-gfx-loading.md`](GFX-Loading) | `.32` filename table and loader call path |
+| [`55-graphics-formats-reference.md`](55-graphics-formats-reference.md) | **Unified format reference** — `.32`, `.anm`, `.4`, `.16` layouts and codecs |
 | [`07-anm-tv-format.md`](ANM-TV-Format) | `.anm` TV prelude + planar image chunk |
+| [`54-pc-dos-graphics-formats.md`](PC-DOS-Graphics-Formats) | PC DOS `.4`/`.16` inventory, tooling, round-trip status |
 | [`06-roster-format.md`](roster-dat-Format) | `roster.dat` — 64 × 130-byte party records |
 | [`12-attrib-dat-format.md`](attrib-dat-Format) | `attrib.dat` — per-screen env and neighbours |
 | [`18-items-dat-format.md`](items-dat-Format) | `items.dat` — 256 × 20-byte items |
@@ -97,7 +99,7 @@ python tools\mm2_found_items.py                       # OP_2A / OP_19 found-item
 | [`54-pc-dos-graphics-formats.md`](PC-DOS-Graphics-Formats) | **PC DOS `.4` / `.16`** — LZW sheets, monster RLE, three MONSTERS loaders, Amiga `NN.anm` cross-ref |
 | [`apple2-graphics.md`](apple2-graphics.md) | **Apple II** — woz-a-day retail WOZ2, custom loader + quarter-track layout (gfx TBD) |
 | [`c64-graphics.md`](c64-graphics.md) | **Commodore 64** — custom IEC loader on all sides, gfx format TBD |
-| [`snes-graphics.md`](snes-graphics.md) | **SNES** — PPU path; field walls/font/UI + monster table `$14:8060` (78 sheets) |
+| [`snes-graphics.md`](SNES-Graphics) | **SNES** — PPU path; field walls/font/UI + monster table `$14:8060` (78 sheets) |
 | [`genesis-graphics.md`](genesis-graphics.md) | **Genesis** — native VDP/CRAM path; packed ROM `0x30000`+ (gfx TBD) |
 
 ---

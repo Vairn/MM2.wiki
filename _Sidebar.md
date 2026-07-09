@@ -24,6 +24,8 @@
 #### Graphics
 - [GFX Loading](GFX-Loading)
 - [ANM TV Format](ANM-TV-Format)
+- [PC DOS graphics](PC-DOS-Graphics-Formats)
+- [SNES graphics](SNES-Graphics)
 - [3D View and Game Screen](3D-View-and-Game-Screen)
 - [Amiga 3D Render Process](Amiga-3D-Render-Process)
 - [Scripted Scene Graphics](Scripted-Scene-Graphics)
@@ -105,6 +107,9 @@
 - [Map cartography](Map-Cartography)
 - [3D view graphics](3D-View-Graphics)
 - [map.dat reference](Map-dat-Grids)
+- [SNES gallery](SNES-Gallery)
+- [SNES wall faces](SNES-Walls)
+- [SNES monsters](SNES-Monsters)
 - [Map walker ↗](Map-Walker)
 
 #### Tools

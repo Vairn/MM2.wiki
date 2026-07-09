@@ -1,0 +1,5422 @@
+{
+  "source_rom": "EXTRACTED/SNES/Might and Magic II (Europe).sfc",
+  "exported": "2026-07-09",
+  "amiga_pc_viewport": {
+    "w": 208,
+    "h": 120,
+    "origin": [
+      8,
+      8
+    ]
+  },
+  "amiga_front_ladder": [
+    {
+      "frame": 0,
+      "w": 160,
+      "h": 92,
+      "xy": [
+        32,
+        23
+      ]
+    },
+    {
+      "frame": 1,
+      "w": 96,
+      "h": 55,
+      "xy": [
+        64,
+        40
+      ]
+    },
+    {
+      "frame": 2,
+      "w": 48,
+      "h": 27,
+      "xy": [
+        88,
+        54
+      ]
+    },
+    {
+      "frame": 3,
+      "w": 16,
+      "h": 10,
+      "xy": [
+        104,
+        62
+      ]
+    }
+  ],
+  "snes_sheet_tiles": [
+    20,
+    16
+  ],
+  "native_px_per_tile": 8,
+  "note": "SNES panels are not 1:1 with Amiga town.32 frames. amiga_frame_hint is a size/role guess for rewrite mapping. Prefer panels_* crops; sheets are full 20\u00d716 WRAM face sheets.",
+  "faces": [
+    {
+      "name": "town_cavern_wall",
+      "table": "11:FD6C",
+      "n_panels": 20,
+      "palette": "13:8034",
+      "notes": "A=0/1 wall",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "0F:EF1C",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "0F:EE14",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "0F:EE98",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "0F:FC6C",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "10:8DC2",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "0F:EB10",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "0F:E508",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "0F:E80C",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "0F:F968",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "10:8ABE",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "0F:E004",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "0F:D0FC",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "0F:DB00",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "0F:F544",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "10:869A",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0F:CCD8",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "0F:B2B0",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0F:C8B4",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "0F:EFA0",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "10:80F6",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "town_cavern_wall_night",
+      "table": "11:FD6C",
+      "n_panels": 20,
+      "palette": "1D:808A",
+      "notes": "A=0/1 night",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "0F:EF1C",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "0F:EE14",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "0F:EE98",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "0F:FC6C",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "10:8DC2",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "0F:EB10",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "0F:E508",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "0F:E80C",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "0F:F968",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "10:8ABE",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "0F:E004",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "0F:D0FC",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "0F:DB00",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "0F:F544",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "10:869A",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0F:CCD8",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "0F:B2B0",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0F:C8B4",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "0F:EFA0",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "10:80F6",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "town_cavern_door",
+      "table": "11:FDA8",
+      "n_panels": 20,
+      "palette": "13:8034",
+      "notes": "A=0/1 door",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "10:CAAE",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "10:CA2A",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "10:CB32",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "10:D882",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "11:8324",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "10:C726",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "10:C11E",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "10:C422",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "10:D57E",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "11:8020",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "10:BC1A",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "10:AD12",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "10:B716",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "10:D15A",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "10:DF2A",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0F:CCD8",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "10:8EC6",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0F:C8B4",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "10:CBB6",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "10:D986",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "town_cavern_door_night",
+      "table": "11:FDA8",
+      "n_panels": 20,
+      "palette": "1D:808A",
+      "notes": "A=0/1 door night",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "10:CAAE",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "10:CA2A",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "10:CB32",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "10:D882",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "11:8324",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "10:C726",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "10:C11E",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "10:C422",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "10:D57E",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "11:8020",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "10:BC1A",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "10:AD12",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "10:B716",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "10:D15A",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "10:DF2A",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0F:CCD8",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "10:8EC6",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0F:C8B4",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "10:CBB6",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "10:D986",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "castle_wall",
+      "table": "11:FCB8",
+      "n_panels": 20,
+      "palette": "13:8014",
+      "notes": "A=2/5 wall",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "0E:BC6C",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "0E:BB64",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "0E:BBE8",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "0E:C9BC",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "0E:D78C",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "0E:B860",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "0E:B258",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "0E:B55C",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "0E:C6B8",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "0E:D488",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "0E:AD54",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "0E:9E4C",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "0E:A850",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "0E:C294",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "0E:D064",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0E:9A28",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "0E:8000",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0E:9604",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "0E:BCF0",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "0E:CAC0",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "castle_wall_night",
+      "table": "11:FCB8",
+      "n_panels": 20,
+      "palette": "15:8000",
+      "notes": "A=2/5 night",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "0E:BC6C",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "0E:BB64",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "0E:BBE8",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "0E:C9BC",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "0E:D78C",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "0E:B860",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "0E:B258",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "0E:B55C",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "0E:C6B8",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "0E:D488",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "0E:AD54",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "0E:9E4C",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "0E:A850",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "0E:C294",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "0E:D064",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0E:9A28",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "0E:8000",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0E:9604",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "0E:BCF0",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "0E:CAC0",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "castle_door",
+      "table": "11:FCF4",
+      "n_panels": 20,
+      "palette": "13:8014",
+      "notes": "A=2/5 door",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "0E:FC64",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "0E:FBE0",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "0E:FCE8",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "0E:FD6C",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "0F:B1AC",
+          "tile": {
+            "x": 11,
+            "y": 6,
+            "w": 2,
+            "h": 4
+          },
+          "px": {
+            "x": 88,
+            "y": 48,
+            "w": 16,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "0F:9510",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "0F:8F08",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "0F:920C",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "0F:A1DC",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "0F:AEA8",
+          "tile": {
+            "x": 12,
+            "y": 4,
+            "w": 3,
+            "h": 8
+          },
+          "px": {
+            "x": 96,
+            "y": 32,
+            "w": 24,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "0E:F6DC",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "0F:8504",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "0F:8000",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "0F:9DB8",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "0F:AA84",
+          "tile": {
+            "x": 15,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 120,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 15,
+          "valid": true,
+          "rom": "0E:F2B8",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 16,
+          "valid": true,
+          "rom": "0E:D890",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 0
+        },
+        {
+          "index": 17,
+          "valid": true,
+          "rom": "0E:EE94",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        },
+        {
+          "index": 18,
+          "valid": true,
+          "rom": "0F:9814",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 4
+        },
+        {
+          "index": 19,
+          "valid": true,
+          "rom": "0F:A4E0",
+          "tile": {
+            "x": 17,
+            "y": 0,
+            "w": 3,
+            "h": 15
+          },
+          "px": {
+            "x": 136,
+            "y": 0,
+            "w": 24,
+            "h": 120
+          },
+          "amiga_frame_hint": 8
+        }
+      ]
+    },
+    {
+      "name": "outdoor_mountains",
+      "table": "11:FE20",
+      "n_panels": 15,
+      "palette": "13:8034",
+      "notes": "terrain 1/2",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "11:AEB4",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "11:ADAC",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "11:AE30",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "11:AAA8",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "11:A4A0",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "11:A7A4",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "11:9F9C",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "11:9094",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "11:9A98",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "11:8428",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "10:E34E",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "10:F952",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "11:8C70",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "10:E34E",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "11:884C",
+          "tile": {
+            "x": 17,
+            "y": 4,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 32,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        }
+      ]
+    },
+    {
+      "name": "outdoor_trees_A",
+      "table": "11:FE7A",
+      "n_panels": 15,
+      "palette": "13:8054",
+      "notes": "terrain 3",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "11:F3EC",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "11:F2E4",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "11:F368",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "11:EFE0",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "11:E9D8",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "11:ECDC",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "11:E4D4",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "11:D5CC",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "11:DFD0",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "11:C960",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "11:AF38",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "11:C53C",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "11:D1A8",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "11:AF38",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "11:CD84",
+          "tile": {
+            "x": 17,
+            "y": 4,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 32,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        }
+      ]
+    },
+    {
+      "name": "outdoor_trees_B",
+      "table": "11:FEA7",
+      "n_panels": 15,
+      "palette": "13:8054",
+      "notes": "terrain 4",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "12:BC6C",
+          "tile": {
+            "x": 7,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 56,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "12:BB64",
+          "tile": {
+            "x": 9,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 72,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "12:BBE8",
+          "tile": {
+            "x": 11,
+            "y": 7,
+            "w": 2,
+            "h": 2
+          },
+          "px": {
+            "x": 88,
+            "y": 56,
+            "w": 16,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "12:B860",
+          "tile": {
+            "x": 2,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 16,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "12:B258",
+          "tile": {
+            "x": 7,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 56,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "12:B55C",
+          "tile": {
+            "x": 12,
+            "y": 6,
+            "w": 6,
+            "h": 4
+          },
+          "px": {
+            "x": 96,
+            "y": 48,
+            "w": 48,
+            "h": 32
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "12:AD54",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "12:9E4C",
+          "tile": {
+            "x": 5,
+            "y": 4,
+            "w": 10,
+            "h": 8
+          },
+          "px": {
+            "x": 40,
+            "y": 32,
+            "w": 80,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "12:A850",
+          "tile": {
+            "x": 15,
+            "y": 4,
+            "w": 5,
+            "h": 8
+          },
+          "px": {
+            "x": 120,
+            "y": 32,
+            "w": 40,
+            "h": 64
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "12:9A28",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "12:8000",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "12:9604",
+          "tile": {
+            "x": 17,
+            "y": 2,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 16,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 1
+        },
+        {
+          "index": 12,
+          "valid": true,
+          "rom": "11:F894",
+          "tile": {
+            "x": 0,
+            "y": 4,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 0,
+            "y": 32,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 13,
+          "valid": true,
+          "rom": "12:8000",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 11
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 88
+          },
+          "amiga_frame_hint": 5
+        },
+        {
+          "index": 14,
+          "valid": true,
+          "rom": "11:F470",
+          "tile": {
+            "x": 17,
+            "y": 4,
+            "w": 3,
+            "h": 11
+          },
+          "px": {
+            "x": 136,
+            "y": 32,
+            "w": 24,
+            "h": 88
+          },
+          "amiga_frame_hint": 9
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr5",
+      "table": "11:FED4",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 5",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "13:9B24",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "13:9BE8",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "13:A0EC",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "13:A1B0",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "13:A3F4",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "13:A9F8",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "13:AC3C",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "13:AE40",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "13:B0C4",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "13:B2C8",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "13:B40C",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "13:B4B0",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr6",
+      "table": "11:FEF8",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 6",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "12:BCF0",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "12:BDB4",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "12:C2B8",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "12:C37C",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "12:C5C0",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "12:CBC4",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "12:CE08",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "12:D00C",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "12:D290",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "12:D494",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "12:D5D8",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "12:D67C",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr7",
+      "table": "11:FF1C",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 7",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "13:9B24",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "13:9BE8",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "13:A0EC",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "13:A1B0",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "13:A3F4",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "13:A9F8",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "13:AC3C",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "13:AE40",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "13:B0C4",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "13:B2C8",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "13:B40C",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "13:B4B0",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr8",
+      "table": "11:FF40",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 8",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "13:8074",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "13:8138",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "13:863C",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "13:8700",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "13:8944",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "13:8F48",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "13:918C",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "13:9390",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "13:9614",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "13:9818",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "13:995C",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "13:9A00",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr9",
+      "table": "11:FF64",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 9",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "13:9B24",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "13:9BE8",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "13:A0EC",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "13:A1B0",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "13:A3F4",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "13:A9F8",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "13:AC3C",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "13:AE40",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "13:B0C4",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "13:B2C8",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "13:B40C",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "13:B4B0",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr10",
+      "table": "11:FF88",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 10",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "12:BCF0",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "12:BDB4",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "12:C2B8",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "12:C37C",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "12:C5C0",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "12:CBC4",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "12:CE08",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "12:D00C",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "12:D290",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "12:D494",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "12:D5D8",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "12:D67C",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr11",
+      "table": "11:FFAC",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 11",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "13:B5D4",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "13:B698",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "13:BB9C",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "13:BC60",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "13:BEA4",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "13:C4A8",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "13:C6EC",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "13:C8F0",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "13:CB74",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "13:CD78",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "13:CEBC",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "13:CF60",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    },
+    {
+      "name": "outdoor_floor_terr12",
+      "table": "11:FFD0",
+      "n_panels": 12,
+      "palette": "13:8054",
+      "notes": "terrain 12",
+      "sheet_native_px": [
+        160,
+        128
+      ],
+      "sheet_x2_px": [
+        320,
+        256
+      ],
+      "panels": [
+        {
+          "index": 0,
+          "valid": true,
+          "rom": "13:8074",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "rom": "13:8138",
+          "tile": {
+            "x": 0,
+            "y": 5,
+            "w": 20,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 40,
+            "w": 160,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "rom": "13:863C",
+          "tile": {
+            "x": 17,
+            "y": 5,
+            "w": 3,
+            "h": 2
+          },
+          "px": {
+            "x": 136,
+            "y": 40,
+            "w": 24,
+            "h": 16
+          },
+          "amiga_frame_hint": 3
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "rom": "13:8700",
+          "tile": {
+            "x": 0,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 0,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "rom": "13:8944",
+          "tile": {
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 3
+          },
+          "px": {
+            "x": 16,
+            "y": 16,
+            "w": 128,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "rom": "13:8F48",
+          "tile": {
+            "x": 14,
+            "y": 2,
+            "w": 6,
+            "h": 3
+          },
+          "px": {
+            "x": 112,
+            "y": 16,
+            "w": 48,
+            "h": 24
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "rom": "13:918C",
+          "tile": {
+            "x": 0,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 0,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": 2
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "rom": "13:9390",
+          "tile": {
+            "x": 5,
+            "y": 1,
+            "w": 10,
+            "h": 2
+          },
+          "px": {
+            "x": 40,
+            "y": 8,
+            "w": 80,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "rom": "13:9614",
+          "tile": {
+            "x": 12,
+            "y": 1,
+            "w": 8,
+            "h": 2
+          },
+          "px": {
+            "x": 96,
+            "y": 8,
+            "w": 64,
+            "h": 16
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 9,
+          "valid": true,
+          "rom": "13:9818",
+          "tile": {
+            "x": 0,
+            "y": 0,
+            "w": 10,
+            "h": 1
+          },
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 10,
+          "valid": true,
+          "rom": "13:995C",
+          "tile": {
+            "x": 8,
+            "y": 0,
+            "w": 5,
+            "h": 1
+          },
+          "px": {
+            "x": 64,
+            "y": 0,
+            "w": 40,
+            "h": 8
+          },
+          "amiga_frame_hint": null
+        },
+        {
+          "index": 11,
+          "valid": true,
+          "rom": "13:9A00",
+          "tile": {
+            "x": 11,
+            "y": 0,
+            "w": 9,
+            "h": 1
+          },
+          "px": {
+            "x": 88,
+            "y": 0,
+            "w": 72,
+            "h": 8
+          },
+          "amiga_frame_hint": 1
+        }
+      ]
+    }
+  ]
+}
