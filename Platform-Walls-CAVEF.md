@@ -6,4 +6,4 @@
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
-| 00 | ![](images/gallery/platform-compare/assets/walls/cavef/cga/00.png) | ![](images/gallery/platform-compare/assets/walls/cavef/ega/00.png) | ![](images/gallery/platform-compare/assets/walls/cavef/amiga/00.png) |
+| 00 | ![](images/gallery/platform-compare/assets/walls/cavef/cga/00.png?v=5) | ![](images/gallery/platform-compare/assets/walls/cavef/ega/00.png?v=5) | ![](images/gallery/platform-compare/assets/walls/cavef/amiga/00.png?v=5) |

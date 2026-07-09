@@ -6,4 +6,4 @@
 
 | Frame | CGA | EGA | Amiga |
 |------:|-----|-----|-------|
-| 00 | — | — | ![](images/gallery/platform-compare/assets/walls/intro/amiga/00.png) |
+| 00 | — | — | ![](images/gallery/platform-compare/assets/walls/intro/amiga/00.png?v=5) |
