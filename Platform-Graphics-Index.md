@@ -1,12 +1,12 @@
 # Platform graphics index
 
-Numbered slots side-by-side: **Amiga** (`.32` / `.anm`) vs **PC CGA** (`.4`) vs **PC EGA** (`.16`).
+Numbered slots side-by-side: **Amiga** (`.32` / `.anm`) vs **PC CGA** (`.4`) vs **PC EGA** (`.16`) vs **SNES**.
 
-Format: [PC DOS graphics](PC-DOS-Graphics-Formats) · [ANM/TV](ANM-TV-Format) · [Monster variants by name](Monster-Variants).
+Format: [PC DOS graphics](PC-DOS-Graphics-Formats) · [ANM/TV](ANM-TV-Format) · [SNES graphics](SNES-Graphics) · [Monster variants by name](Monster-Variants).
 
 ## Combat monsters
 
-[Picture ids 01–74](Platform-Monsters-01-74) — header slot index with CGA / EGA / `.anm` thumbs.
+[Picture ids 01–74](Platform-Monsters-01-74) — header slot index with CGA / EGA / `.anm` / SNES thumbs.
 
 ## Wall / sprite sheets
 
