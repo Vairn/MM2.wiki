@@ -1,22 +1,18 @@
----
-title: SNES graphics
----
-
 # SNES graphics gallery
 
 CHR sheets and composed scenes from the European SNES cartridge — decoded via
 `tools/export_snes_gfx.py` (RAW 4bpp tiles + BGR555 palettes, no on-cartridge
 decompressor).
 
-Format reference: [SNES graphics](/docs/reverse-engineering/snes-graphics).
+Format reference: [SNES graphics](SNES-Graphics).
 
 | Gallery | Description |
 |---------|-------------|
-| [Atlases](/docs/gallery/snes-atlases) | Contact-sheet previews |
-| [Wall faces](/docs/gallery/snes-walls) | Indoor/outdoor sheets + panel crops |
-| [Monsters](/docs/gallery/snes-monsters) | 77 combat portraits + frame strips |
-| [Titles](/docs/gallery/snes-titles) | Title and boot screens |
-| [Explore UI](/docs/gallery/snes-explore) | Field exploration overlays |
+| [Atlases](SNES-Atlases) | Contact-sheet previews |
+| [Wall faces](SNES-Walls) | Indoor/outdoor sheets + panel crops |
+| [Monsters](SNES-Monsters) | 77 combat portraits + frame strips |
+| [Titles](SNES-Titles) | Title and boot screens |
+| [Explore UI](SNES-Explore) | Field exploration overlays |
 
 ## Output layout
 
