@@ -62,10 +62,11 @@
 - [Spells and item use](Spells-and-Item-Use)
 
 #### Audio
-- [Audio, sounds, music](Audio-Sounds-Music)
-- [MM2 music format](MM2-Music-Format)
-- [Title/death audio paths](Audio-Title-Death-Paths)
-- [Known songs catalog](Known-Songs-Catalog)
+- [Amiga audio in exe](Amiga-Audio-In-Exe) ← **Paula / DATA / remake**
+- [Controls: Sounds / Walk Beep](Audio-Sounds-Music)
+- [MM2 music format](MM2-Music-Format) *(superseded)*
+- [Title/death audio paths](Audio-Title-Death-Paths) *(superseded)*
+- [Known songs catalog](Known-Songs-Catalog) *(superseded)*
 
 #### Game systems
 - [Town Services](Town-Services)

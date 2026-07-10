@@ -39,13 +39,6 @@ flowchart LR
 
 <div align="center"><sub><a href="Getting-Started">Getting Started</a> walks each of these paths.</sub></div>
 
-<br/>
-
-<table align="center"><tr>
-<td align="center" width="33%" valign="top"><a href="Monster-Sprites"><img src="images/gallery/monsters/01.gif" width="160" alt="Creepy Crawler"/></a><br/><sub><a href="Monster-Sprites">Creepy Crawler</a></sub></td>
-<td align="center" width="33%" valign="top"><a href="Map-Cartography"><img src="images/gallery/maps/overview-towns.png" width="160" alt="Town auto-maps"/></a><br/><sub><a href="Map-Cartography">Town auto-maps</a></sub></td>
-</tr></table>
-
 ---
 
 <table>
@@ -78,7 +71,7 @@ flowchart LR
 <li><a href="https://github.com/Vairn/MM2/wiki/Combat-Overview">Combat overview</a> · <a href="https://github.com/Vairn/MM2/wiki/Combat-System">full ASM trace</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Town-Services">Town services</a> — pub, temple, guild, training</li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Spell-Sources">Spell sources</a> — where every spell is obtained</li>
-<li><a href="https://github.com/Vairn/MM2/wiki/Audio-Sounds-Music">Audio / SFX / music</a> — <code>audio.device</code>, Controls menu</li>
+<li><a href="https://github.com/Vairn/MM2/wiki/Amiga-Audio-In-Exe">Amiga audio (Paula / DATA)</a> — 10 SFX + title theme · <a href="https://github.com/Vairn/MM2/wiki/Audio-Sounds-Music">Controls toggles</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/3D-View-and-Game-Screen">3D view &amp; collision</a> — wall pages, auto-map · <a href="https://github.com/Vairn/MM2/wiki/Exploration-Input-and-Options">exploration keys</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Events-by-Location">Events per map</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-Script-Opcodes">opcodes</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-Text-Rendering">text rendering</a> · <a href="https://github.com/Vairn/MM2/wiki/Event-to-String-Path">script → text</a></li>
 <li><a href="https://github.com/Vairn/MM2/wiki/Data-Hunk-mm2-data-00">Data hunk</a> — static <code>A4</code> tables · <a href="https://github.com/Vairn/MM2/wiki/Town-Services">town services</a></li>
@@ -151,7 +144,7 @@ flowchart LR
 > **New here?** Start with [Getting Started](Getting-Started) → [Overview](Overview) → [format inventory](dat-Files-and-Formats).
 > Editing data files? Jump to [MM2ED Editor](MM2ED-Editor).
 > Tracing combat or scripts? [Combat Overview](Combat-Overview) · [Combat System](Combat-System) · [Event Script Opcodes](Event-Script-Opcodes).
-> Audio? [Audio Sounds Music](Audio-Sounds-Music).
+> Audio? [Amiga Audio In Exe](Amiga-Audio-In-Exe) (Paula / remake) · [Controls](Audio-Sounds-Music).
 
 > [!IMPORTANT]
 > **Endianness** — MM2 `.dat` multibyte fields are **little-endian on disk**
@@ -167,7 +160,7 @@ flowchart LR
 | Edit `.dat` files | [MM2ED Editor](MM2ED-Editor) + sidebar *Data formats* |
 | Trace combat or scripts | [Combat Overview](Combat-Overview) · [Events by location](Events-by-Location) · [Event Script Opcodes](Event-Script-Opcodes) |
 | Town shops &amp; services | [Town Services](Town-Services) · [Spell Sources](Spell-Sources) · [Event to String Path](Event-to-String-Path) |
-| Audio / walk beep / SFX | [Audio Sounds Music](Audio-Sounds-Music) |
+| Audio / walk beep / SFX | [Amiga Audio In Exe](Amiga-Audio-In-Exe) · [Controls](Audio-Sounds-Music) |
 | Exe-embedded UI strings | [Embedded Exe Strings](Embedded-Exe-Strings) |
 | MM1 (DOS) maps &amp; art | [MM1 Overview](MM1-Overview) · [MAZEDATA](MM1-MAZEDATA-Format) · [MM1 map walker ↗](MM1-Map-Walker) |
 | Browse decoded art | [Gallery](Gallery) |

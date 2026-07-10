@@ -1,4 +1,0 @@
-# monsters.dat -> monster-variants
-monsters=256 skipped_empty=0
-amiga_gifs=256 cga_gifs=256 ega_gifs=256
-# naming: <Name>_{amiga,cga,ega}.{gif,png} + -sheet.png + -raw-sheet.png

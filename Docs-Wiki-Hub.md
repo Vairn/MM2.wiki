@@ -38,7 +38,7 @@ Source of truth: `EXTRACTED/docs/`, `EXTRACTED/mm2-ANALYSIS.md`, `tools/`, `edit
 | [`43-exploration-input-and-ingame-options.md`](Exploration-Input-and-Options) | **Exploration key dispatch `$1482`** — full key table, Options/Protect panels, Controls screen, char-sheet/cast entry |
 | [`04-party-and-session.md`](Party-and-Session) | New game, party copy, session restart |
 | [`05-open-questions.md`](Open-Questions) | Unknowns and next trace targets |
-| [`08-event-runtime.md`](Event-Runtime) | Event VM dispatch and collision triggers |
+| [`08-event-runtime.md`](Event-Runtime) | Event VM — **C++ `EventRuntime` is authoritative**; ASM map + scanner |
 | [`13-time-era-calendar.md`](Time-Era-Calendar) | In-game calendar, day/night, era |
 | [`14-game-state-struct.md`](Game-State-Struct) | `A4` field layout and party state |
 | [`49-data-hunk-mm2_data_00.md`](Data-Hunk-mm2-data-00) | **`mm2_data_00.bin` reference** — initialized `A4` data hunk + jump table, `file_offset==EA`, decoded static tables |
@@ -61,7 +61,7 @@ Source of truth: `EXTRACTED/docs/`, `EXTRACTED/mm2-ANALYSIS.md`, `tools/`, `edit
 | [`19-spells-and-item-use.md`](Spells-and-Item-Use) | `spells.dat` + item use-byte spell index |
 | [`21-map-dat-format.md`](map-dat-Format) | `map.dat` — 60 screens, visual + collision pages |
 | [`06-event-dat-format.md`](event-dat-Format) | `event.dat` — 71-location container format |
-| [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Script VM opcodes `0x00..0x32` |
+| [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Script VM opcodes `0x00..0x32` — **matched to `EventRuntime::dispatchOp`** |
 | [`45-event-graphics-opcodes.md`](Event-Graphics-Opcodes) | **Event VM sprite/sign ops** — `OP_0B`, Corak/Pegasus paths |
 | [`42-event-dsl-format.md`](Event-Script-DSL) | **`.mm2evt` script DSL** — `tools/mm2_event_lang/` decompile/patch/roundtrip |
 | [`16-monster-ability-format.md`](monsters-dat-Format) | `monsters.dat` — 256 × 26-byte records |
@@ -135,21 +135,23 @@ Remake: `game/src/TitleScreen.cpp` — **320×200**, `Mm2Font8x8.inc`, menu on *
 | **[`events/README.md`](Events-by-Location)** | **Index of all 71 locations** — triggers, scripts, strings per map |
 | [`40-events-by-location.md`](Events-By-Location-Hub) | Hub link into `events/` + format cross-refs |
 | [`06-event-dat-format.md`](event-dat-Format) | Location header, triplets, string banks |
-| [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Opcode argc, names, pseudo-code — **OP_2A/OP_19 found-item buffer** |
+| [`07-event-script-opcodes.md`](Event-Script-Opcodes) | Opcode argc/names — **source of truth: `game/src/events/EventRuntime.cpp`** |
 | [`42-event-dsl-format.md`](Event-Script-DSL) | `.mm2evt` readable script format + patch CLI |
-| [`08-event-runtime.md`](Event-Runtime) | Collision `0x80` → interpreter @ `0x172CA` |
+| [`08-event-runtime.md`](Event-Runtime) | Loader/scanner/VM — **C++ port map** + ASM `0x172CA` |
 | [`30-event-to-string-path.md`](Event-to-String-Path) | When scripts use `str.dat` vs exe text |
 | [`44-event-text-rendering.md`](Event-Text-Rendering) | **Pixel-exact event text** — draw thunks, window kernel, per-op dest rects, prompt loops |
 | [`37-mount-farview-class-quest-event.md`](Mount-Farview-Class-Quest) | Class quests + Juror turn-in (loc 34) |
 | [`36-class-quest-hp-bug.md`](Class-Quest-HP-Bug) | Class-quest reward HP bug @ `0x9D76` |
 | [`53-nordon-nordonna-quests.md`](Nordon-Nordonna-Quests) | **Nordon goblet** `0x0A` `(10,2)`, **Nordonna** `(1,2)`, **Feldecarb** `0x0E` `(15,15)` |
 
-**Remake port (2026-07):** town-service menus in `TownServiceMenu.cpp` +
-`PlayTownServiceUi.cpp`; wiki walker in `townServices.js`. Pub/temple intro y/n
-→ menu; blacksmith direct shop — [`28-town-services.md`](Town-Services) §1.4.3.
-**Arena Games (`OP_0E 0x08`, ticket items) and Feldecarb Fountain farthing-flick
-(`0x0A` @ Middlegate `(2,10)`) are unrelated** — see doc 28 §5.2.1. Most
-per-location scripts remain unported.
+**Remake port (2026-07):** event VM is implemented in
+`game/src/events/EventRuntime.cpp` (+ helpers) at ~99% ASM fidelity — treat that
+as the opcode/runtime source of truth; docs 07/08 were rewritten to match.
+Town-service menus in `TownServiceMenu.cpp` + `PlayTownServiceUi.cpp`; wiki
+walker in `townServices.js`. Pub/temple intro y/n → menu; blacksmith direct shop
+— [`28-town-services.md`](Town-Services) §1.4.3. **Arena Games
+(`OP_0E 0x08`, ticket items) and Feldecarb Fountain farthing-flick (`0x0E` @
+Middlegate `(2,10)`) are unrelated** — see doc 28 §5.2.1.
 
 ---
 
@@ -162,6 +164,8 @@ per-location scripts remain unported.
 | [`34-commerce-formulas.md`](Commerce-Formulas) | Training, healing, portals, bar, shop cycle |
 | [`34-commerce-and-world-services.md`](Commerce-World-Services) | Extended commerce / world services notes |
 | [`28-town-services.md`](Town-Services) | Inn, temple, guild, training, blacksmith — **OP_0E dispatch**, static tables, **PlayTownServiceUi** port status (§1.4.3 intro flow) |
+| [`56-event-system-remaining-gaps.md`](56-event-system-remaining-gaps.md) | Whole-event-system gap inventory (town services, VM, combat, Search, parity) |
+| [`57-user-help-trace-residuals.md`](57-user-help-trace-residuals.md) | **Playtest help** — in-game scenarios for remaining VM/event residuals (respawn, darkness, Rest, Search, portals, HoS) |
 | [`31-spell-sources.md`](Spell-Sources) | Where each spell is obtained in-game |
 
 **Runtime codecs (C + Python, not `.dat` files)**
@@ -177,10 +181,11 @@ per-location scripts remain unported.
 
 | Doc | Description |
 |-----|-------------|
-| [`25-audio-sounds-music.md`](Audio-Sounds-Music) | Paula tones, Controls menu, walk beep |
-| [`25-mm2-music-format.md`](MM2-Music-Format) | In-game music blob format |
-| [`26-audio-callpaths-title-death-shared.md`](Audio-Title-Death-Paths) | Title music, death tone, shared backend |
-| [`27-mm2-known-songs-catalog.md`](Known-Songs-Catalog) | Song id catalog |
+| [`58-amiga-audio-in-exe.md`](Amiga-Audio-In-Exe) | **Current** — Paula wavetable; 10 DATA sequences + title; remake `mm2::audio` |
+| [`25-audio-sounds-music.md`](Audio-Sounds-Music) | Controls menu Sounds/Walk Beep (still useful) |
+| [`25-mm2-music-format.md`](MM2-Music-Format) | **Superseded / wrong** — mistook save-state + blits for music |
+| [`26-audio-callpaths-title-death-shared.md`](Audio-Title-Death-Paths) | **Superseded / wrong** — title “song” was graphics |
+| [`27-mm2-known-songs-catalog.md`](Known-Songs-Catalog) | **Superseded** — see doc 58 sequence table |
 
 ---
 

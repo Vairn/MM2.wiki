@@ -8,8 +8,8 @@ Each file lists tile triggers, bytecode segments, and string table entries.
 | Resource | Doc |
 |----------|-----|
 | `event.dat` container | [`06-event-dat-format.md`](event-dat-Format) |
-| Opcode reference | [`07-event-script-opcodes.md`](Event-Script-Opcodes) |
-| Runtime / collision `0x80` | [`08-event-runtime.md`](Event-Runtime) |
+| Opcode reference | [`07-event-script-opcodes.md`](Event-Script-Opcodes) — **C++ `dispatchOp` is authoritative** |
+| Runtime / collision `0x80` | [`08-event-runtime.md`](Event-Runtime) — **`EventRuntime` port map** |
 | 60 `map.dat` screens | [`21-map-dat-format.md`](map-dat-Format) |
 | Wiki hub (numbered) | [`40-events-by-location.md`](Events-By-Location-Hub) |
 | Class quests | [`37-mount-farview-class-quest-event.md`](Mount-Farview-Class-Quest) |

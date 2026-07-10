@@ -641,4 +641,6 @@ Run: `game/build/mm2.exe <datadir>`.
 |------|-----|
 | [Title Screen Animation](Title-Screen-Animation) | Overlay coords and peekers |
 | [Copy Protection](Copy-Protection) | Logo fade A4-$6476 table |
-| [Audio Title Death Paths](Audio-Title-Death-Paths) | Title music 0x12D |
+| [Amiga Audio In Exe](Amiga-Audio-In-Exe) | Title theme DATA stream |
+| [Audio Sounds Music](Audio-Sounds-Music) | Sounds / Walk Beep toggles |
+| [Title Screen Animation](Title-Screen-Animation) | Attract loop |
