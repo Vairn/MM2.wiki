@@ -39,6 +39,13 @@ flowchart LR
 
 <div align="center"><sub><a href="Getting-Started">Getting Started</a> walks each of these paths.</sub></div>
 
+<br/>
+
+<table align="center"><tr>
+<td align="center" width="33%" valign="top"><a href="Monster-Sprites"><img src="images/gallery/monsters/01.gif" width="160" alt="Creepy Crawler"/></a><br/><sub><a href="Monster-Sprites">Creepy Crawler</a></sub></td>
+<td align="center" width="33%" valign="top"><a href="Map-Cartography"><img src="images/gallery/maps/overview-towns.png" width="160" alt="Town auto-maps"/></a><br/><sub><a href="Map-Cartography">Town auto-maps</a></sub></td>
+</tr></table>
+
 ---
 
 <table>
