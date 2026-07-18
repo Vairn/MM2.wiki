@@ -52,10 +52,14 @@
     <p>
       Numbered slots side-by-side: <strong>Amiga</strong> (planar <code>.32</code> / combat <code>.anm</code>)
       vs <strong>PC CGA</strong> (<code>.4</code>) vs <strong>PC EGA</strong> (<code>.16</code>)
-      vs <strong>SNES</strong> (table <code>$14:8060</code>).
+      vs <strong>SNES</strong> (table <code>$14:8060</code>)
+      vs <strong>Mac Color</strong> (LZpp) vs <strong>Mac B&amp;W</strong> (¶PPT / <code>%B6PPT</code>).
       Monster picture id <strong>N</strong> uses header entry <code>N−1</code> in <code>MONSTERS.*</code>
       and SNES sprite <code>monster_&#123;N−1&#125;.png</code>.
       Wall sheets share the same stem (<code>TOWN</code> ↔ <code>town.32</code>); frame counts may differ by port.
+      Mac thumbs are frame&nbsp;0; full cel strips live under
+      <code>EXTRACTED/MAC/.../atlases/{color,bw}_monsters/</code>.
+      BW view-env CBMP pieces are separate (<code>BW_ART/view_env/</code>).
     </p>
   </header>
   <nav class="toc"><a href="#monsters">Monsters 01–74</a> <a href="#wall-sky">SKY</a> <a href="#wall-townf">TOWNF</a> <a href="#wall-town">TOWN</a> <a href="#wall-townb">TOWNB</a> <a href="#wall-townt">TOWNT</a> <a href="#wall-castlef">CASTLEF</a> <a href="#wall-castle">CASTLE</a> <a href="#wall-castleb">CASTLEB</a> <a href="#wall-castlet">CASTLET</a> <a href="#wall-cavef">CAVEF</a> <a href="#wall-cave">CAVE</a> <a href="#wall-caveb">CAVEB</a> <a href="#wall-cavet">CAVET</a> <a href="#wall-outf">OUTF</a> <a href="#wall-outb">OUTB</a> <a href="#wall-outdoor1">OUTDOOR1</a> <a href="#wall-outdoor2">OUTDOOR2</a> <a href="#wall-outdoor3">OUTDOOR3</a> <a href="#wall-desert">DESERT</a> <a href="#wall-ocean">OCEAN</a> <a href="#wall-tundra">TUNDRA</a> <a href="#wall-swamp">SWAMP</a> <a href="#wall-throw">THROW</a> <a href="#wall-master">MASTER</a> <a href="#wall-endgame">ENDGAME</a> <a href="#wall-book">BOOK</a> <a href="#wall-nwcp">NWCP</a> <a href="#wall-intro">INTRO</a> <a href="#wall-introclips">INTROCLIPS</a></nav>
@@ -101,6 +105,7 @@
         Orange: named monster uses this id but no PC thumb decodes.
         <code>NN.anm</code> is Amiga combat art (same index when ported).
         SNES CHR is assembled from table <code>$14:8060</code> (index <code>N−1</code>).
+        Mac Color = LZpp frame&nbsp;0; Mac B&amp;W = Data/BW ¶PPT frame&nbsp;0 (Sqnc/FRMS ground truth for cel counts).
       </p>
       <table>
         <thead>
@@ -114,6 +119,8 @@
             <th>thumb</th>
             <th>Amiga .anm</th>
             <th>SNES</th>
+            <th>Mac Color</th>
+            <th>Mac BW</th>
             <th>notes</th>
           </tr>
         </thead>
@@ -129,7 +136,9 @@
           <td class="thumb"><a href="assets/monsters/ega/01.png" target="_blank" class=""><img src="assets/monsters/ega/01.png" alt="EGA 01" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/01.png" target="_blank" class=""><img src="assets/monsters/anm/01.png" alt="ANM 01" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/01.png" target="_blank" class=""><img src="assets/monsters/snes/01.png" alt="SNES 01" loading="lazy"></a></td>
-          <td class="meta">01.anm<br>idx 00</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/01.png" target="_blank" class=""><img src="assets/monsters/mac_color/01.png" alt="Mac Color 01" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/01.png" target="_blank" class=""><img src="assets/monsters/mac_bw/01.png" alt="Mac BW 01" loading="lazy"></a></td>
+          <td class="meta">01.anm<br>idx 00<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">02</td>
@@ -141,7 +150,9 @@
           <td class="thumb"><a href="assets/monsters/ega/02.png" target="_blank" class=""><img src="assets/monsters/ega/02.png" alt="EGA 02" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/02.png" target="_blank" class=""><img src="assets/monsters/anm/02.png" alt="ANM 02" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/02.png" target="_blank" class=""><img src="assets/monsters/snes/02.png" alt="SNES 02" loading="lazy"></a></td>
-          <td class="meta">02.anm<br>idx 01</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/02.png" target="_blank" class=""><img src="assets/monsters/mac_color/02.png" alt="Mac Color 02" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/02.png" target="_blank" class=""><img src="assets/monsters/mac_bw/02.png" alt="Mac BW 02" loading="lazy"></a></td>
+          <td class="meta">02.anm<br>idx 01<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">03</td>
@@ -153,7 +164,9 @@
           <td class="thumb"><a href="assets/monsters/ega/03.png" target="_blank" class=""><img src="assets/monsters/ega/03.png" alt="EGA 03" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/03.png" target="_blank" class=""><img src="assets/monsters/anm/03.png" alt="ANM 03" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/03.png" target="_blank" class=""><img src="assets/monsters/snes/03.png" alt="SNES 03" loading="lazy"></a></td>
-          <td class="meta">03.anm<br>idx 02</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/03.png" target="_blank" class=""><img src="assets/monsters/mac_color/03.png" alt="Mac Color 03" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/03.png" target="_blank" class=""><img src="assets/monsters/mac_bw/03.png" alt="Mac BW 03" loading="lazy"></a></td>
+          <td class="meta">03.anm<br>idx 02<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">04</td>
@@ -165,7 +178,9 @@
           <td class="thumb"><a href="assets/monsters/ega/04.png" target="_blank" class=""><img src="assets/monsters/ega/04.png" alt="EGA 04" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/04.png" target="_blank" class=""><img src="assets/monsters/anm/04.png" alt="ANM 04" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/04.png" target="_blank" class=""><img src="assets/monsters/snes/04.png" alt="SNES 04" loading="lazy"></a></td>
-          <td class="meta">04.anm<br>idx 03</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/04.png" target="_blank" class=""><img src="assets/monsters/mac_color/04.png" alt="Mac Color 04" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/04.png" target="_blank" class=""><img src="assets/monsters/mac_bw/04.png" alt="Mac BW 04" loading="lazy"></a></td>
+          <td class="meta">04.anm<br>idx 03<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">05</td>
@@ -177,7 +192,9 @@
           <td class="thumb"><a href="assets/monsters/ega/05.png" target="_blank" class=""><img src="assets/monsters/ega/05.png" alt="EGA 05" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/05.png" target="_blank" class=""><img src="assets/monsters/anm/05.png" alt="ANM 05" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/05.png" target="_blank" class=""><img src="assets/monsters/snes/05.png" alt="SNES 05" loading="lazy"></a></td>
-          <td class="meta">05.anm<br>idx 04</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/05.png" target="_blank" class=""><img src="assets/monsters/mac_color/05.png" alt="Mac Color 05" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/05.png" target="_blank" class=""><img src="assets/monsters/mac_bw/05.png" alt="Mac BW 05" loading="lazy"></a></td>
+          <td class="meta">05.anm<br>idx 04<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">06</td>
@@ -189,7 +206,9 @@
           <td class="thumb"><a href="assets/monsters/ega/06.png" target="_blank" class=""><img src="assets/monsters/ega/06.png" alt="EGA 06" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/06.png" target="_blank" class=""><img src="assets/monsters/anm/06.png" alt="ANM 06" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/06.png" target="_blank" class=""><img src="assets/monsters/snes/06.png" alt="SNES 06" loading="lazy"></a></td>
-          <td class="meta">06.anm<br>idx 05</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/06.png" target="_blank" class=""><img src="assets/monsters/mac_color/06.png" alt="Mac Color 06" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/06.png" target="_blank" class=""><img src="assets/monsters/mac_bw/06.png" alt="Mac BW 06" loading="lazy"></a></td>
+          <td class="meta">06.anm<br>idx 05<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">07</td>
@@ -201,7 +220,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/07.png" target="_blank" class=""><img src="assets/monsters/anm/07.png" alt="ANM 07" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/07.png" target="_blank" class=""><img src="assets/monsters/snes/07.png" alt="SNES 07" loading="lazy"></a></td>
-          <td class="meta">07.anm<br>idx 06</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/07.png" target="_blank" class=""><img src="assets/monsters/mac_color/07.png" alt="Mac Color 07" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/07.png" target="_blank" class=""><img src="assets/monsters/mac_bw/07.png" alt="Mac BW 07" loading="lazy"></a></td>
+          <td class="meta">07.anm<br>idx 06<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">08</td>
@@ -213,7 +234,9 @@
           <td class="thumb"><a href="assets/monsters/ega/08.png" target="_blank" class=""><img src="assets/monsters/ega/08.png" alt="EGA 08" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/08.png" target="_blank" class=""><img src="assets/monsters/anm/08.png" alt="ANM 08" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/08.png" target="_blank" class=""><img src="assets/monsters/snes/08.png" alt="SNES 08" loading="lazy"></a></td>
-          <td class="meta">08.anm<br>idx 07</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/08.png" target="_blank" class=""><img src="assets/monsters/mac_color/08.png" alt="Mac Color 08" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/08.png" target="_blank" class=""><img src="assets/monsters/mac_bw/08.png" alt="Mac BW 08" loading="lazy"></a></td>
+          <td class="meta">08.anm<br>idx 07<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">09</td>
@@ -225,7 +248,9 @@
           <td class="thumb"><a href="assets/monsters/ega/09.png" target="_blank" class=""><img src="assets/monsters/ega/09.png" alt="EGA 09" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/09.png" target="_blank" class=""><img src="assets/monsters/anm/09.png" alt="ANM 09" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/09.png" target="_blank" class=""><img src="assets/monsters/snes/09.png" alt="SNES 09" loading="lazy"></a></td>
-          <td class="meta">09.anm<br>idx 08</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/09.png" target="_blank" class=""><img src="assets/monsters/mac_color/09.png" alt="Mac Color 09" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/09.png" target="_blank" class=""><img src="assets/monsters/mac_bw/09.png" alt="Mac BW 09" loading="lazy"></a></td>
+          <td class="meta">09.anm<br>idx 08<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">10</td>
@@ -237,7 +262,9 @@
           <td class="thumb"><a href="assets/monsters/ega/10.png" target="_blank" class=""><img src="assets/monsters/ega/10.png" alt="EGA 10" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/10.png" target="_blank" class=""><img src="assets/monsters/anm/10.png" alt="ANM 10" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/10.png" target="_blank" class=""><img src="assets/monsters/snes/10.png" alt="SNES 10" loading="lazy"></a></td>
-          <td class="meta">10.anm<br>idx 09</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/10.png" target="_blank" class=""><img src="assets/monsters/mac_color/10.png" alt="Mac Color 10" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/10.png" target="_blank" class=""><img src="assets/monsters/mac_bw/10.png" alt="Mac BW 10" loading="lazy"></a></td>
+          <td class="meta">10.anm<br>idx 09<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">11</td>
@@ -249,7 +276,9 @@
           <td class="thumb"><a href="assets/monsters/ega/11.png" target="_blank" class=""><img src="assets/monsters/ega/11.png" alt="EGA 11" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/11.png" target="_blank" class=""><img src="assets/monsters/anm/11.png" alt="ANM 11" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/11.png" target="_blank" class=""><img src="assets/monsters/snes/11.png" alt="SNES 11" loading="lazy"></a></td>
-          <td class="meta">11.anm<br>idx 10</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/11.png" target="_blank" class=""><img src="assets/monsters/mac_color/11.png" alt="Mac Color 11" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/11.png" target="_blank" class=""><img src="assets/monsters/mac_bw/11.png" alt="Mac BW 11" loading="lazy"></a></td>
+          <td class="meta">11.anm<br>idx 10<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">12</td>
@@ -261,7 +290,9 @@
           <td class="thumb"><a href="assets/monsters/ega/12.png" target="_blank" class=""><img src="assets/monsters/ega/12.png" alt="EGA 12" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/12.png" target="_blank" class=""><img src="assets/monsters/anm/12.png" alt="ANM 12" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/12.png" target="_blank" class=""><img src="assets/monsters/snes/12.png" alt="SNES 12" loading="lazy"></a></td>
-          <td class="meta">12.anm<br>idx 11</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/12.png" target="_blank" class=""><img src="assets/monsters/mac_color/12.png" alt="Mac Color 12" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/12.png" target="_blank" class=""><img src="assets/monsters/mac_bw/12.png" alt="Mac BW 12" loading="lazy"></a></td>
+          <td class="meta">12.anm<br>idx 11<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">13</td>
@@ -273,7 +304,9 @@
           <td class="thumb"><a href="assets/monsters/ega/13.png" target="_blank" class=""><img src="assets/monsters/ega/13.png" alt="EGA 13" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/13.png" target="_blank" class=""><img src="assets/monsters/anm/13.png" alt="ANM 13" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/13.png" target="_blank" class=""><img src="assets/monsters/snes/13.png" alt="SNES 13" loading="lazy"></a></td>
-          <td class="meta">13.anm<br>idx 12</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/13.png" target="_blank" class=""><img src="assets/monsters/mac_color/13.png" alt="Mac Color 13" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/13.png" target="_blank" class=""><img src="assets/monsters/mac_bw/13.png" alt="Mac BW 13" loading="lazy"></a></td>
+          <td class="meta">13.anm<br>idx 12<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">14</td>
@@ -285,7 +318,9 @@
           <td class="thumb"><a href="assets/monsters/ega/14.png" target="_blank" class=""><img src="assets/monsters/ega/14.png" alt="EGA 14" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/14.png" target="_blank" class=""><img src="assets/monsters/anm/14.png" alt="ANM 14" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/14.png" target="_blank" class=""><img src="assets/monsters/snes/14.png" alt="SNES 14" loading="lazy"></a></td>
-          <td class="meta">14.anm<br>idx 13</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/14.png" target="_blank" class=""><img src="assets/monsters/mac_color/14.png" alt="Mac Color 14" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/14.png" target="_blank" class=""><img src="assets/monsters/mac_bw/14.png" alt="Mac BW 14" loading="lazy"></a></td>
+          <td class="meta">14.anm<br>idx 13<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">15</td>
@@ -297,7 +332,9 @@
           <td class="thumb"><a href="assets/monsters/ega/15.png" target="_blank" class=""><img src="assets/monsters/ega/15.png" alt="EGA 15" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/15.png" target="_blank" class=""><img src="assets/monsters/anm/15.png" alt="ANM 15" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/15.png" target="_blank" class=""><img src="assets/monsters/snes/15.png" alt="SNES 15" loading="lazy"></a></td>
-          <td class="meta">15.anm<br>idx 14</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/15.png" target="_blank" class=""><img src="assets/monsters/mac_color/15.png" alt="Mac Color 15" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/15.png" target="_blank" class=""><img src="assets/monsters/mac_bw/15.png" alt="Mac BW 15" loading="lazy"></a></td>
+          <td class="meta">15.anm<br>idx 14<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">16</td>
@@ -309,7 +346,9 @@
           <td class="thumb"><a href="assets/monsters/ega/16.png" target="_blank" class=""><img src="assets/monsters/ega/16.png" alt="EGA 16" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/16.png" target="_blank" class=""><img src="assets/monsters/anm/16.png" alt="ANM 16" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/16.png" target="_blank" class=""><img src="assets/monsters/snes/16.png" alt="SNES 16" loading="lazy"></a></td>
-          <td class="meta">16.anm<br>idx 15</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/16.png" target="_blank" class=""><img src="assets/monsters/mac_color/16.png" alt="Mac Color 16" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/16.png" target="_blank" class=""><img src="assets/monsters/mac_bw/16.png" alt="Mac BW 16" loading="lazy"></a></td>
+          <td class="meta">16.anm<br>idx 15<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">17</td>
@@ -321,7 +360,9 @@
           <td class="thumb"><a href="assets/monsters/ega/17.png" target="_blank" class=""><img src="assets/monsters/ega/17.png" alt="EGA 17" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/17.png" target="_blank" class=""><img src="assets/monsters/anm/17.png" alt="ANM 17" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/17.png" target="_blank" class=""><img src="assets/monsters/snes/17.png" alt="SNES 17" loading="lazy"></a></td>
-          <td class="meta">17.anm<br>idx 16</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/17.png" target="_blank" class=""><img src="assets/monsters/mac_color/17.png" alt="Mac Color 17" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/17.png" target="_blank" class=""><img src="assets/monsters/mac_bw/17.png" alt="Mac BW 17" loading="lazy"></a></td>
+          <td class="meta">17.anm<br>idx 16<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">18</td>
@@ -333,7 +374,9 @@
           <td class="thumb"><a href="assets/monsters/ega/18.png" target="_blank" class=""><img src="assets/monsters/ega/18.png" alt="EGA 18" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/18.png" target="_blank" class=""><img src="assets/monsters/anm/18.png" alt="ANM 18" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/18.png" target="_blank" class=""><img src="assets/monsters/snes/18.png" alt="SNES 18" loading="lazy"></a></td>
-          <td class="meta">18.anm<br>idx 17</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/18.png" target="_blank" class=""><img src="assets/monsters/mac_color/18.png" alt="Mac Color 18" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/18.png" target="_blank" class=""><img src="assets/monsters/mac_bw/18.png" alt="Mac BW 18" loading="lazy"></a></td>
+          <td class="meta">18.anm<br>idx 17<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">19</td>
@@ -345,7 +388,9 @@
           <td class="thumb"><a href="assets/monsters/ega/19.png" target="_blank" class=""><img src="assets/monsters/ega/19.png" alt="EGA 19" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/19.png" target="_blank" class=""><img src="assets/monsters/anm/19.png" alt="ANM 19" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/19.png" target="_blank" class=""><img src="assets/monsters/snes/19.png" alt="SNES 19" loading="lazy"></a></td>
-          <td class="meta">19.anm<br>idx 18</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/19.png" target="_blank" class=""><img src="assets/monsters/mac_color/19.png" alt="Mac Color 19" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/19.png" target="_blank" class=""><img src="assets/monsters/mac_bw/19.png" alt="Mac BW 19" loading="lazy"></a></td>
+          <td class="meta">19.anm<br>idx 18<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">20</td>
@@ -357,7 +402,9 @@
           <td class="thumb"><a href="assets/monsters/ega/20.png" target="_blank" class=""><img src="assets/monsters/ega/20.png" alt="EGA 20" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/20.png" target="_blank" class=""><img src="assets/monsters/anm/20.png" alt="ANM 20" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/20.png" target="_blank" class=""><img src="assets/monsters/snes/20.png" alt="SNES 20" loading="lazy"></a></td>
-          <td class="meta">20.anm<br>idx 19</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/20.png" target="_blank" class=""><img src="assets/monsters/mac_color/20.png" alt="Mac Color 20" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/20.png" target="_blank" class=""><img src="assets/monsters/mac_bw/20.png" alt="Mac BW 20" loading="lazy"></a></td>
+          <td class="meta">20.anm<br>idx 19<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">21</td>
@@ -369,7 +416,9 @@
           <td class="thumb"><a href="assets/monsters/ega/21.png" target="_blank" class=""><img src="assets/monsters/ega/21.png" alt="EGA 21" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/21.png" target="_blank" class=""><img src="assets/monsters/anm/21.png" alt="ANM 21" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/21.png" target="_blank" class=""><img src="assets/monsters/snes/21.png" alt="SNES 21" loading="lazy"></a></td>
-          <td class="meta">21.anm<br>idx 20</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/21.png" target="_blank" class=""><img src="assets/monsters/mac_color/21.png" alt="Mac Color 21" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/21.png" target="_blank" class=""><img src="assets/monsters/mac_bw/21.png" alt="Mac BW 21" loading="lazy"></a></td>
+          <td class="meta">21.anm<br>idx 20<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">22</td>
@@ -381,7 +430,9 @@
           <td class="thumb"><a href="assets/monsters/ega/22.png" target="_blank" class=""><img src="assets/monsters/ega/22.png" alt="EGA 22" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/22.png" target="_blank" class=""><img src="assets/monsters/anm/22.png" alt="ANM 22" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/22.png" target="_blank" class=""><img src="assets/monsters/snes/22.png" alt="SNES 22" loading="lazy"></a></td>
-          <td class="meta">22.anm<br>idx 21</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/22.png" target="_blank" class=""><img src="assets/monsters/mac_color/22.png" alt="Mac Color 22" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/22.png" target="_blank" class=""><img src="assets/monsters/mac_bw/22.png" alt="Mac BW 22" loading="lazy"></a></td>
+          <td class="meta">22.anm<br>idx 21<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">23</td>
@@ -393,7 +444,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/23.png" target="_blank" class=""><img src="assets/monsters/anm/23.png" alt="ANM 23" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/23.png" target="_blank" class=""><img src="assets/monsters/snes/23.png" alt="SNES 23" loading="lazy"></a></td>
-          <td class="meta">23.anm<br>idx 22</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/23.png" target="_blank" class=""><img src="assets/monsters/mac_color/23.png" alt="Mac Color 23" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/23.png" target="_blank" class=""><img src="assets/monsters/mac_bw/23.png" alt="Mac BW 23" loading="lazy"></a></td>
+          <td class="meta">23.anm<br>idx 22<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">24</td>
@@ -405,7 +458,9 @@
           <td class="thumb"><a href="assets/monsters/ega/24.png" target="_blank" class=""><img src="assets/monsters/ega/24.png" alt="EGA 24" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/24.png" target="_blank" class=""><img src="assets/monsters/anm/24.png" alt="ANM 24" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/24.png" target="_blank" class=""><img src="assets/monsters/snes/24.png" alt="SNES 24" loading="lazy"></a></td>
-          <td class="meta">24.anm<br>idx 23</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/24.png" target="_blank" class=""><img src="assets/monsters/mac_color/24.png" alt="Mac Color 24" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/24.png" target="_blank" class=""><img src="assets/monsters/mac_bw/24.png" alt="Mac BW 24" loading="lazy"></a></td>
+          <td class="meta">24.anm<br>idx 23<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">25</td>
@@ -417,7 +472,9 @@
           <td class="thumb"><a href="assets/monsters/ega/25.png" target="_blank" class=""><img src="assets/monsters/ega/25.png" alt="EGA 25" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/25.png" target="_blank" class=""><img src="assets/monsters/anm/25.png" alt="ANM 25" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/25.png" target="_blank" class=""><img src="assets/monsters/snes/25.png" alt="SNES 25" loading="lazy"></a></td>
-          <td class="meta">25.anm<br>idx 24</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/25.png" target="_blank" class=""><img src="assets/monsters/mac_color/25.png" alt="Mac Color 25" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/25.png" target="_blank" class=""><img src="assets/monsters/mac_bw/25.png" alt="Mac BW 25" loading="lazy"></a></td>
+          <td class="meta">25.anm<br>idx 24<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">26</td>
@@ -429,7 +486,9 @@
           <td class="thumb"><a href="assets/monsters/ega/26.png" target="_blank" class=""><img src="assets/monsters/ega/26.png" alt="EGA 26" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/26.png" target="_blank" class=""><img src="assets/monsters/anm/26.png" alt="ANM 26" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/26.png" target="_blank" class=""><img src="assets/monsters/snes/26.png" alt="SNES 26" loading="lazy"></a></td>
-          <td class="meta">26.anm<br>idx 25</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/26.png" target="_blank" class=""><img src="assets/monsters/mac_color/26.png" alt="Mac Color 26" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/26.png" target="_blank" class=""><img src="assets/monsters/mac_bw/26.png" alt="Mac BW 26" loading="lazy"></a></td>
+          <td class="meta">26.anm<br>idx 25<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">27</td>
@@ -441,7 +500,9 @@
           <td class="thumb"><a href="assets/monsters/ega/27.png" target="_blank" class=""><img src="assets/monsters/ega/27.png" alt="EGA 27" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/27.png" target="_blank" class=""><img src="assets/monsters/anm/27.png" alt="ANM 27" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/27.png" target="_blank" class=""><img src="assets/monsters/snes/27.png" alt="SNES 27" loading="lazy"></a></td>
-          <td class="meta">27.anm<br>idx 26</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/27.png" target="_blank" class=""><img src="assets/monsters/mac_color/27.png" alt="Mac Color 27" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/27.png" target="_blank" class=""><img src="assets/monsters/mac_bw/27.png" alt="Mac BW 27" loading="lazy"></a></td>
+          <td class="meta">27.anm<br>idx 26<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">28</td>
@@ -453,7 +514,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/28.png" target="_blank" class=""><img src="assets/monsters/anm/28.png" alt="ANM 28" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/28.png" target="_blank" class=""><img src="assets/monsters/snes/28.png" alt="SNES 28" loading="lazy"></a></td>
-          <td class="meta">28.anm<br>idx 27</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/28.png" target="_blank" class=""><img src="assets/monsters/mac_color/28.png" alt="Mac Color 28" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/28.png" target="_blank" class=""><img src="assets/monsters/mac_bw/28.png" alt="Mac BW 28" loading="lazy"></a></td>
+          <td class="meta">28.anm<br>idx 27<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">29</td>
@@ -465,7 +528,9 @@
           <td class="thumb"><a href="assets/monsters/ega/29.png" target="_blank" class=""><img src="assets/monsters/ega/29.png" alt="EGA 29" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/29.png" target="_blank" class=""><img src="assets/monsters/anm/29.png" alt="ANM 29" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/29.png" target="_blank" class=""><img src="assets/monsters/snes/29.png" alt="SNES 29" loading="lazy"></a></td>
-          <td class="meta">29.anm<br>idx 28</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/29.png" target="_blank" class=""><img src="assets/monsters/mac_color/29.png" alt="Mac Color 29" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/29.png" target="_blank" class=""><img src="assets/monsters/mac_bw/29.png" alt="Mac BW 29" loading="lazy"></a></td>
+          <td class="meta">29.anm<br>idx 28<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">30</td>
@@ -477,7 +542,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/30.png" target="_blank" class=""><img src="assets/monsters/anm/30.png" alt="ANM 30" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/30.png" target="_blank" class=""><img src="assets/monsters/snes/30.png" alt="SNES 30" loading="lazy"></a></td>
-          <td class="meta">30.anm<br>idx 29</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/30.png" target="_blank" class=""><img src="assets/monsters/mac_color/30.png" alt="Mac Color 30" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/30.png" target="_blank" class=""><img src="assets/monsters/mac_bw/30.png" alt="Mac BW 30" loading="lazy"></a></td>
+          <td class="meta">30.anm<br>idx 29<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">31</td>
@@ -489,7 +556,9 @@
           <td class="thumb"><a href="assets/monsters/ega/31.png" target="_blank" class=""><img src="assets/monsters/ega/31.png" alt="EGA 31" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/31.png" target="_blank" class=""><img src="assets/monsters/anm/31.png" alt="ANM 31" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/31.png" target="_blank" class=""><img src="assets/monsters/snes/31.png" alt="SNES 31" loading="lazy"></a></td>
-          <td class="meta">31.anm<br>idx 30</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/31.png" target="_blank" class=""><img src="assets/monsters/mac_color/31.png" alt="Mac Color 31" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/31.png" target="_blank" class=""><img src="assets/monsters/mac_bw/31.png" alt="Mac BW 31" loading="lazy"></a></td>
+          <td class="meta">31.anm<br>idx 30<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">32</td>
@@ -501,7 +570,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/32.png" target="_blank" class=""><img src="assets/monsters/anm/32.png" alt="ANM 32" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/32.png" target="_blank" class=""><img src="assets/monsters/snes/32.png" alt="SNES 32" loading="lazy"></a></td>
-          <td class="meta">32.anm<br>idx 31</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/32.png" target="_blank" class=""><img src="assets/monsters/mac_color/32.png" alt="Mac Color 32" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/32.png" target="_blank" class=""><img src="assets/monsters/mac_bw/32.png" alt="Mac BW 32" loading="lazy"></a></td>
+          <td class="meta">32.anm<br>idx 31<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">33</td>
@@ -513,7 +584,9 @@
           <td class="thumb"><a href="assets/monsters/ega/33.png" target="_blank" class=""><img src="assets/monsters/ega/33.png" alt="EGA 33" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/33.png" target="_blank" class=""><img src="assets/monsters/anm/33.png" alt="ANM 33" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/33.png" target="_blank" class=""><img src="assets/monsters/snes/33.png" alt="SNES 33" loading="lazy"></a></td>
-          <td class="meta">33.anm<br>idx 32</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/33.png" target="_blank" class=""><img src="assets/monsters/mac_color/33.png" alt="Mac Color 33" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/33.png" target="_blank" class=""><img src="assets/monsters/mac_bw/33.png" alt="Mac BW 33" loading="lazy"></a></td>
+          <td class="meta">33.anm<br>idx 32<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">34</td>
@@ -525,7 +598,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/34.png" target="_blank" class=""><img src="assets/monsters/anm/34.png" alt="ANM 34" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/34.png" target="_blank" class=""><img src="assets/monsters/snes/34.png" alt="SNES 34" loading="lazy"></a></td>
-          <td class="meta">34.anm<br>idx 33</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/34.png" target="_blank" class=""><img src="assets/monsters/mac_color/34.png" alt="Mac Color 34" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/34.png" target="_blank" class=""><img src="assets/monsters/mac_bw/34.png" alt="Mac BW 34" loading="lazy"></a></td>
+          <td class="meta">34.anm<br>idx 33<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">35</td>
@@ -537,7 +612,9 @@
           <td class="thumb"><a href="assets/monsters/ega/35.png" target="_blank" class=""><img src="assets/monsters/ega/35.png" alt="EGA 35" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/35.png" target="_blank" class=""><img src="assets/monsters/anm/35.png" alt="ANM 35" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/35.png" target="_blank" class=""><img src="assets/monsters/snes/35.png" alt="SNES 35" loading="lazy"></a></td>
-          <td class="meta">35.anm<br>idx 34</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/35.png" target="_blank" class=""><img src="assets/monsters/mac_color/35.png" alt="Mac Color 35" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/35.png" target="_blank" class=""><img src="assets/monsters/mac_bw/35.png" alt="Mac BW 35" loading="lazy"></a></td>
+          <td class="meta">35.anm<br>idx 34<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">36</td>
@@ -549,7 +626,9 @@
           <td class="thumb"><a href="assets/monsters/ega/36.png" target="_blank" class=""><img src="assets/monsters/ega/36.png" alt="EGA 36" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/36.png" target="_blank" class=""><img src="assets/monsters/anm/36.png" alt="ANM 36" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/36.png" target="_blank" class=""><img src="assets/monsters/snes/36.png" alt="SNES 36" loading="lazy"></a></td>
-          <td class="meta">36.anm<br>idx 35</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/36.png" target="_blank" class=""><img src="assets/monsters/mac_color/36.png" alt="Mac Color 36" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/36.png" target="_blank" class=""><img src="assets/monsters/mac_bw/36.png" alt="Mac BW 36" loading="lazy"></a></td>
+          <td class="meta">36.anm<br>idx 35<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">37</td>
@@ -561,7 +640,9 @@
           <td class="thumb"><a href="assets/monsters/ega/37.png" target="_blank" class=""><img src="assets/monsters/ega/37.png" alt="EGA 37" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/37.png" target="_blank" class=""><img src="assets/monsters/anm/37.png" alt="ANM 37" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/37.png" target="_blank" class=""><img src="assets/monsters/snes/37.png" alt="SNES 37" loading="lazy"></a></td>
-          <td class="meta">37.anm<br>idx 36</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/37.png" target="_blank" class=""><img src="assets/monsters/mac_color/37.png" alt="Mac Color 37" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/37.png" target="_blank" class=""><img src="assets/monsters/mac_bw/37.png" alt="Mac BW 37" loading="lazy"></a></td>
+          <td class="meta">37.anm<br>idx 36<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">38</td>
@@ -573,7 +654,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/38.png" target="_blank" class=""><img src="assets/monsters/anm/38.png" alt="ANM 38" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/38.png" target="_blank" class=""><img src="assets/monsters/snes/38.png" alt="SNES 38" loading="lazy"></a></td>
-          <td class="meta">38.anm<br>idx 37</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/38.png" target="_blank" class=""><img src="assets/monsters/mac_color/38.png" alt="Mac Color 38" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/38.png" target="_blank" class=""><img src="assets/monsters/mac_bw/38.png" alt="Mac BW 38" loading="lazy"></a></td>
+          <td class="meta">38.anm<br>idx 37<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">39</td>
@@ -585,7 +668,9 @@
           <td class="thumb"><a href="assets/monsters/ega/39.png" target="_blank" class=""><img src="assets/monsters/ega/39.png" alt="EGA 39" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/39.png" target="_blank" class=""><img src="assets/monsters/anm/39.png" alt="ANM 39" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/39.png" target="_blank" class=""><img src="assets/monsters/snes/39.png" alt="SNES 39" loading="lazy"></a></td>
-          <td class="meta">39.anm<br>idx 38</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/39.png" target="_blank" class=""><img src="assets/monsters/mac_color/39.png" alt="Mac Color 39" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/39.png" target="_blank" class=""><img src="assets/monsters/mac_bw/39.png" alt="Mac BW 39" loading="lazy"></a></td>
+          <td class="meta">39.anm<br>idx 38<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">40</td>
@@ -597,7 +682,9 @@
           <td class="thumb"><a href="assets/monsters/ega/40.png" target="_blank" class=""><img src="assets/monsters/ega/40.png" alt="EGA 40" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/40.png" target="_blank" class=""><img src="assets/monsters/anm/40.png" alt="ANM 40" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/40.png" target="_blank" class=""><img src="assets/monsters/snes/40.png" alt="SNES 40" loading="lazy"></a></td>
-          <td class="meta">40.anm<br>idx 39</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/40.png" target="_blank" class=""><img src="assets/monsters/mac_color/40.png" alt="Mac Color 40" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/40.png" target="_blank" class=""><img src="assets/monsters/mac_bw/40.png" alt="Mac BW 40" loading="lazy"></a></td>
+          <td class="meta">40.anm<br>idx 39<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">41</td>
@@ -609,7 +696,9 @@
           <td class="thumb"><a href="assets/monsters/ega/41.png" target="_blank" class=""><img src="assets/monsters/ega/41.png" alt="EGA 41" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/41.png" target="_blank" class=""><img src="assets/monsters/anm/41.png" alt="ANM 41" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/41.png" target="_blank" class=""><img src="assets/monsters/snes/41.png" alt="SNES 41" loading="lazy"></a></td>
-          <td class="meta">41.anm<br>idx 40</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/41.png" target="_blank" class=""><img src="assets/monsters/mac_color/41.png" alt="Mac Color 41" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/41.png" target="_blank" class=""><img src="assets/monsters/mac_bw/41.png" alt="Mac BW 41" loading="lazy"></a></td>
+          <td class="meta">41.anm<br>idx 40<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">42</td>
@@ -621,7 +710,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/42.png" target="_blank" class=""><img src="assets/monsters/anm/42.png" alt="ANM 42" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/42.png" target="_blank" class=""><img src="assets/monsters/snes/42.png" alt="SNES 42" loading="lazy"></a></td>
-          <td class="meta">42.anm<br>idx 41</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/42.png" target="_blank" class=""><img src="assets/monsters/mac_color/42.png" alt="Mac Color 42" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/42.png" target="_blank" class=""><img src="assets/monsters/mac_bw/42.png" alt="Mac BW 42" loading="lazy"></a></td>
+          <td class="meta">42.anm<br>idx 41<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">43</td>
@@ -633,7 +724,9 @@
           <td class="thumb"><a href="assets/monsters/ega/43.png" target="_blank" class=""><img src="assets/monsters/ega/43.png" alt="EGA 43" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/43.png" target="_blank" class=""><img src="assets/monsters/anm/43.png" alt="ANM 43" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/43.png" target="_blank" class=""><img src="assets/monsters/snes/43.png" alt="SNES 43" loading="lazy"></a></td>
-          <td class="meta">43.anm<br>idx 42</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/43.png" target="_blank" class=""><img src="assets/monsters/mac_color/43.png" alt="Mac Color 43" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/43.png" target="_blank" class=""><img src="assets/monsters/mac_bw/43.png" alt="Mac BW 43" loading="lazy"></a></td>
+          <td class="meta">43.anm<br>idx 42<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">44</td>
@@ -645,7 +738,9 @@
           <td class="thumb"><a href="assets/monsters/ega/44.png" target="_blank" class=""><img src="assets/monsters/ega/44.png" alt="EGA 44" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/44.png" target="_blank" class=""><img src="assets/monsters/anm/44.png" alt="ANM 44" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/44.png" target="_blank" class=""><img src="assets/monsters/snes/44.png" alt="SNES 44" loading="lazy"></a></td>
-          <td class="meta">44.anm<br>idx 43</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/44.png" target="_blank" class=""><img src="assets/monsters/mac_color/44.png" alt="Mac Color 44" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/44.png" target="_blank" class=""><img src="assets/monsters/mac_bw/44.png" alt="Mac BW 44" loading="lazy"></a></td>
+          <td class="meta">44.anm<br>idx 43<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">45</td>
@@ -657,7 +752,9 @@
           <td class="thumb"><a href="assets/monsters/ega/45.png" target="_blank" class=""><img src="assets/monsters/ega/45.png" alt="EGA 45" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/45.png" target="_blank" class=""><img src="assets/monsters/anm/45.png" alt="ANM 45" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/45.png" target="_blank" class=""><img src="assets/monsters/snes/45.png" alt="SNES 45" loading="lazy"></a></td>
-          <td class="meta">45.anm<br>idx 44</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/45.png" target="_blank" class=""><img src="assets/monsters/mac_color/45.png" alt="Mac Color 45" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/45.png" target="_blank" class=""><img src="assets/monsters/mac_bw/45.png" alt="Mac BW 45" loading="lazy"></a></td>
+          <td class="meta">45.anm<br>idx 44<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">46</td>
@@ -669,7 +766,9 @@
           <td class="thumb"><a href="assets/monsters/ega/46.png" target="_blank" class=""><img src="assets/monsters/ega/46.png" alt="EGA 46" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/46.png" target="_blank" class=""><img src="assets/monsters/anm/46.png" alt="ANM 46" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/46.png" target="_blank" class=""><img src="assets/monsters/snes/46.png" alt="SNES 46" loading="lazy"></a></td>
-          <td class="meta">46.anm<br>idx 45</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/46.png" target="_blank" class=""><img src="assets/monsters/mac_color/46.png" alt="Mac Color 46" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/46.png" target="_blank" class=""><img src="assets/monsters/mac_bw/46.png" alt="Mac BW 46" loading="lazy"></a></td>
+          <td class="meta">46.anm<br>idx 45<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">47</td>
@@ -681,7 +780,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/47.png" target="_blank" class=""><img src="assets/monsters/anm/47.png" alt="ANM 47" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/47.png" target="_blank" class=""><img src="assets/monsters/snes/47.png" alt="SNES 47" loading="lazy"></a></td>
-          <td class="meta">47.anm<br>idx 46</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/47.png" target="_blank" class=""><img src="assets/monsters/mac_color/47.png" alt="Mac Color 47" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/47.png" target="_blank" class=""><img src="assets/monsters/mac_bw/47.png" alt="Mac BW 47" loading="lazy"></a></td>
+          <td class="meta">47.anm<br>idx 46<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">48</td>
@@ -693,7 +794,9 @@
           <td class="thumb"><a href="assets/monsters/ega/48.png" target="_blank" class=""><img src="assets/monsters/ega/48.png" alt="EGA 48" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/48.png" target="_blank" class=""><img src="assets/monsters/anm/48.png" alt="ANM 48" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/48.png" target="_blank" class=""><img src="assets/monsters/snes/48.png" alt="SNES 48" loading="lazy"></a></td>
-          <td class="meta">48.anm<br>idx 47</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/48.png" target="_blank" class=""><img src="assets/monsters/mac_color/48.png" alt="Mac Color 48" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/48.png" target="_blank" class=""><img src="assets/monsters/mac_bw/48.png" alt="Mac BW 48" loading="lazy"></a></td>
+          <td class="meta">48.anm<br>idx 47<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">49</td>
@@ -705,7 +808,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/49.png" target="_blank" class=""><img src="assets/monsters/anm/49.png" alt="ANM 49" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/49.png" target="_blank" class=""><img src="assets/monsters/snes/49.png" alt="SNES 49" loading="lazy"></a></td>
-          <td class="meta">49.anm<br>idx 48</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/49.png" target="_blank" class=""><img src="assets/monsters/mac_color/49.png" alt="Mac Color 49" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/49.png" target="_blank" class=""><img src="assets/monsters/mac_bw/49.png" alt="Mac BW 49" loading="lazy"></a></td>
+          <td class="meta">49.anm<br>idx 48<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">50</td>
@@ -717,7 +822,9 @@
           <td class="thumb"><a href="assets/monsters/ega/50.png" target="_blank" class=""><img src="assets/monsters/ega/50.png" alt="EGA 50" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/50.png" target="_blank" class=""><img src="assets/monsters/anm/50.png" alt="ANM 50" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/50.png" target="_blank" class=""><img src="assets/monsters/snes/50.png" alt="SNES 50" loading="lazy"></a></td>
-          <td class="meta">50.anm<br>idx 49</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/50.png" target="_blank" class=""><img src="assets/monsters/mac_color/50.png" alt="Mac Color 50" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/50.png" target="_blank" class=""><img src="assets/monsters/mac_bw/50.png" alt="Mac BW 50" loading="lazy"></a></td>
+          <td class="meta">50.anm<br>idx 49<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">51</td>
@@ -729,7 +836,9 @@
           <td class="thumb"><a href="assets/monsters/ega/51.png" target="_blank" class=""><img src="assets/monsters/ega/51.png" alt="EGA 51" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/51.png" target="_blank" class=""><img src="assets/monsters/anm/51.png" alt="ANM 51" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/51.png" target="_blank" class=""><img src="assets/monsters/snes/51.png" alt="SNES 51" loading="lazy"></a></td>
-          <td class="meta">51.anm<br>idx 50</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/51.png" target="_blank" class=""><img src="assets/monsters/mac_color/51.png" alt="Mac Color 51" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/51.png" target="_blank" class=""><img src="assets/monsters/mac_bw/51.png" alt="Mac BW 51" loading="lazy"></a></td>
+          <td class="meta">51.anm<br>idx 50<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">52</td>
@@ -741,7 +850,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/52.png" target="_blank" class=""><img src="assets/monsters/anm/52.png" alt="ANM 52" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/52.png" target="_blank" class=""><img src="assets/monsters/snes/52.png" alt="SNES 52" loading="lazy"></a></td>
-          <td class="meta">52.anm<br>idx 51</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/52.png" target="_blank" class=""><img src="assets/monsters/mac_color/52.png" alt="Mac Color 52" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/52.png" target="_blank" class=""><img src="assets/monsters/mac_bw/52.png" alt="Mac BW 52" loading="lazy"></a></td>
+          <td class="meta">52.anm<br>idx 51<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">53</td>
@@ -753,7 +864,9 @@
           <td class="thumb"><a href="assets/monsters/ega/53.png" target="_blank" class=""><img src="assets/monsters/ega/53.png" alt="EGA 53" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/53.png" target="_blank" class=""><img src="assets/monsters/anm/53.png" alt="ANM 53" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/53.png" target="_blank" class=""><img src="assets/monsters/snes/53.png" alt="SNES 53" loading="lazy"></a></td>
-          <td class="meta">53.anm<br>idx 52</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/53.png" target="_blank" class=""><img src="assets/monsters/mac_color/53.png" alt="Mac Color 53" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/53.png" target="_blank" class=""><img src="assets/monsters/mac_bw/53.png" alt="Mac BW 53" loading="lazy"></a></td>
+          <td class="meta">53.anm<br>idx 52<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="warn">
           <td class="slot">54</td>
@@ -765,7 +878,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/54.png" target="_blank" class=""><img src="assets/monsters/anm/54.png" alt="ANM 54" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/54.png" target="_blank" class=""><img src="assets/monsters/snes/54.png" alt="SNES 54" loading="lazy"></a></td>
-          <td class="meta">54.anm<br>idx 53</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/54.png" target="_blank" class=""><img src="assets/monsters/mac_color/54.png" alt="Mac Color 54" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/54.png" target="_blank" class=""><img src="assets/monsters/mac_bw/54.png" alt="Mac BW 54" loading="lazy"></a></td>
+          <td class="meta">54.anm<br>idx 53<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">55</td>
@@ -777,7 +892,9 @@
           <td class="thumb"><a href="assets/monsters/ega/55.png" target="_blank" class=""><img src="assets/monsters/ega/55.png" alt="EGA 55" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/55.png" target="_blank" class=""><img src="assets/monsters/anm/55.png" alt="ANM 55" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/55.png" target="_blank" class=""><img src="assets/monsters/snes/55.png" alt="SNES 55" loading="lazy"></a></td>
-          <td class="meta">55.anm<br>idx 54</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/55.png" target="_blank" class=""><img src="assets/monsters/mac_color/55.png" alt="Mac Color 55" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/55.png" target="_blank" class=""><img src="assets/monsters/mac_bw/55.png" alt="Mac BW 55" loading="lazy"></a></td>
+          <td class="meta">55.anm<br>idx 54<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">56</td>
@@ -789,7 +906,9 @@
           <td class="thumb"><a href="assets/monsters/ega/56.png" target="_blank" class=""><img src="assets/monsters/ega/56.png" alt="EGA 56" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/56.png" target="_blank" class=""><img src="assets/monsters/anm/56.png" alt="ANM 56" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/56.png" target="_blank" class=""><img src="assets/monsters/snes/56.png" alt="SNES 56" loading="lazy"></a></td>
-          <td class="meta">56.anm<br>idx 55</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/56.png" target="_blank" class=""><img src="assets/monsters/mac_color/56.png" alt="Mac Color 56" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/56.png" target="_blank" class=""><img src="assets/monsters/mac_bw/56.png" alt="Mac BW 56" loading="lazy"></a></td>
+          <td class="meta">56.anm<br>idx 55<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">57</td>
@@ -801,7 +920,9 @@
           <td class="thumb"><a href="assets/monsters/ega/57.png" target="_blank" class=""><img src="assets/monsters/ega/57.png" alt="EGA 57" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/57.png" target="_blank" class=""><img src="assets/monsters/anm/57.png" alt="ANM 57" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/57.png" target="_blank" class=""><img src="assets/monsters/snes/57.png" alt="SNES 57" loading="lazy"></a></td>
-          <td class="meta">57.anm<br>idx 56</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/57.png" target="_blank" class=""><img src="assets/monsters/mac_color/57.png" alt="Mac Color 57" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/57.png" target="_blank" class=""><img src="assets/monsters/mac_bw/57.png" alt="Mac BW 57" loading="lazy"></a></td>
+          <td class="meta">57.anm<br>idx 56<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">58</td>
@@ -813,7 +934,9 @@
           <td class="thumb"><a href="assets/monsters/ega/58.png" target="_blank" class=""><img src="assets/monsters/ega/58.png" alt="EGA 58" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/58.png" target="_blank" class=""><img src="assets/monsters/anm/58.png" alt="ANM 58" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/58.png" target="_blank" class=""><img src="assets/monsters/snes/58.png" alt="SNES 58" loading="lazy"></a></td>
-          <td class="meta">58.anm<br>idx 57</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/58.png" target="_blank" class=""><img src="assets/monsters/mac_color/58.png" alt="Mac Color 58" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/58.png" target="_blank" class=""><img src="assets/monsters/mac_bw/58.png" alt="Mac BW 58" loading="lazy"></a></td>
+          <td class="meta">58.anm<br>idx 57<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">59</td>
@@ -825,7 +948,9 @@
           <td class="thumb"><a href="assets/monsters/ega/59.png" target="_blank" class=""><img src="assets/monsters/ega/59.png" alt="EGA 59" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/59.png" target="_blank" class=""><img src="assets/monsters/anm/59.png" alt="ANM 59" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/59.png" target="_blank" class=""><img src="assets/monsters/snes/59.png" alt="SNES 59" loading="lazy"></a></td>
-          <td class="meta">59.anm<br>idx 58</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/59.png" target="_blank" class=""><img src="assets/monsters/mac_color/59.png" alt="Mac Color 59" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/59.png" target="_blank" class=""><img src="assets/monsters/mac_bw/59.png" alt="Mac BW 59" loading="lazy"></a></td>
+          <td class="meta">59.anm<br>idx 58<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">60</td>
@@ -837,7 +962,9 @@
           <td class="thumb"><a href="assets/monsters/ega/60.png" target="_blank" class=""><img src="assets/monsters/ega/60.png" alt="EGA 60" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/60.png" target="_blank" class=""><img src="assets/monsters/anm/60.png" alt="ANM 60" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/60.png" target="_blank" class=""><img src="assets/monsters/snes/60.png" alt="SNES 60" loading="lazy"></a></td>
-          <td class="meta">60.anm<br>idx 59</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/60.png" target="_blank" class=""><img src="assets/monsters/mac_color/60.png" alt="Mac Color 60" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/60.png" target="_blank" class=""><img src="assets/monsters/mac_bw/60.png" alt="Mac BW 60" loading="lazy"></a></td>
+          <td class="meta">60.anm<br>idx 59<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">61</td>
@@ -849,7 +976,9 @@
           <td class="thumb"><a href="assets/monsters/ega/61.png" target="_blank" class=""><img src="assets/monsters/ega/61.png" alt="EGA 61" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/61.png" target="_blank" class=""><img src="assets/monsters/anm/61.png" alt="ANM 61" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/61.png" target="_blank" class=""><img src="assets/monsters/snes/61.png" alt="SNES 61" loading="lazy"></a></td>
-          <td class="meta">61.anm<br>idx 60</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/61.png" target="_blank" class=""><img src="assets/monsters/mac_color/61.png" alt="Mac Color 61" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/61.png" target="_blank" class=""><img src="assets/monsters/mac_bw/61.png" alt="Mac BW 61" loading="lazy"></a></td>
+          <td class="meta">61.anm<br>idx 60<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">62</td>
@@ -861,7 +990,9 @@
           <td class="thumb"><a href="assets/monsters/ega/62.png" target="_blank" class=""><img src="assets/monsters/ega/62.png" alt="EGA 62" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/62.png" target="_blank" class=""><img src="assets/monsters/anm/62.png" alt="ANM 62" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/62.png" target="_blank" class=""><img src="assets/monsters/snes/62.png" alt="SNES 62" loading="lazy"></a></td>
-          <td class="meta">62.anm<br>idx 61</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/62.png" target="_blank" class=""><img src="assets/monsters/mac_color/62.png" alt="Mac Color 62" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/62.png" target="_blank" class=""><img src="assets/monsters/mac_bw/62.png" alt="Mac BW 62" loading="lazy"></a></td>
+          <td class="meta">62.anm<br>idx 61<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">63</td>
@@ -873,7 +1004,9 @@
           <td class="thumb"><a href="assets/monsters/ega/63.png" target="_blank" class=""><img src="assets/monsters/ega/63.png" alt="EGA 63" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/63.png" target="_blank" class=""><img src="assets/monsters/anm/63.png" alt="ANM 63" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/63.png" target="_blank" class=""><img src="assets/monsters/snes/63.png" alt="SNES 63" loading="lazy"></a></td>
-          <td class="meta">63.anm<br>idx 62</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/63.png" target="_blank" class=""><img src="assets/monsters/mac_color/63.png" alt="Mac Color 63" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/63.png" target="_blank" class=""><img src="assets/monsters/mac_bw/63.png" alt="Mac BW 63" loading="lazy"></a></td>
+          <td class="meta">63.anm<br>idx 62<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">64</td>
@@ -885,7 +1018,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/snes/64.png" target="_blank" class=""><img src="assets/monsters/snes/64.png" alt="SNES 64" loading="lazy"></a></td>
-          <td class="meta">no file<br>idx 63</td>
+          <td class="thumb"><span class="empty">—</span></td>
+          <td class="thumb"><span class="empty">—</span></td>
+          <td class="meta">no file<br>idx 63<br>MacC — · MacBW —</td>
         </tr>
         <tr class="">
           <td class="slot">65</td>
@@ -897,7 +1032,9 @@
           <td class="thumb"><a href="assets/monsters/ega/65.png" target="_blank" class=""><img src="assets/monsters/ega/65.png" alt="EGA 65" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/65.png" target="_blank" class=""><img src="assets/monsters/anm/65.png" alt="ANM 65" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/65.png" target="_blank" class=""><img src="assets/monsters/snes/65.png" alt="SNES 65" loading="lazy"></a></td>
-          <td class="meta">65.anm<br>idx 64</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/65.png" target="_blank" class=""><img src="assets/monsters/mac_color/65.png" alt="Mac Color 65" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/65.png" target="_blank" class=""><img src="assets/monsters/mac_bw/65.png" alt="Mac BW 65" loading="lazy"></a></td>
+          <td class="meta">65.anm<br>idx 64<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">66</td>
@@ -909,7 +1046,9 @@
           <td class="thumb"><a href="assets/monsters/ega/66.png" target="_blank" class=""><img src="assets/monsters/ega/66.png" alt="EGA 66" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/66.png" target="_blank" class=""><img src="assets/monsters/anm/66.png" alt="ANM 66" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/66.png" target="_blank" class=""><img src="assets/monsters/snes/66.png" alt="SNES 66" loading="lazy"></a></td>
-          <td class="meta">66.anm<br>idx 65</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/66.png" target="_blank" class=""><img src="assets/monsters/mac_color/66.png" alt="Mac Color 66" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/66.png" target="_blank" class=""><img src="assets/monsters/mac_bw/66.png" alt="Mac BW 66" loading="lazy"></a></td>
+          <td class="meta">66.anm<br>idx 65<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">67</td>
@@ -921,7 +1060,9 @@
           <td class="thumb"><a href="assets/monsters/ega/67.png" target="_blank" class=""><img src="assets/monsters/ega/67.png" alt="EGA 67" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/67.png" target="_blank" class=""><img src="assets/monsters/anm/67.png" alt="ANM 67" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/67.png" target="_blank" class=""><img src="assets/monsters/snes/67.png" alt="SNES 67" loading="lazy"></a></td>
-          <td class="meta">67.anm<br>idx 66</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/67.png" target="_blank" class=""><img src="assets/monsters/mac_color/67.png" alt="Mac Color 67" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/67.png" target="_blank" class=""><img src="assets/monsters/mac_bw/67.png" alt="Mac BW 67" loading="lazy"></a></td>
+          <td class="meta">67.anm<br>idx 66<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">68</td>
@@ -933,7 +1074,9 @@
           <td class="thumb"><a href="assets/monsters/ega/68.png" target="_blank" class=""><img src="assets/monsters/ega/68.png" alt="EGA 68" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/68.png" target="_blank" class=""><img src="assets/monsters/anm/68.png" alt="ANM 68" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/68.png" target="_blank" class=""><img src="assets/monsters/snes/68.png" alt="SNES 68" loading="lazy"></a></td>
-          <td class="meta">68.anm<br>idx 67</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/68.png" target="_blank" class=""><img src="assets/monsters/mac_color/68.png" alt="Mac Color 68" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/68.png" target="_blank" class=""><img src="assets/monsters/mac_bw/68.png" alt="Mac BW 68" loading="lazy"></a></td>
+          <td class="meta">68.anm<br>idx 67<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">69</td>
@@ -945,7 +1088,9 @@
           <td class="thumb"><a href="assets/monsters/ega/69.png" target="_blank" class=""><img src="assets/monsters/ega/69.png" alt="EGA 69" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/69.png" target="_blank" class=""><img src="assets/monsters/anm/69.png" alt="ANM 69" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/69.png" target="_blank" class=""><img src="assets/monsters/snes/69.png" alt="SNES 69" loading="lazy"></a></td>
-          <td class="meta">69.anm<br>idx 68</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/69.png" target="_blank" class=""><img src="assets/monsters/mac_color/69.png" alt="Mac Color 69" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/69.png" target="_blank" class=""><img src="assets/monsters/mac_bw/69.png" alt="Mac BW 69" loading="lazy"></a></td>
+          <td class="meta">69.anm<br>idx 68<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">70</td>
@@ -957,7 +1102,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/70.png" target="_blank" class=""><img src="assets/monsters/anm/70.png" alt="ANM 70" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/70.png" target="_blank" class=""><img src="assets/monsters/snes/70.png" alt="SNES 70" loading="lazy"></a></td>
-          <td class="meta">70.anm<br>idx 69</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/70.png" target="_blank" class=""><img src="assets/monsters/mac_color/70.png" alt="Mac Color 70" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/70.png" target="_blank" class=""><img src="assets/monsters/mac_bw/70.png" alt="Mac BW 70" loading="lazy"></a></td>
+          <td class="meta">70.anm<br>idx 69<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">71</td>
@@ -969,7 +1116,9 @@
           <td class="thumb"><a href="assets/monsters/ega/71.png" target="_blank" class=""><img src="assets/monsters/ega/71.png" alt="EGA 71" loading="lazy"></a></td>
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/snes/71.png" target="_blank" class=""><img src="assets/monsters/snes/71.png" alt="SNES 71" loading="lazy"></a></td>
-          <td class="meta">no file<br>idx 70</td>
+          <td class="thumb"><span class="empty">—</span></td>
+          <td class="thumb"><span class="empty">—</span></td>
+          <td class="meta">no file<br>idx 70<br>MacC — · MacBW —</td>
         </tr>
         <tr class="">
           <td class="slot">72</td>
@@ -981,7 +1130,9 @@
           <td class="thumb"><a href="assets/monsters/ega/72.png" target="_blank" class=""><img src="assets/monsters/ega/72.png" alt="EGA 72" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/72.png" target="_blank" class=""><img src="assets/monsters/anm/72.png" alt="ANM 72" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/72.png" target="_blank" class=""><img src="assets/monsters/snes/72.png" alt="SNES 72" loading="lazy"></a></td>
-          <td class="meta">72.anm<br>idx 71</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/72.png" target="_blank" class=""><img src="assets/monsters/mac_color/72.png" alt="Mac Color 72" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/72.png" target="_blank" class=""><img src="assets/monsters/mac_bw/72.png" alt="Mac BW 72" loading="lazy"></a></td>
+          <td class="meta">72.anm<br>idx 71<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">73</td>
@@ -993,7 +1144,9 @@
           <td class="thumb"><span class="empty">—</span></td>
           <td class="thumb"><a href="assets/monsters/anm/73.png" target="_blank" class=""><img src="assets/monsters/anm/73.png" alt="ANM 73" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/73.png" target="_blank" class=""><img src="assets/monsters/snes/73.png" alt="SNES 73" loading="lazy"></a></td>
-          <td class="meta">73.anm<br>idx 72</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/73.png" target="_blank" class=""><img src="assets/monsters/mac_color/73.png" alt="Mac Color 73" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/73.png" target="_blank" class=""><img src="assets/monsters/mac_bw/73.png" alt="Mac BW 73" loading="lazy"></a></td>
+          <td class="meta">73.anm<br>idx 72<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         <tr class="">
           <td class="slot">74</td>
@@ -1005,7 +1158,9 @@
           <td class="thumb"><a href="assets/monsters/ega/74.png" target="_blank" class=""><img src="assets/monsters/ega/74.png" alt="EGA 74" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/anm/74.png" target="_blank" class=""><img src="assets/monsters/anm/74.png" alt="ANM 74" loading="lazy"></a></td>
           <td class="thumb"><a href="assets/monsters/snes/74.png" target="_blank" class=""><img src="assets/monsters/snes/74.png" alt="SNES 74" loading="lazy"></a></td>
-          <td class="meta">74.anm<br>idx 73</td>
+          <td class="thumb"><a href="assets/monsters/mac_color/74.png" target="_blank" class=""><img src="assets/monsters/mac_color/74.png" alt="Mac Color 74" loading="lazy"></a></td>
+          <td class="thumb"><a href="assets/monsters/mac_bw/74.png" target="_blank" class=""><img src="assets/monsters/mac_bw/74.png" alt="Mac BW 74" loading="lazy"></a></td>
+          <td class="meta">74.anm<br>idx 73<br>MacC LZpp · MacBW ¶PPT</td>
         </tr>
         </tbody>
       </table>
